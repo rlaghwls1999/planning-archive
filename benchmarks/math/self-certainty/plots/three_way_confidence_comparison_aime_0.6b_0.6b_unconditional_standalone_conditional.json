@@ -1,0 +1,1357 @@
+{
+  "file_paths": {
+    "file1": "../benchmarks/aime/self-certainty/confidence-lists/unconditional/aime-results0.6b-confidence0.6b-unconditional-confidence-list.json",
+    "file2": "../benchmarks/aime/self-certainty/confidence-lists/standalone/aime-results0.6b-confidence0.6b-standalone-confidence-list.json",
+    "file3": "../benchmarks/aime/self-certainty/confidence-lists/conditional/aime-results0.6b-confidence0.6b-conditional-confidence-list.json"
+  },
+  "metrics": {
+    "metric1": "unconditional",
+    "metric2": "standalone",
+    "metric3": "conditional"
+  },
+  "benchmark_info": {
+    "benchmark": "aime",
+    "results_size": "0.6b",
+    "confidence_size": "0.6b"
+  },
+  "three_way_correlation_analysis": {
+    "file_counts": [
+      300,
+      300,
+      300
+    ],
+    "correlation_results": {
+      "unconditional_vs_standalone": {
+        "pearson_correlation": 0.9777812391820898,
+        "pearson_p_value": 2.923979406029979e-204,
+        "spearman_correlation": 0.9803691152123912,
+        "spearman_p_value": 3.4374488790145276e-212,
+        "list1_length": 300,
+        "list2_length": 300,
+        "truncated_length": 300
+      },
+      "unconditional_vs_conditional": {
+        "pearson_correlation": 0.9777812448532448,
+        "pearson_p_value": 2.9238694385941925e-204,
+        "spearman_correlation": 0.9803691152123912,
+        "spearman_p_value": 3.4374488790145276e-212,
+        "list1_length": 300,
+        "list2_length": 300,
+        "truncated_length": 300
+      },
+      "standalone_vs_conditional": {
+        "pearson_correlation": 0.9999999999996247,
+        "pearson_p_value": 0.0,
+        "spearman_correlation": 1.0,
+        "spearman_p_value": 0.0,
+        "list1_length": 300,
+        "list2_length": 300,
+        "truncated_length": 300
+      },
+      "overall": {
+        "mean_pearson": 0.9851874946783198,
+        "mean_spearman": 0.9869127434749275,
+        "std_pearson": 0.010474022959056813,
+        "std_spearman": 0.009254087836006668,
+        "min_length": 300
+      }
+    },
+    "interpretation": {
+      "overall_strength": "strong positive",
+      "mean_pearson_correlation": 0.9851874946783198,
+      "mean_spearman_correlation": 0.9869127434749275
+    }
+  },
+  "fine_grained_analysis": {
+    "question_comparisons": [
+      {
+        "question_index": 0,
+        "model_input": "Every morning Aya goes for a $9$-kilometer-long walk and stops at a coffee shop afterwards. When she...",
+        "confidence_comparison": {
+          "file1_mean": 16.25207872390747,
+          "file1_std": 1.0422933343624767,
+          "file1_min": 14.817426681518555,
+          "file1_max": 18.12070655822754,
+          "file2_mean": 17.17241554260254,
+          "file2_std": 1.0575165121192742,
+          "file2_min": 15.85992431640625,
+          "file2_max": 19.11720085144043,
+          "file3_mean": 17.17241554260254,
+          "file3_std": 1.0575162017258752,
+          "file3_min": 15.85992431640625,
+          "file3_max": 19.11720085144043,
+          "file1_vs_file2_mean_diff": -0.9203368186950698,
+          "file1_vs_file3_mean_diff": -0.9203368186950698,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9886455542108818,
+            "pearson_p_value": 7.173185566943857e-08,
+            "spearman_correlation": 0.9878787878787878,
+            "spearman_p_value": 9.307459988955517e-08
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9886456264321047,
+            "pearson_p_value": 7.173003689536526e-08,
+            "spearman_correlation": 0.9878787878787878,
+            "spearman_p_value": 9.307459988955517e-08
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.999999999999718,
+            "pearson_p_value": 2.7666475897883484e-50,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 1,
+        "model_input": "Let $ABC$ be a triangle inscribed in circle $\\omega$. Let the tangents to $\\omega$ at $B$ and $C$ in...",
+        "confidence_comparison": {
+          "file1_mean": 16.899168300628663,
+          "file1_std": 0.590781715895942,
+          "file1_min": 15.883746147155762,
+          "file1_max": 17.678356170654297,
+          "file2_mean": 17.56980209350586,
+          "file2_std": 0.4585836172150582,
+          "file2_min": 16.86159324645996,
+          "file2_max": 18.302236557006836,
+          "file3_mean": 17.56980209350586,
+          "file3_std": 0.45858367086327656,
+          "file3_min": 16.861595153808594,
+          "file3_max": 18.30223846435547,
+          "file1_vs_file2_mean_diff": -0.6706337928771973,
+          "file1_vs_file3_mean_diff": -0.6706337928771973,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9613446284980725,
+            "pearson_p_value": 9.32240830899445e-06,
+            "spearman_correlation": 0.9151515151515152,
+            "spearman_p_value": 0.0002044724061488323
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9613446154081241,
+            "pearson_p_value": 9.322420787928803e-06,
+            "spearman_correlation": 0.9151515151515152,
+            "spearman_p_value": 0.0002044724061488323
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.999999999996547,
+            "pearson_p_value": 6.219740203472154e-46,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 2,
+        "model_input": "Each vertex of a regular octagon is independently colored either red or blue with equal probability....",
+        "confidence_comparison": {
+          "file1_mean": 15.359502410888672,
+          "file1_std": 0.6596227968139776,
+          "file1_min": 14.422871589660645,
+          "file1_max": 16.93036651611328,
+          "file2_mean": 15.982987785339356,
+          "file2_std": 0.7133813561391267,
+          "file2_min": 14.933653831481934,
+          "file2_max": 17.3045654296875,
+          "file3_mean": 15.982987594604491,
+          "file3_std": 0.7133820468538922,
+          "file3_min": 14.933650970458984,
+          "file3_max": 17.3045654296875,
+          "file1_vs_file2_mean_diff": -0.6234853744506843,
+          "file1_vs_file3_mean_diff": -0.62348518371582,
+          "file2_vs_file3_mean_diff": 1.907348643470641e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9304308432527028,
+            "pearson_p_value": 9.417147235052534e-05,
+            "spearman_correlation": 0.9272727272727272,
+            "spearman_p_value": 0.00011203450639397582
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9304305405165159,
+            "pearson_p_value": 9.417307643816376e-05,
+            "spearman_correlation": 0.9272727272727272,
+            "spearman_p_value": 0.00011203450639397582
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999981811,
+            "pearson_p_value": 4.78959436047476e-47,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 3,
+        "model_input": "Define $f(x)=|| x|-\\tfrac{1}{2}|$ and $g(x)=|| x|-\\tfrac{1}{4}|$. Find the number of intersections o...",
+        "confidence_comparison": {
+          "file1_mean": 17.56478977203369,
+          "file1_std": 0.7363291202646077,
+          "file1_min": 16.460159301757812,
+          "file1_max": 18.900754928588867,
+          "file2_mean": 18.024280166625978,
+          "file2_std": 0.6787389871448355,
+          "file2_min": 17.017887115478516,
+          "file2_max": 19.23118019104004,
+          "file3_mean": 18.024280548095703,
+          "file3_std": 0.6787394522331481,
+          "file3_min": 17.017887115478516,
+          "file3_max": 19.23118019104004,
+          "file1_vs_file2_mean_diff": -0.4594903945922866,
+          "file1_vs_file3_mean_diff": -0.4594907760620117,
+          "file2_vs_file3_mean_diff": -3.8146972514141453e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9840165673966286,
+            "pearson_p_value": 2.800940999537869e-07,
+            "spearman_correlation": 0.9757575757575757,
+            "spearman_p_value": 1.4675461874042197e-06
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9840167001145739,
+            "pearson_p_value": 2.800848419278963e-07,
+            "spearman_correlation": 0.9757575757575757,
+            "spearman_p_value": 1.4675461874042197e-06
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999988132,
+            "pearson_p_value": 8.680201310787049e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 4,
+        "model_input": "Let $p$ be the least prime number for which there exists a positive integer $n$ such that $n^{4}+1$ ...",
+        "confidence_comparison": {
+          "file1_mean": 17.12456855773926,
+          "file1_std": 0.4325960165741443,
+          "file1_min": 16.152114868164062,
+          "file1_max": 17.642332077026367,
+          "file2_mean": 17.553682327270508,
+          "file2_std": 0.47392168476030483,
+          "file2_min": 16.546415328979492,
+          "file2_max": 18.19060707092285,
+          "file3_mean": 17.553681755065917,
+          "file3_std": 0.473921765850006,
+          "file3_min": 16.546415328979492,
+          "file3_max": 18.19060516357422,
+          "file1_vs_file2_mean_diff": -0.4291137695312486,
+          "file1_vs_file3_mean_diff": -0.4291131973266573,
+          "file2_vs_file3_mean_diff": 5.722045912648355e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9903450744936478,
+            "pearson_p_value": 3.757795520749156e-08,
+            "spearman_correlation": 0.9393939393939393,
+            "spearman_p_value": 5.484052998513666e-05
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9903451418559552,
+            "pearson_p_value": 3.757690954287799e-08,
+            "spearman_correlation": 0.9393939393939393,
+            "spearman_p_value": 5.484052998513666e-05
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999966941,
+            "pearson_p_value": 5.224977200765167e-46,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 5,
+        "model_input": "Let $ABCD$ be a tetrahedron such that $AB=CD= \\sqrt{41}$, $AC=BD= \\sqrt{80}$, and $BC=AD= \\sqrt{89}$...",
+        "confidence_comparison": {
+          "file1_mean": 17.37692337036133,
+          "file1_std": 0.46578528074123265,
+          "file1_min": 16.758739471435547,
+          "file1_max": 18.33669090270996,
+          "file2_mean": 17.90366268157959,
+          "file2_std": 0.4678826514864446,
+          "file2_min": 17.25535011291504,
+          "file2_max": 18.749347686767578,
+          "file3_mean": 17.903662490844727,
+          "file3_std": 0.46788291577480307,
+          "file3_min": 17.255348205566406,
+          "file3_max": 18.749347686767578,
+          "file1_vs_file2_mean_diff": -0.526739311218261,
+          "file1_vs_file3_mean_diff": -0.5267391204833984,
+          "file2_vs_file3_mean_diff": 1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9673545458077656,
+            "pearson_p_value": 4.776976271454807e-06,
+            "spearman_correlation": 0.9636363636363635,
+            "spearman_p_value": 7.320974809529922e-06
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9673545404221774,
+            "pearson_p_value": 4.776979392480452e-06,
+            "spearman_correlation": 0.9636363636363635,
+            "spearman_p_value": 7.320974809529922e-06
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999994116,
+            "pearson_p_value": 5.244721781745432e-49,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 6,
+        "model_input": "Let $\\mathcal{B}$ be the set of rectangular boxes with surface area $54$ and volume $23$. Let $r$ be...",
+        "confidence_comparison": {
+          "file1_mean": 17.09915828704834,
+          "file1_std": 0.4731947480282192,
+          "file1_min": 16.149856567382812,
+          "file1_max": 17.711057662963867,
+          "file2_mean": 17.683271980285646,
+          "file2_std": 0.6017833640303416,
+          "file2_min": 16.458986282348633,
+          "file2_max": 18.80962562561035,
+          "file3_mean": 17.68327236175537,
+          "file3_std": 0.6017840664508076,
+          "file3_min": 16.458984375,
+          "file3_max": 18.809627532958984,
+          "file1_vs_file2_mean_diff": -0.5841136932373061,
+          "file1_vs_file3_mean_diff": -0.5841140747070312,
+          "file2_vs_file3_mean_diff": -3.8146972514141453e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9557107016231923,
+            "pearson_p_value": 1.5955209876851025e-05,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9557106357918755,
+            "pearson_p_value": 1.5955303458735884e-05,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999978685,
+            "pearson_p_value": 9.032831136097898e-47,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 7,
+        "model_input": "There exist real numbers $x$ and $y$, both greater than 1, such that $\\log_x\\left(y^x\\right)=\\log_y\\...",
+        "confidence_comparison": {
+          "file1_mean": 18.28436164855957,
+          "file1_std": 0.726300057678085,
+          "file1_min": 16.99199104309082,
+          "file1_max": 19.337940216064453,
+          "file2_mean": 18.93324966430664,
+          "file2_std": 0.8297933502165602,
+          "file2_min": 17.435150146484375,
+          "file2_max": 20.11591339111328,
+          "file3_mean": 18.933249855041502,
+          "file3_std": 0.8297933580628947,
+          "file3_min": 17.435150146484375,
+          "file3_max": 20.115915298461914,
+          "file1_vs_file2_mean_diff": -0.6488880157470689,
+          "file1_vs_file3_mean_diff": -0.6488882064819315,
+          "file2_vs_file3_mean_diff": -1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9935765580103368,
+            "pearson_p_value": 7.390906982591682e-09,
+            "spearman_correlation": 0.9878787878787878,
+            "spearman_p_value": 9.307459988955517e-08
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9935766121783929,
+            "pearson_p_value": 7.3906581610310234e-09,
+            "spearman_correlation": 0.9878787878787878,
+            "spearman_p_value": 9.307459988955517e-08
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999976487,
+            "pearson_p_value": 1.3375893421763993e-46,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 8,
+        "model_input": "Alice and Bob play the following game. A stack of $n$ tokens lies before them. The players take turn...",
+        "confidence_comparison": {
+          "file1_mean": 15.939325332641602,
+          "file1_std": 0.6007999523159638,
+          "file1_min": 15.06393814086914,
+          "file1_max": 17.310192108154297,
+          "file2_mean": 16.370461177825927,
+          "file2_std": 0.6353370032707439,
+          "file2_min": 15.460844993591309,
+          "file2_max": 17.890474319458008,
+          "file3_mean": 16.370460987091064,
+          "file3_std": 0.6353369898475957,
+          "file3_min": 15.460844993591309,
+          "file3_max": 17.890474319458008,
+          "file1_vs_file2_mean_diff": -0.43113584518432546,
+          "file1_vs_file3_mean_diff": -0.4311356544494629,
+          "file2_vs_file3_mean_diff": 1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9844952281482092,
+            "pearson_p_value": 2.481625069560535e-07,
+            "spearman_correlation": 0.9636363636363635,
+            "spearman_p_value": 7.320974809529922e-06
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9844952097168933,
+            "pearson_p_value": 2.481636814519066e-07,
+            "spearman_correlation": 0.9636363636363635,
+            "spearman_p_value": 7.320974809529922e-06
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999995947,
+            "pearson_p_value": 1.1823391002314185e-49,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 9,
+        "model_input": "Jen enters a lottery by picking $4$ distinct numbers from $S=\\{1,2,3,\\cdots,9,10\\}.$ $4$ numbers are...",
+        "confidence_comparison": {
+          "file1_mean": 15.224030876159668,
+          "file1_std": 0.8403454943068964,
+          "file1_min": 13.958415031433105,
+          "file1_max": 17.20696258544922,
+          "file2_mean": 16.238663768768312,
+          "file2_std": 0.7447848697180789,
+          "file2_min": 15.199790954589844,
+          "file2_max": 17.846370697021484,
+          "file3_mean": 16.23866319656372,
+          "file3_std": 0.744785228557307,
+          "file3_min": 15.199790000915527,
+          "file3_max": 17.846370697021484,
+          "file1_vs_file2_mean_diff": -1.0146328926086436,
+          "file1_vs_file3_mean_diff": -1.0146323204040524,
+          "file2_vs_file3_mean_diff": 5.722045912648355e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9614268064752847,
+            "pearson_p_value": 9.244310849563122e-06,
+            "spearman_correlation": 0.8909090909090909,
+            "spearman_p_value": 0.0005421442248338665
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9614267059056139,
+            "pearson_p_value": 9.244406126955626e-06,
+            "spearman_correlation": 0.8909090909090909,
+            "spearman_p_value": 0.0005421442248338665
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999997554,
+            "pearson_p_value": 1.5684307102915262e-50,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 10,
+        "model_input": "Rectangles $ABCD$ and $EFGH$ are drawn such that $D,E,C,F$ are collinear. Also, $A,D,H,G$ all lie on...",
+        "confidence_comparison": {
+          "file1_mean": 16.722082233428956,
+          "file1_std": 0.7077153413129587,
+          "file1_min": 15.026053428649902,
+          "file1_max": 17.473770141601562,
+          "file2_mean": 17.124111080169676,
+          "file2_std": 0.6042780938514465,
+          "file2_min": 15.689995765686035,
+          "file2_max": 17.843944549560547,
+          "file3_mean": 17.124111270904542,
+          "file3_std": 0.6042783210605372,
+          "file3_min": 15.689995765686035,
+          "file3_max": 17.84394645690918,
+          "file1_vs_file2_mean_diff": -0.4020288467407198,
+          "file1_vs_file3_mean_diff": -0.40202903747558594,
+          "file2_vs_file3_mean_diff": -1.9073486612342094e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9546432852417213,
+            "pearson_p_value": 1.7527021438695806e-05,
+            "spearman_correlation": 0.9272727272727272,
+            "spearman_p_value": 0.00011203450639397582
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9546432615476458,
+            "pearson_p_value": 1.7527057556011992e-05,
+            "spearman_correlation": 0.9272727272727272,
+            "spearman_p_value": 0.00011203450639397582
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999996222,
+            "pearson_p_value": 8.924362080848848e-50,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 11,
+        "model_input": "Consider the paths of length $16$ that follow the lines from the lower left corner to the upper righ...",
+        "confidence_comparison": {
+          "file1_mean": 14.7005108833313,
+          "file1_std": 0.26091394934564877,
+          "file1_min": 14.370383262634277,
+          "file1_max": 15.14487361907959,
+          "file2_mean": 15.177998447418213,
+          "file2_std": 0.413318615018832,
+          "file2_min": 14.681517601013184,
+          "file2_max": 16.08159065246582,
+          "file3_mean": 15.177998256683349,
+          "file3_std": 0.41331809399032143,
+          "file3_min": 14.6815185546875,
+          "file3_max": 16.081588745117188,
+          "file1_vs_file2_mean_diff": -0.47748756408691406,
+          "file1_vs_file3_mean_diff": -0.4774873733520497,
+          "file2_vs_file3_mean_diff": 1.907348643470641e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8267750412567986,
+            "pearson_p_value": 0.0031780847271189175,
+            "spearman_correlation": 0.9030303030303028,
+            "spearman_p_value": 0.00034361219776328223
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8267753501813268,
+            "pearson_p_value": 0.0031780633137001722,
+            "spearman_correlation": 0.9030303030303028,
+            "spearman_p_value": 0.00034361219776328223
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999993039,
+            "pearson_p_value": 1.0272807260627699e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 12,
+        "model_input": "Find the largest possible real part of \\[(75+117i)z+\\frac{96+144i}{z}\\]where $z$ is a complex number...",
+        "confidence_comparison": {
+          "file1_mean": 18.87071285247803,
+          "file1_std": 0.5856772237176437,
+          "file1_min": 17.88007926940918,
+          "file1_max": 19.682905197143555,
+          "file2_mean": 19.43767890930176,
+          "file2_std": 0.5982930216839867,
+          "file2_min": 18.575830459594727,
+          "file2_max": 20.40765380859375,
+          "file3_mean": 19.43767852783203,
+          "file3_std": 0.5982929843347692,
+          "file3_min": 18.575830459594727,
+          "file3_max": 20.407651901245117,
+          "file1_vs_file2_mean_diff": -0.5669660568237305,
+          "file1_vs_file3_mean_diff": -0.5669656753540018,
+          "file2_vs_file3_mean_diff": 3.814697286941282e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.947191342265382,
+            "pearson_p_value": 3.191594054712718e-05,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.947191498524961,
+            "pearson_p_value": 3.191556889714792e-05,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999991888,
+            "pearson_p_value": 1.895889980157297e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 13,
+        "model_input": "Eight circles of radius $34$ are sequentially tangent, and two of the circles are tangent to $AB$ an...",
+        "confidence_comparison": {
+          "file1_mean": 15.49823226928711,
+          "file1_std": 0.522696393639095,
+          "file1_min": 14.830849647521973,
+          "file1_max": 16.57842254638672,
+          "file2_mean": 16.09891595840454,
+          "file2_std": 0.5609680204498683,
+          "file2_min": 15.434864044189453,
+          "file2_max": 17.486377716064453,
+          "file3_mean": 16.098915576934814,
+          "file3_std": 0.560968218615999,
+          "file3_min": 15.43486213684082,
+          "file3_max": 17.486377716064453,
+          "file1_vs_file2_mean_diff": -0.6006836891174299,
+          "file1_vs_file3_mean_diff": -0.6006833076477047,
+          "file2_vs_file3_mean_diff": 3.8146972514141453e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9451806838429544,
+            "pearson_p_value": 3.6970275228592745e-05,
+            "spearman_correlation": 0.9393939393939393,
+            "spearman_p_value": 5.484052998513666e-05
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9451806460520634,
+            "pearson_p_value": 3.697037546288163e-05,
+            "spearman_correlation": 0.9393939393939393,
+            "spearman_p_value": 5.484052998513666e-05
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999991374,
+            "pearson_p_value": 2.4227190365530045e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 14,
+        "model_input": "Let $A$, $B$, $C$, and $D$ be point on the hyperbola $\\frac{x^2}{20}- \\frac{y^2}{24} = 1$ such that ...",
+        "confidence_comparison": {
+          "file1_mean": 17.995226287841795,
+          "file1_std": 0.415755844212114,
+          "file1_min": 17.53040313720703,
+          "file1_max": 18.648540496826172,
+          "file2_mean": 18.45275287628174,
+          "file2_std": 0.41947074881628543,
+          "file2_min": 18.0585994720459,
+          "file2_max": 19.24988555908203,
+          "file3_mean": 18.4527530670166,
+          "file3_std": 0.4194706148569338,
+          "file3_min": 18.0585994720459,
+          "file3_max": 19.24988555908203,
+          "file1_vs_file2_mean_diff": -0.45752658843994354,
+          "file1_vs_file3_mean_diff": -0.4575267791748061,
+          "file2_vs_file3_mean_diff": -1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.950045600246511,
+            "pearson_p_value": 2.5644728989094777e-05,
+            "spearman_correlation": 0.8666666666666665,
+            "spearman_p_value": 0.0011735381801554687
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.950045746689387,
+            "pearson_p_value": 2.56444328675635e-05,
+            "spearman_correlation": 0.8666666666666665,
+            "spearman_p_value": 0.0011735381801554687
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999970531,
+            "pearson_p_value": 3.2997759378452666e-46,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 15,
+        "model_input": "Among the 900 residents of Aimeville, there are 195 who own a diamond ring, 367 who own a set of gol...",
+        "confidence_comparison": {
+          "file1_mean": 15.28868293762207,
+          "file1_std": 0.9130440293329832,
+          "file1_min": 13.763505935668945,
+          "file1_max": 16.473520278930664,
+          "file2_mean": 16.31432294845581,
+          "file2_std": 0.7895285367631601,
+          "file2_min": 15.11942195892334,
+          "file2_max": 17.547840118408203,
+          "file3_mean": 16.314323043823244,
+          "file3_std": 0.7895284583820552,
+          "file3_min": 15.11942195892334,
+          "file3_max": 17.547840118408203,
+          "file1_vs_file2_mean_diff": -1.0256400108337402,
+          "file1_vs_file3_mean_diff": -1.0256401062011733,
+          "file2_vs_file3_mean_diff": -9.536743306171047e-08
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8029806175163359,
+            "pearson_p_value": 0.005157797056468452,
+            "spearman_correlation": 0.7333333333333332,
+            "spearman_p_value": 0.01580059625057158
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.802980708443478,
+            "pearson_p_value": 0.005157788141057445,
+            "spearman_correlation": 0.7333333333333332,
+            "spearman_p_value": 0.01580059625057158
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999997933,
+            "pearson_p_value": 7.989832654135794e-51,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 16,
+        "model_input": "Let $\\triangle ABC$ have circumcenter $O$ and incenter $I$ with $\\overline{IA}\\perp\\overline{OI}$, c...",
+        "confidence_comparison": {
+          "file1_mean": 17.8143648147583,
+          "file1_std": 0.20416043899634065,
+          "file1_min": 17.54629135131836,
+          "file1_max": 18.198091506958008,
+          "file2_mean": 18.427108192443846,
+          "file2_std": 0.34345439918965104,
+          "file2_min": 17.942646026611328,
+          "file2_max": 18.942800521850586,
+          "file3_mean": 18.427108192443846,
+          "file3_std": 0.3434538643332278,
+          "file3_min": 17.94264793395996,
+          "file3_max": 18.942800521850586,
+          "file1_vs_file2_mean_diff": -0.6127433776855469,
+          "file1_vs_file3_mean_diff": -0.6127433776855469,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.7350023870119164,
+            "pearson_p_value": 0.015442898145882388,
+            "spearman_correlation": 0.8181818181818182,
+            "spearman_p_value": 0.0038149200825507135
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.7350024965678353,
+            "pearson_p_value": 0.015442874853720732,
+            "spearman_correlation": 0.8181818181818182,
+            "spearman_p_value": 0.0038149200825507135
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999950446,
+            "pearson_p_value": 2.6380450817205094e-45,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 17,
+        "model_input": "Find the number of triples of nonnegative integers \\((a,b,c)\\) satisfying \\(a + b + c = 300\\) and\n\\b...",
+        "confidence_comparison": {
+          "file1_mean": 18.68540210723877,
+          "file1_std": 0.6008292081045127,
+          "file1_min": 17.98984146118164,
+          "file1_max": 20.06078338623047,
+          "file2_mean": 19.070107078552248,
+          "file2_std": 0.6120883350535947,
+          "file2_min": 18.32845115661621,
+          "file2_max": 20.40595054626465,
+          "file3_mean": 19.070106315612794,
+          "file3_std": 0.6120885802401596,
+          "file3_min": 18.328449249267578,
+          "file3_max": 20.405948638916016,
+          "file1_vs_file2_mean_diff": -0.3847049713134787,
+          "file1_vs_file3_mean_diff": -0.38470420837402486,
+          "file2_vs_file3_mean_diff": 7.629394538355427e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9762405133072661,
+            "pearson_p_value": 1.3548453399238937e-06,
+            "spearman_correlation": 0.9878787878787878,
+            "spearman_p_value": 9.307459988955517e-08
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.976240433485183,
+            "pearson_p_value": 1.3548634159865258e-06,
+            "spearman_correlation": 0.9878787878787878,
+            "spearman_p_value": 9.307459988955517e-08
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999969728,
+            "pearson_p_value": 3.674786547828203e-46,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 18,
+        "model_input": "Let \\(O=(0,0)\\), \\(A=\\left(\\tfrac{1}{2},0\\right)\\), and \\(B=\\left(0,\\tfrac{\\sqrt{3}}{2}\\right)\\) be ...",
+        "confidence_comparison": {
+          "file1_mean": 17.813222885131836,
+          "file1_std": 0.5083711019651058,
+          "file1_min": 17.042978286743164,
+          "file1_max": 18.712308883666992,
+          "file2_mean": 18.66728820800781,
+          "file2_std": 0.5396867067052976,
+          "file2_min": 17.747909545898438,
+          "file2_max": 19.605730056762695,
+          "file3_mean": 18.66728820800781,
+          "file3_std": 0.5396866032896371,
+          "file3_min": 17.747909545898438,
+          "file3_max": 19.605730056762695,
+          "file1_vs_file2_mean_diff": -0.8540653228759751,
+          "file1_vs_file3_mean_diff": -0.8540653228759751,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9184404930720819,
+            "pearson_p_value": 0.00017527682602097995,
+            "spearman_correlation": 0.8545454545454544,
+            "spearman_p_value": 0.0016368033159867143
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9184404951241936,
+            "pearson_p_value": 0.00017527680882535994,
+            "spearman_correlation": 0.8545454545454544,
+            "spearman_p_value": 0.0016368033159867143
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999987692,
+            "pearson_p_value": 1.003964770729275e-47,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 19,
+        "model_input": "Let $\\omega\\neq 1$ be a 13th root of unity. Find the remainder when\n\\[\\prod_{k=0}^{12}(2-2\\omega^k+\\...",
+        "confidence_comparison": {
+          "file1_mean": 17.68004093170166,
+          "file1_std": 0.6746433670817489,
+          "file1_min": 16.75554656982422,
+          "file1_max": 18.812501907348633,
+          "file2_mean": 18.177410888671876,
+          "file2_std": 0.7082377325884774,
+          "file2_min": 17.273338317871094,
+          "file2_max": 19.34343147277832,
+          "file3_mean": 18.177410316467284,
+          "file3_std": 0.7082370528263936,
+          "file3_min": 17.273338317871094,
+          "file3_max": 19.343427658081055,
+          "file1_vs_file2_mean_diff": -0.49736995697021413,
+          "file1_vs_file3_mean_diff": -0.49736938476562287,
+          "file2_vs_file3_mean_diff": 5.722045912648355e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.976738715755282,
+            "pearson_p_value": 1.2454840063773705e-06,
+            "spearman_correlation": 0.9393939393939393,
+            "spearman_p_value": 5.484052998513666e-05
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9767387269415746,
+            "pearson_p_value": 1.2454816274411698e-06,
+            "spearman_correlation": 0.9393939393939393,
+            "spearman_p_value": 5.484052998513666e-05
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999975233,
+            "pearson_p_value": 1.6461201074173146e-46,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 20,
+        "model_input": "Let \\(b\\ge 2\\) be an integer. Call a positive integer \\(n\\) \\(b\\text-\\textit{eautiful}\\) if it has e...",
+        "confidence_comparison": {
+          "file1_mean": 16.672836685180663,
+          "file1_std": 0.4459085519258706,
+          "file1_min": 16.062952041625977,
+          "file1_max": 17.412776947021484,
+          "file2_mean": 17.102441596984864,
+          "file2_std": 0.41440579665585636,
+          "file2_min": 16.446523666381836,
+          "file2_max": 17.6633243560791,
+          "file3_mean": 17.102441215515135,
+          "file3_std": 0.4144055550439971,
+          "file3_min": 16.446523666381836,
+          "file3_max": 17.6633243560791,
+          "file1_vs_file2_mean_diff": -0.42960491180420135,
+          "file1_vs_file3_mean_diff": -0.42960453033447266,
+          "file2_vs_file3_mean_diff": 3.814697286941282e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9458126666544228,
+            "pearson_p_value": 3.532200970125759e-05,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.945812838916895,
+            "pearson_p_value": 3.5321567995418646e-05,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999984754,
+            "pearson_p_value": 2.3634921032729193e-47,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 21,
+        "model_input": "Find the number of rectangles that can be formed inside a fixed regular dodecagon ($12$-gon) where e...",
+        "confidence_comparison": {
+          "file1_mean": 15.349878978729247,
+          "file1_std": 0.5281096336951449,
+          "file1_min": 14.161291122436523,
+          "file1_max": 15.988306045532227,
+          "file2_mean": 16.197520351409914,
+          "file2_std": 0.3948490065910055,
+          "file2_min": 15.485750198364258,
+          "file2_max": 16.839693069458008,
+          "file3_mean": 16.197519969940185,
+          "file3_std": 0.39484892839282204,
+          "file3_min": 15.485749244689941,
+          "file3_max": 16.839693069458008,
+          "file1_vs_file2_mean_diff": -0.8476413726806662,
+          "file1_vs_file3_mean_diff": -0.8476409912109375,
+          "file2_vs_file3_mean_diff": 3.814697286941282e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8460689315617578,
+            "pearson_p_value": 0.0020310480920225056,
+            "spearman_correlation": 0.7575757575757575,
+            "spearman_p_value": 0.011143446799694208
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8460694361301592,
+            "pearson_p_value": 0.0020310227647312106,
+            "spearman_correlation": 0.7575757575757575,
+            "spearman_p_value": 0.011143446799694208
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999975696,
+            "pearson_p_value": 1.5267247092269914e-46,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 22,
+        "model_input": "A list of positive integers has the following properties:\n$\\bullet$ The sum of the items in the list...",
+        "confidence_comparison": {
+          "file1_mean": 15.420174884796143,
+          "file1_std": 0.43160894686167095,
+          "file1_min": 14.658434867858887,
+          "file1_max": 16.211292266845703,
+          "file2_mean": 15.932698726654053,
+          "file2_std": 0.48915560097639693,
+          "file2_min": 14.916948318481445,
+          "file2_max": 16.756057739257812,
+          "file3_mean": 15.93269853591919,
+          "file3_std": 0.4891551791325805,
+          "file3_min": 14.916948318481445,
+          "file3_max": 16.75605583190918,
+          "file1_vs_file2_mean_diff": -0.5125238418579094,
+          "file1_vs_file3_mean_diff": -0.5125236511230469,
+          "file2_vs_file3_mean_diff": 1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.96875592171186,
+            "pearson_p_value": 4.014875362929046e-06,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.968755981242888,
+            "pearson_p_value": 4.014845054110518e-06,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999966468,
+            "pearson_p_value": 5.5319318722573684e-46,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 23,
+        "model_input": "Find the number of ways to place a digit in each cell of a 2x3 grid so that the sum of the two numbe...",
+        "confidence_comparison": {
+          "file1_mean": 16.280995750427245,
+          "file1_std": 0.7398619692016289,
+          "file1_min": 14.963332176208496,
+          "file1_max": 17.359373092651367,
+          "file2_mean": 16.634496688842773,
+          "file2_std": 0.6875161698096772,
+          "file2_min": 15.54049301147461,
+          "file2_max": 17.798856735229492,
+          "file3_mean": 16.634496879577636,
+          "file3_std": 0.687516505171205,
+          "file3_min": 15.540491104125977,
+          "file3_max": 17.798856735229492,
+          "file1_vs_file2_mean_diff": -0.35350093841552876,
+          "file1_vs_file3_mean_diff": -0.35350112915039134,
+          "file2_vs_file3_mean_diff": -1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9809175429075176,
+            "pearson_p_value": 5.669377987596054e-07,
+            "spearman_correlation": 0.9878787878787878,
+            "spearman_p_value": 9.307459988955517e-08
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9809177639006057,
+            "pearson_p_value": 5.669116878886445e-07,
+            "spearman_correlation": 0.9878787878787878,
+            "spearman_p_value": 9.307459988955517e-08
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999974637,
+            "pearson_p_value": 1.810120898798306e-46,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 24,
+        "model_input": "Let $x,y$ and $z$ be positive real numbers that satisfy the following system of equations:\n\\[\\log_2\\...",
+        "confidence_comparison": {
+          "file1_mean": 18.825444984436036,
+          "file1_std": 0.4729211888233727,
+          "file1_min": 18.032203674316406,
+          "file1_max": 19.684751510620117,
+          "file2_mean": 19.553098487854005,
+          "file2_std": 0.46878483434031,
+          "file2_min": 18.87247085571289,
+          "file2_max": 20.267005920410156,
+          "file3_mean": 19.55309886932373,
+          "file3_std": 0.46878491647529796,
+          "file3_min": 18.87247085571289,
+          "file3_max": 20.267004013061523,
+          "file1_vs_file2_mean_diff": -0.7276535034179688,
+          "file1_vs_file3_mean_diff": -0.7276538848876939,
+          "file2_vs_file3_mean_diff": -3.8146972514141453e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8832667779159974,
+            "pearson_p_value": 0.0007040193164398172,
+            "spearman_correlation": 0.8545454545454544,
+            "spearman_p_value": 0.0016368033159867143
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8832664660700357,
+            "pearson_p_value": 0.0007040265642827525,
+            "spearman_correlation": 0.8545454545454544,
+            "spearman_p_value": 0.0016368033159867143
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999970356,
+            "pearson_p_value": 3.3780340436267367e-46,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 25,
+        "model_input": "Let ABCDEF be a convex equilateral hexagon in which all pairs of opposite sides are parallel. The tr...",
+        "confidence_comparison": {
+          "file1_mean": 16.330939960479736,
+          "file1_std": 0.45468397347603795,
+          "file1_min": 15.685691833496094,
+          "file1_max": 17.04753875732422,
+          "file2_mean": 16.67517852783203,
+          "file2_std": 0.39372303862181446,
+          "file2_min": 16.041444778442383,
+          "file2_max": 17.349000930786133,
+          "file3_mean": 16.675178718566894,
+          "file3_std": 0.39372340919185583,
+          "file3_min": 16.041444778442383,
+          "file3_max": 17.349000930786133,
+          "file1_vs_file2_mean_diff": -0.34423856735229563,
+          "file1_vs_file3_mean_diff": -0.3442387580871582,
+          "file2_vs_file3_mean_diff": -1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9812406286355385,
+            "pearson_p_value": 5.29713341168734e-07,
+            "spearman_correlation": 0.9878787878787878,
+            "spearman_p_value": 9.307459988955517e-08
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9812406591678657,
+            "pearson_p_value": 5.297099121217179e-07,
+            "spearman_correlation": 0.9878787878787878,
+            "spearman_p_value": 9.307459988955517e-08
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999970403,
+            "pearson_p_value": 3.357836587239283e-46,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 26,
+        "model_input": "Alice chooses a set $A$ of positive integers. Then Bob lists all finite nonempty sets $B$ of positiv...",
+        "confidence_comparison": {
+          "file1_mean": 16.32148027420044,
+          "file1_std": 0.859826247452401,
+          "file1_min": 14.288307189941406,
+          "file1_max": 17.60246467590332,
+          "file2_mean": 16.777855014801027,
+          "file2_std": 0.5479669455976784,
+          "file2_min": 15.804251670837402,
+          "file2_max": 17.871824264526367,
+          "file3_mean": 16.777855014801027,
+          "file3_std": 0.5479662259227521,
+          "file3_min": 15.804253578186035,
+          "file3_max": 17.871822357177734,
+          "file1_vs_file2_mean_diff": -0.45637474060058736,
+          "file1_vs_file3_mean_diff": -0.45637474060058736,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9481058002166595,
+            "pearson_p_value": 2.9795336002110682e-05,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9481057037689857,
+            "pearson_p_value": 2.9795553991359285e-05,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999996508,
+            "pearson_p_value": 6.494550917951322e-50,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 27,
+        "model_input": "Let $N$ be the greatest four-digit positive integer with the property that whenever one of its digit...",
+        "confidence_comparison": {
+          "file1_mean": 15.879071617126465,
+          "file1_std": 0.6352394325642258,
+          "file1_min": 14.891708374023438,
+          "file1_max": 17.17122459411621,
+          "file2_mean": 16.385628414154052,
+          "file2_std": 0.6717152493194779,
+          "file2_min": 15.297276496887207,
+          "file2_max": 17.7252197265625,
+          "file3_mean": 16.385628604888915,
+          "file3_std": 0.6717151556181076,
+          "file3_min": 15.297276496887207,
+          "file3_max": 17.7252197265625,
+          "file1_vs_file2_mean_diff": -0.5065567970275868,
+          "file1_vs_file3_mean_diff": -0.5065569877624494,
+          "file2_vs_file3_mean_diff": -1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9875239492887907,
+            "pearson_p_value": 1.0441664504096996e-07,
+            "spearman_correlation": 0.8787878787878788,
+            "spearman_p_value": 0.0008138621117322101
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9875239605139828,
+            "pearson_p_value": 1.0441627066343897e-07,
+            "spearman_correlation": 0.8787878787878788,
+            "spearman_p_value": 0.0008138621117322101
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999980342,
+            "pearson_p_value": 6.532821864794022e-47,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 28,
+        "model_input": "Torus $T$ is the surface produced by revolving a circle with radius $3$ around an axis in the plane ...",
+        "confidence_comparison": {
+          "file1_mean": 15.851809978485107,
+          "file1_std": 0.5928362239319628,
+          "file1_min": 15.266976356506348,
+          "file1_max": 16.957319259643555,
+          "file2_mean": 16.675056552886964,
+          "file2_std": 0.6306026732717146,
+          "file2_min": 15.762044906616211,
+          "file2_max": 17.872467041015625,
+          "file3_mean": 16.675056743621827,
+          "file3_std": 0.6306026740992272,
+          "file3_min": 15.762044906616211,
+          "file3_max": 17.872467041015625,
+          "file1_vs_file2_mean_diff": -0.8232465744018569,
+          "file1_vs_file3_mean_diff": -0.8232467651367195,
+          "file2_vs_file3_mean_diff": -1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8961824317098331,
+            "pearson_p_value": 0.0004476136148795171,
+            "spearman_correlation": 0.7939393939393938,
+            "spearman_p_value": 0.0060999233136969115
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8961825814038079,
+            "pearson_p_value": 0.00044761111681065815,
+            "spearman_correlation": 0.7939393939393938,
+            "spearman_p_value": 0.0060999233136969115
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999995882,
+            "pearson_p_value": 1.2565445142490536e-49,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 29,
+        "model_input": "There is a collection of $25$ indistinguishable white chips and $25$ indistinguishable black chips. ...",
+        "confidence_comparison": {
+          "file1_mean": 14.446406364440918,
+          "file1_std": 0.4302053468004767,
+          "file1_min": 13.844907760620117,
+          "file1_max": 15.284186363220215,
+          "file2_mean": 15.13513250350952,
+          "file2_std": 0.3445009283098897,
+          "file2_min": 14.579689979553223,
+          "file2_max": 15.781740188598633,
+          "file3_mean": 15.135132312774658,
+          "file3_std": 0.34450128658423024,
+          "file3_min": 14.57968807220459,
+          "file3_max": 15.781742095947266,
+          "file1_vs_file2_mean_diff": -0.6887261390686028,
+          "file1_vs_file3_mean_diff": -0.6887259483337402,
+          "file2_vs_file3_mean_diff": 1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9784498797580253,
+            "pearson_p_value": 9.193933359104884e-07,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9784499229514773,
+            "pearson_p_value": 9.193860129121631e-07,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999922644,
+            "pearson_p_value": 1.5665772613863538e-44,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      }
+    ],
+    "confidence_statistics": {
+      "file1_total_confidences": 300,
+      "file2_total_confidences": 300,
+      "file3_total_confidences": 300,
+      "file1_overall_mean": 16.652380832036336,
+      "file2_overall_mean": 17.248309288024902,
+      "file3_overall_mean": 17.248309202194214,
+      "file1_overall_std": 1.3682134061088833,
+      "file2_overall_std": 1.333381747470765,
+      "file3_overall_std": 1.3333817868183753
+    },
+    "distribution_analysis": {
+      "file1_percentiles": {
+        "25th": 15.621103048324585,
+        "50th": 16.725457191467285,
+        "75th": 17.617813110351562,
+        "90th": 18.526199340820312,
+        "95th": 18.910005950927733
+      },
+      "file2_percentiles": {
+        "25th": 16.189635276794434,
+        "50th": 17.264344215393066,
+        "75th": 18.18338680267334,
+        "90th": 19.076699447631835,
+        "95th": 19.606002044677734
+      },
+      "file3_percentiles": {
+        "25th": 16.18963384628296,
+        "50th": 17.26434326171875,
+        "75th": 18.183388233184814,
+        "90th": 19.076699447631835,
+        "95th": 19.606002044677734
+      }
+    },
+    "outlier_analysis": {
+      "file1_outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "lower_bound": 12.626037955284119,
+        "upper_bound": 20.61287820339203,
+        "outlier_values": []
+      },
+      "file2_outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "lower_bound": 13.199007987976074,
+        "upper_bound": 21.1740140914917,
+        "outlier_values": []
+      },
+      "file3_outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "lower_bound": 13.199002265930176,
+        "upper_bound": 21.174019813537598,
+        "outlier_values": []
+      }
+    }
+  },
+  "visualization_path": "./three_way_confidence_comparison_aime_0.6b_0.6b_unconditional_standalone_conditional.png"
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "problem_id": 188,
+    "model_input": "Hillary has eleven coins, all dimes and nickels. In total, the coins are worth 75 cents. How many nickels does she have?\nPlease reason step by step, and put your final answer within \\boxed{}.",
+    "outputs": [
+      {
+        "output_id": 1,
+        "output_sequence": "We are told that Hillary has **11 coins**, all either **dimes** (10 cents) or **nickels** (5 cents), and the **total value of the coins is 75 cents**. We are asked to find how many **nickels** she has.\n\n---\n\n### Step 1: Define Variables\n\nLet:\n- $ n $ = number of **nickels**\n- $ d $ = number of **dimes**\n\nWe know:\n\n1. Total number of coins:  \n   $$\n   n + d = 11 \\tag{1}\n   $$\n\n2. Total value in cents:  \n   $$\n   5n + 10d = 75 \\tag{2}\n   $$\n\n---\n\n### Step 2: Solve the System of Equations\n\nWe can use substitution or elimination. Let's use **elimination**.\n\nFrom equation (1):  \n$$\nn = 11 - d\n$$\n\nSubstitute into equation (2):\n\n$$\n5(11 - d) + 10d = 75\n$$\n\nSimplify:\n\n$$\n55 - 5d + 10d = 75\n$$\n$$\n55 + 5d = 75\n$$\n$$\n5d = 75 - 55 = 20\n$$\n$$\nd = 4\n$$\n\nNow substitute back into equation (1) to find $ n $:\n\n$$\nn = 11 - d = 11 - 4 = 7\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{7}\n$$\n\nHillary has **7 nickels**.",
+        "logic_metric": 40.09065545022304
+      },
+      {
+        "output_id": 2,
+        "output_sequence": "We are given the following:\n\n- Hillary has **11 coins**.\n- All the coins are **dimes** (10 cents each) or **nickels** (5 cents each).\n- The total value of the coins is **75 cents**.\n\nWe are asked to find how many **nickels** Hillary has.\n\n---\n\n### Step 1: Let\u2019s define variables\n\nLet:\n- $ x $ = number of **nickels**\n- $ y $ = number of **dimes**\n\nWe know two things:\n\n1. Total number of coins:  \n   $$\n   x + y = 11\n   $$\n\n2. Total value of coins:  \n   $$\n   5x + 10y = 75\n   $$\n\n---\n\n### Step 2: Solve the system of equations\n\nFrom the first equation:\n$$\nx + y = 11 \\Rightarrow y = 11 - x\n$$\n\nSubstitute into the second equation:\n$$\n5x + 10(11 - x) = 75\n$$\n\nSimplify:\n$$\n5x + 110 - 10x = 75\n$$\n\nCombine like terms:\n$$\n-5x + 110 = 75\n$$\n\nSubtract 110 from both sides:\n$$\n-5x = -35\n$$\n\nDivide both sides by -5:\n$$\nx = 7\n$$\n\n---\n\n### Step 3: Final Answer\n\nHillary has $ \\boxed{7} $ nickels.",
+        "logic_metric": 9.83326863097318
+      },
+      {
+        "output_id": 3,
+        "output_sequence": "We are given:\n\n- Hillary has **11 coins**, all **dimes** and **nickels**.\n- The total value of the coins is **75 cents**.\n\nWe are to find how many of those coins are **nickels**.\n\n---\n\n### Step 1: Define variables\n\nLet:\n- $ n $ = number of **nickels**\n- $ d $ = number of **dimes**\n\nWe are told:\n1. $ n + d = 11 $  (total number of coins)\n2. $ 5n + 10d = 75 $  (total value in cents)\n\n---\n\n### Step 2: Solve the system of equations\n\nFrom the first equation:\n$$\nn + d = 11 \\Rightarrow n = 11 - d\n$$\n\nSubstitute into the second equation:\n$$\n5(11 - d) + 10d = 75\n$$\n\nSimplify:\n$$\n55 - 5d + 10d = 75 \\\\\n55 + 5d = 75\n$$\n\nSubtract 55 from both sides:\n$$\n5d = 20\n$$\n\nDivide both sides by 5:\n$$\nd = 4\n$$\n\nNow substitute back into $ n = 11 - d $:\n$$\nn = 11 - 4 = 7\n$$\n\n---\n\n### \u2705 Final Answer:\n$$\n\\boxed{7}\n$$\n\nHillary has **7 nickels**.",
+        "logic_metric": 4.566386304211846
+      },
+      {
+        "output_id": 4,
+        "output_sequence": "We are given:\n\n- Hillary has **11 coins**, all **dimes** and **nickels**.\n- The total value of the coins is **75 cents**.\n- We need to find the **number of nickels**.\n\n---\n\n### Step 1: Define variables\n\nLet:\n\n- $ d $ = number of **dimes**\n- $ n $ = number of **nickels**\n\nWe know:\n\n- Total number of coins:  \n  $$\n  d + n = 11 \\quad \\text{(Equation 1)}\n  $$\n\n- Total value in cents:  \n  $$\n  10d + 5n = 75 \\quad \\text{(Equation 2)}\n  $$\n\n---\n\n### Step 2: Solve the system of equations\n\nFrom **Equation 1**:\n\n$$\nd = 11 - n\n$$\n\nNow substitute $ d = 11 - n $ into **Equation 2**:\n\n$$\n10(11 - n) + 5n = 75\n$$\n\nDistribute:\n\n$$\n110 - 10n + 5n = 75\n$$\n\nCombine like terms:\n\n$$\n110 - 5n = 75\n$$\n\nSubtract 110 from both sides:\n\n$$\n-5n = 75 - 110 = -35\n$$\n\nDivide both sides by -5:\n\n$$\nn = \\frac{-35}{-5} = 7\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{7}\n$$\n\nHillary has **7 nickels**.",
+        "logic_metric": -17.272672653198242
+      },
+      {
+        "output_id": 5,
+        "output_sequence": "We are told:\n\n- Hillary has **11 coins**.\n- All the coins are **dimes** (10 cents) or **nickels** (5 cents).\n- The total value of the coins is **75 cents**.\n\nWe are to find **how many nickels** Hillary has.\n\n---\n\n### Step 1: Define variables\n\nLet:\n- $ n $ = number of nickels\n- $ d $ = number of dimes\n\nWe are given:\n\n1. $ n + d = 11 $  (total number of coins)\n2. $ 5n + 10d = 75 $  (total value of the coins in cents)\n\n---\n\n### Step 2: Solve the system of equations\n\nFrom equation (1):  \n$$\nn = 11 - d\n$$\n\nSubstitute into equation (2):\n\n$$\n5(11 - d) + 10d = 75\n$$\n\nSimplify:\n\n$$\n55 - 5d + 10d = 75\n$$\n\n$$\n55 + 5d = 75\n$$\n\nSubtract 55 from both sides:\n\n$$\n5d = 20\n$$\n\nDivide both sides by 5:\n\n$$\nd = 4\n$$\n\nNow substitute back into $ n = 11 - d $:\n\n$$\nn = 11 - 4 = 7\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{7}\n$$\n\nHillary has **7 nickels**.",
+        "logic_metric": 4.924987081081781
+      },
+      {
+        "output_id": 6,
+        "output_sequence": "We are told that Hillary has **11 coins** in total, and all are **dimes (10 cents)** or **nickels (5 cents)**. The total value of these coins is **75 cents**.\n\n---\n\n### Step 1: Define Variables\nLet:\n- $ n $ = number of nickels (5 cents each)\n- $ d $ = number of dimes (10 cents each)\n\nWe are given:\n1. $ n + d = 11 $ (total number of coins)\n2. $ 5n + 10d = 75 $ (total value in cents)\n\n---\n\n### Step 2: Solve the System of Equations\n\nFrom equation (1):\n$$\nn + d = 11 \\Rightarrow d = 11 - n\n$$\n\nSubstitute into equation (2):\n$$\n5n + 10(11 - n) = 75\n$$\n\nSimplify:\n$$\n5n + 110 - 10n = 75\n$$\n$$\n-5n + 110 = 75\n$$\n$$\n-5n = 75 - 110 = -35\n$$\n$$\nn = \\frac{-35}{-5} = 7\n$$\n\n---\n\n### Step 3: Find the Number of Dimes\n\nUsing $ d = 11 - n $:\n$$\nd = 11 - 7 = 4\n$$\n\n---\n\n### Step 4: Verify the Solution\n\n- Nickels: 7 \u00d7 5 = 35 cents\n- Dimes: 4 \u00d7 10 = 40 cents\n- Total = 35 + 40 = **75 cents** \u2714\ufe0f\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{7}\n$$\n\nHillary has **7 nickels**.",
+        "logic_metric": 45.84236065001778
+      },
+      {
+        "output_id": 7,
+        "output_sequence": "We are given:\n\n- Hillary has **11 coins**, all **dimes** and **nickels**.\n- The **total value** of the coins is **75 cents**.\n- We are to find how many **nickels** she has.\n\n---\n\n### Step 1: Define variables\n\nLet:\n- $ n $ = number of **nickels**\n- $ d $ = number of **dimes**\n\nFrom the problem:\n1. $ n + d = 11 $  (total number of coins)\n2. $ 5n + 10d = 75 $  (total value in cents)\n\n---\n\n### Step 2: Solve the system of equations\n\nFrom equation (1):\n$$\nn + d = 11 \\Rightarrow n = 11 - d\n$$\n\nSubstitute into equation (2):\n$$\n5(11 - d) + 10d = 75\n$$\n\nSimplify:\n$$\n55 - 5d + 10d = 75\n$$\n$$\n55 + 5d = 75\n$$\n$$\n5d = 75 - 55 = 20\n$$\n$$\nd = \\frac{20}{5} = 4\n$$\n\nNow substitute back to find $ n $:\n$$\nn = 11 - d = 11 - 4 = 7\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{7}\n$$\n\nHillary has **7 nickels**.",
+        "logic_metric": 4.429526227866518
+      },
+      {
+        "output_id": 8,
+        "output_sequence": "We are given the following information:\n\n- Hillary has **11 coins**, all either **dimes** (10 cents) or **nickels** (5 cents).\n- The total value of the coins is **75 cents**.\n- We are to find how many **nickels** she has.\n\n---\n\n### Step 1: Define variables\n\nLet:\n\n- $ x $ = number of **nickels**\n- $ y $ = number of **dimes**\n\nWe are given two pieces of information:\n\n1. The total number of coins:  \n   $$\n   x + y = 11\n   $$\n\n2. The total value in cents:  \n   $$\n   5x + 10y = 75\n   $$\n\n---\n\n### Step 2: Solve the system of equations\n\nFrom the first equation:\n\n$$\nx = 11 - y\n$$\n\nSubstitute into the second equation:\n\n$$\n5(11 - y) + 10y = 75\n$$\n\nSimplify:\n\n$$\n55 - 5y + 10y = 75\n$$\n\n$$\n55 + 5y = 75\n$$\n\n$$\n5y = 75 - 55 = 20\n$$\n\n$$\ny = 4\n$$\n\nNow substitute back to find $ x $:\n\n$$\nx = 11 - y = 11 - 4 = 7\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{7}\n$$\n\nHillary has **7 nickels**.",
+        "logic_metric": 7.510264828079016
+      },
+      {
+        "output_id": 9,
+        "output_sequence": "We are given the following information:\n\n- Hillary has **11 coins**, all **dimes** and **nickels**.\n- The total value of the coins is **75 cents**.\n- We are to find how many **nickels** she has.\n\n---\n\n### Step 1: Define variables\n\nLet:\n- $ n $ = number of **nickels**\n- $ d $ = number of **dimes**\n\nWe know:\n1. $ n + d = 11 $  \u2192 total number of coins\n2. $ 5n + 10d = 75 $ \u2192 total value of coins (since nickels are 5 cents and dimes are 10 cents)\n\n---\n\n### Step 2: Solve the system of equations\n\nFrom equation (1):  \n$$\nn = 11 - d\n$$\n\nSubstitute into equation (2):\n$$\n5(11 - d) + 10d = 75\n$$\n\nSimplify:\n$$\n55 - 5d + 10d = 75\n$$\n$$\n55 + 5d = 75\n$$\n\nSubtract 55 from both sides:\n$$\n5d = 20\n$$\n\nDivide by 5:\n$$\nd = 4\n$$\n\nSo there are **4 dimes**.\n\nNow find $ n $:\n$$\nn = 11 - d = 11 - 4 = 7\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{7}\n$$\n\nHillary has **7 nickels**.",
+        "logic_metric": 12.933070171198324
+      },
+      {
+        "output_id": 10,
+        "output_sequence": "We are given:\n\n- Hillary has **11 coins**, all **dimes** and **nickels**.\n- The total value of the coins is **75 cents**.\n- We are asked to find out how many **nickels** she has.\n\n---\n\n### Step 1: Define Variables\n\nLet:\n- $ n $ = number of **nickels** (5 cents each)\n- $ d $ = number of **dimes** (10 cents each)\n\nFrom the problem:\n- Total number of coins:  \n  $$\n  n + d = 11 \\tag{1}\n  $$\n- Total value of the coins:  \n  $$\n  5n + 10d = 75 \\tag{2}\n  $$\n\n---\n\n### Step 2: Solve the System of Equations\n\nWe can use equation (1) to express $ n $ in terms of $ d $:\n\n$$\nn = 11 - d\n$$\n\nNow substitute this into equation (2):\n\n$$\n5(11 - d) + 10d = 75\n$$\n\nSimplify:\n\n$$\n55 - 5d + 10d = 75\n$$\n\n$$\n55 + 5d = 75\n$$\n\nSubtract 55 from both sides:\n\n$$\n5d = 20\n$$\n\nDivide both sides by 5:\n\n$$\nd = 4\n$$\n\nNow substitute back into equation (1):\n\n$$\nn = 11 - d = 11 - 4 = 7\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{7}\n$$\n\nHillary has **7 nickels**.",
+        "logic_metric": -17.233455657958984
+      }
+    ]
+  }
+]

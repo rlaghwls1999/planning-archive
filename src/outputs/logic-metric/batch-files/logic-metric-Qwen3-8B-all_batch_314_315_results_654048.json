@@ -1,0 +1,58 @@
+[
+  {
+    "problem_id": 315,
+    "model_input": "The point $(0,0)$ is reflected over the vertical line $x=1$.  When its image is then reflected over the line $y=2$, what is the resulting point?\n\nWrite your answer in the form $(x, y)$ where $x$ and $y$ are real numbers.\nPlease reason step by step, and put your final answer within \\boxed{}.",
+    "outputs": [
+      {
+        "output_id": 1,
+        "output_sequence": "We are given the point $(0, 0)$, and we need to find the result after reflecting it over the vertical line $x = 1$, and then reflecting the image over the line $y = 2$.\n\n---\n\n### **Step 1: Reflect the point over the vertical line $x = 1$**\n\nTo reflect a point over a vertical line $x = a$, the rule is:\n\n$$\n(x, y) \\rightarrow (2a - x, y)\n$$\n\nHere, $a = 1$, so:\n\n$$\n(0, 0) \\rightarrow (2(1) - 0, 0) = (2, 0)\n$$\n\nSo after the first reflection, the point is at **$(2, 0)$**.\n\n---\n\n### **Step 2: Reflect the result over the horizontal line $y = 2$**\n\nTo reflect a point over a horizontal line $y = b$, the rule is:\n\n$$\n(x, y) \\rightarrow (x, 2b - y)\n$$\n\nHere, $b = 2$, so:\n\n$$\n(2, 0) \\rightarrow (2, 2(2) - 0) = (2, 4)\n$$\n\n---\n\n### **Final Answer**\n\n$$\n\\boxed{(2, 4)}\n$$",
+        "logic_metric": -17.541128158569336
+      },
+      {
+        "output_id": 2,
+        "output_sequence": "We are given a point $(0, 0)$ and asked to find the final image after two reflections:  \n1. First, reflect the point over the vertical line $x = 1$.  \n2. Then, reflect the result over the horizontal line $y = 2$.\n\n---\n\n### Step 1: Reflect $(0, 0)$ over the line $x = 1$\n\nThe formula for reflecting a point $(x, y)$ over a vertical line $x = a$ is:\n\n$$\n(x', y') = (2a - x, y)\n$$\n\nSo, reflecting $(0, 0)$ over $x = 1$:\n\n$$\nx' = 2(1) - 0 = 2, \\quad y' = 0\n$$\n\nSo the image is:\n\n$$\n(2, 0)\n$$\n\n---\n\n### Step 2: Reflect $(2, 0)$ over the line $y = 2$\n\nThe formula for reflecting a point $(x, y)$ over a horizontal line $y = b$ is:\n\n$$\n(x', y') = (x, 2b - y)\n$$\n\nSo, reflecting $(2, 0)$ over $y = 2$:\n\n$$\nx' = 2, \\quad y' = 2(2) - 0 = 4\n$$\n\nSo the final image is:\n\n$$\n(2, 4)\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{(2, 4)}\n$$",
+        "logic_metric": 54.74921801281562
+      },
+      {
+        "output_id": 3,
+        "output_sequence": "We are given a point $(0,0)$, and we are asked to reflect it first over the vertical line $x=1$, and then reflect the image over the line $y=2$. Let's go through this step by step.\n\n---\n\n### **Step 1: Reflect the point $(0,0)$ over the vertical line $x = 1$**\n\nWhen reflecting a point $(x, y)$ over the vertical line $x = a$, the x-coordinate of the point is reflected over $a$, while the y-coordinate remains the same.\n\nThe reflection of a point $x$ over the line $x = a$ is given by:\n\n$$\nx' = 2a - x\n$$\n\nSo here, the original point is $(0, 0)$, and we are reflecting over the line $x = 1$:\n\n$$\nx' = 2(1) - 0 = 2\n$$\n$$\ny' = 0\n$$\n\nSo, the image after the first reflection is:\n\n$$\n(2, 0)\n$$\n\n---\n\n### **Step 2: Reflect the point $(2, 0)$ over the horizontal line $y = 2$**\n\nNow we reflect $(2, 0)$ over the line $y = 2$. The formula for reflecting a point $(x, y)$ over the horizontal line $y = b$ is:\n\n$$\ny' = 2b - y\n$$\n\nSo here:\n\n$$\ny' = 2(2) - 0 = 4\n$$\n$$\nx' = 2\n$$\n\nSo, the final image after the second reflection is:\n\n$$\n(2, 4)\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{(2, 4)}\n$$",
+        "logic_metric": -17.60439109802246
+      },
+      {
+        "output_id": 4,
+        "output_sequence": "We are given the following steps:\n\n1. Reflect the point $(0,0)$ over the **vertical line** $x = 1$.\n2. Then reflect the result over the **horizontal line** $y = 2$.\n\n---\n\n### **Step 1: Reflect $(0,0)$ over the vertical line $x = 1$**\n\nTo reflect a point $(x, y)$ over a **vertical line** $x = a$, the **x-coordinate** changes according to the formula:\n\n$$\nx' = 2a - x\n$$\n\nSo for $(0, 0)$ and line $x = 1$, we have:\n\n$$\nx' = 2(1) - 0 = 2\n$$\n$$\ny' = 0\n$$\n\nSo the image after the first reflection is:\n\n$$\n(2, 0)\n$$\n\n---\n\n### **Step 2: Reflect $(2, 0)$ over the horizontal line $y = 2$**\n\nTo reflect a point $(x, y)$ over a **horizontal line** $y = b$, the **y-coordinate** changes according to the formula:\n\n$$\ny' = 2b - y\n$$\n\nSo for $(2, 0)$ and line $y = 2$, we have:\n\n$$\nx' = 2\n$$\n$$\ny' = 2(2) - 0 = 4\n$$\n\nSo the final image is:\n\n$$\n(2, 4)\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{(2, 4)}\n$$",
+        "logic_metric": 68.44248220170084
+      },
+      {
+        "output_id": 5,
+        "output_sequence": "We are given the point $ (0, 0) $, and asked to reflect it:\n\n1. **First**, over the vertical line $ x = 1 $\n2. **Then**, over the horizontal line $ y = 2 $\n\n---\n\n### **Step 1: Reflect (0, 0) over the vertical line $ x = 1 $**\n\nWhen a point is reflected over a **vertical line** $ x = a $, the **x-coordinate** changes, while the **y-coordinate** remains the same.\n\nThe distance from $ (0, 0) $ to $ x = 1 $ is:\n$$\n|0 - 1| = 1\n$$\nTo reflect, we move the same distance on the other side of the line:\n\n$$\nx' = 1 + (1 - 0) = 2\n$$\n\nSo, the image after the first reflection is:\n$$\n(2, 0)\n$$\n\n---\n\n### **Step 2: Reflect $ (2, 0) $ over the horizontal line $ y = 2 $**\n\nWhen a point is reflected over a **horizontal line** $ y = b $, the **y-coordinate** changes, while the **x-coordinate** remains the same.\n\nThe distance from $ (2, 0) $ to $ y = 2 $ is:\n$$\n|0 - 2| = 2\n$$\nTo reflect, we move the same distance on the other side of the line:\n\n$$\ny' = 2 + (2 - 0) = 4\n$$\n\nSo, the final image after both reflections is:\n$$\n(2, 4)\n$$\n\n---\n\n### \u2705 Final Answer:\n$$\n\\boxed{(2, 4)}\n$$",
+        "logic_metric": 55.54942128454377
+      },
+      {
+        "output_id": 6,
+        "output_sequence": "We are given a point $(0, 0)$, and asked to find the resulting point after reflecting it:\n\n1. **First**, reflect the point over the vertical line $x = 1$.\n2. **Then**, reflect the result over the horizontal line $y = 2$.\n\n---\n\n### **Step 1: Reflect $(0, 0)$ over the vertical line $x = 1$**\n\nTo reflect a point $(x, y)$ over a vertical line $x = a$, the formula for the reflected point is:\n\n$$\n(x', y) = (2a - x, y)\n$$\n\nHere, $a = 1$, and the point is $(0, 0)$, so:\n\n$$\nx' = 2(1) - 0 = 2 \\\\\ny' = 0\n$$\n\nSo the image after the first reflection is:\n\n$$\n(2, 0)\n$$\n\n---\n\n### **Step 2: Reflect $(2, 0)$ over the horizontal line $y = 2$**\n\nTo reflect a point $(x, y)$ over a horizontal line $y = b$, the formula is:\n\n$$\n(x, y') = (x, 2b - y)\n$$\n\nHere, $b = 2$, and the point is $(2, 0)$, so:\n\n$$\nx' = 2 \\\\\ny' = 2(2) - 0 = 4\n$$\n\nSo the image after the second reflection is:\n\n$$\n(2, 4)\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{(2, 4)}\n$$",
+        "logic_metric": 52.57365109745115
+      },
+      {
+        "output_id": 7,
+        "output_sequence": "We are given a point $(0, 0)$, and we are asked to perform two reflections:\n\n1. First, reflect the point over the vertical line $x = 1$.\n2. Then, reflect the resulting point over the line $y = 2$.\n\nLet's do this **step-by-step**.\n\n---\n\n### **Step 1: Reflect $(0, 0)$ over the vertical line $x = 1$**\n\nTo reflect a point over a vertical line $x = a$, the formula is:\n\n$$\n(x', y') = (2a - x, y)\n$$\n\nSo, for $x = 1$ and point $(0, 0)$:\n\n$$\nx' = 2(1) - 0 = 2 \\\\\ny' = 0\n$$\n\nSo, the reflected point is:\n\n$$\n(2, 0)\n$$\n\n---\n\n### **Step 2: Reflect $(2, 0)$ over the horizontal line $y = 2$**\n\nTo reflect a point over a horizontal line $y = b$, the formula is:\n\n$$\n(x', y') = (x, 2b - y)\n$$\n\nSo, for $y = 2$ and point $(2, 0)$:\n\n$$\nx' = 2 \\\\\ny' = 2(2) - 0 = 4\n$$\n\nSo, the resulting point is:\n\n$$\n(2, 4)\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{(2, 4)}\n$$",
+        "logic_metric": 46.259636811515065
+      },
+      {
+        "output_id": 8,
+        "output_sequence": "We are given a point $(0, 0)$, and we are to reflect it over two lines:\n\n1. First, reflect over the vertical line $x = 1$.\n2. Then reflect the image over the horizontal line $y = 2$.\n\n---\n\n### **Step 1: Reflect the point over the vertical line $x = 1$**\n\nWhen you reflect a point over a **vertical line** $x = a$, the **x-coordinate** of the point changes such that:\n\n$$\nx' = 2a - x\n$$\n\nSo, for point $(0, 0)$ and line $x = 1$:\n\n$$\nx' = 2(1) - 0 = 2 \\Rightarrow \\text{New point is } (2, 0)\n$$\n\n---\n\n### **Step 2: Reflect the point $(2, 0)$ over the line $y = 2$**\n\nNow reflect over the **horizontal line** $y = b$. The **y-coordinate** changes as:\n\n$$\ny' = 2b - y\n$$\n\nFor point $(2, 0)$ and line $y = 2$:\n\n$$\ny' = 2(2) - 0 = 4 \\Rightarrow \\text{New point is } (2, 4)\n$$\n\n---\n\n### **Final Answer:**\n\n$$\n\\boxed{(2, 4)}\n$$",
+        "logic_metric": 37.14181408826289
+      },
+      {
+        "output_id": 9,
+        "output_sequence": "We are given a point $(0, 0)$, and we need to reflect it first over the **vertical line** $x = 1$, and then reflect the resulting image over the **horizontal line** $y = 2$. Let's do this **step by step**.\n\n---\n\n### **Step 1: Reflect $(0, 0)$ over the vertical line $x = 1$**\n\nTo reflect a point $(x, y)$ over a vertical line $x = a$, we use the formula:\n\n$$\n(x', y') = (2a - x, y)\n$$\n\nSo, for point $(0, 0)$ and line $x = 1$:\n\n$$\nx' = 2(1) - 0 = 2 \\\\\ny' = 0\n$$\n\nSo the image after the first reflection is:\n\n$$\n(2, 0)\n$$\n\n---\n\n### **Step 2: Reflect $(2, 0)$ over the horizontal line $y = 2$**\n\nTo reflect a point $(x, y)$ over a horizontal line $y = b$, we use the formula:\n\n$$\n(x', y') = (x, 2b - y)\n$$\n\nSo, for point $(2, 0)$ and line $y = 2$:\n\n$$\nx' = 2 \\\\\ny' = 2(2) - 0 = 4\n$$\n\nSo the final image after the second reflection is:\n\n$$\n(2, 4)\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{(2, 4)}\n$$",
+        "logic_metric": -17.5759220123291
+      },
+      {
+        "output_id": 10,
+        "output_sequence": "We are given a point $(0, 0)$, and it undergoes two reflections:\n\n1. **First reflection:** over the vertical line $x = 1$\n2. **Second reflection:** over the horizontal line $y = 2$\n\nWe'll perform the reflections step-by-step.\n\n---\n\n### **Step 1: Reflect $(0, 0)$ over the vertical line $x = 1$**\n\nTo reflect a point over a **vertical line** $x = a$, the rule is:\n\n$$\n(x, y) \\rightarrow (2a - x, y)\n$$\n\nApply this to the point $(0, 0)$ with $a = 1$:\n\n$$\n(0, 0) \\rightarrow (2 \\cdot 1 - 0, 0) = (2, 0)\n$$\n\nSo after the first reflection, the point becomes:\n\n$$\n(2, 0)\n$$\n\n---\n\n### **Step 2: Reflect $(2, 0)$ over the horizontal line $y = 2$**\n\nTo reflect a point over a **horizontal line** $y = b$, the rule is:\n\n$$\n(x, y) \\rightarrow (x, 2b - y)\n$$\n\nApply this to the point $(2, 0)$ with $b = 2$:\n\n$$\n(2, 0) \\rightarrow (2, 2 \\cdot 2 - 0) = (2, 4)\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{(2, 4)}\n$$",
+        "logic_metric": 36.803019903703444
+      }
+    ]
+  }
+]

@@ -1,0 +1,3522 @@
+{
+  "file_paths": {
+    "file1": "../benchmarks/gpqa/self-certainty/confidence-lists/unconditional/gpqa-results8b-confidence8b-unconditional-confidence-list.json",
+    "file2": "../benchmarks/gpqa/self-certainty/confidence-lists/standalone/gpqa-results8b-confidence8b-standalone-confidence-list.json",
+    "file3": "../benchmarks/gpqa/self-certainty/confidence-lists/conditional/gpqa-results8b-confidence8b-conditional-confidence-list.json"
+  },
+  "metrics": {
+    "metric1": "unconditional",
+    "metric2": "standalone",
+    "metric3": "conditional"
+  },
+  "benchmark_info": {
+    "benchmark": "gpqa",
+    "results_size": "8b",
+    "confidence_size": "8b"
+  },
+  "three_way_correlation_analysis": {
+    "file_counts": [
+      1980,
+      820,
+      1980
+    ],
+    "correlation_results": {
+      "unconditional_vs_standalone": {
+        "pearson_correlation": 0.8359946244203261,
+        "pearson_p_value": 2.1055233182349285e-215,
+        "spearman_correlation": 0.825021619894024,
+        "spearman_p_value": 5.860720190652235e-205,
+        "list1_length": 1980,
+        "list2_length": 820,
+        "truncated_length": 820
+      },
+      "unconditional_vs_conditional": {
+        "pearson_correlation": 0.7571594189482532,
+        "pearson_p_value": 0.0,
+        "spearman_correlation": 0.8378599434603073,
+        "spearman_p_value": 0.0,
+        "list1_length": 1980,
+        "list2_length": 1980,
+        "truncated_length": 1980
+      },
+      "standalone_vs_conditional": {
+        "pearson_correlation": 0.9999999999998219,
+        "pearson_p_value": 0.0,
+        "spearman_correlation": 0.9999999999999999,
+        "spearman_p_value": 0.0,
+        "list1_length": 820,
+        "list2_length": 1980,
+        "truncated_length": 820
+      },
+      "overall": {
+        "mean_pearson": 0.8643846811228005,
+        "mean_spearman": 0.8876271877847771,
+        "std_pearson": 0.10115131714760534,
+        "std_spearman": 0.07963224778888865,
+        "min_length": 820
+      }
+    },
+    "interpretation": {
+      "overall_strength": "strong positive",
+      "mean_pearson_correlation": 0.8643846811228005,
+      "mean_spearman_correlation": 0.8876271877847771
+    }
+  },
+  "fine_grained_analysis": {
+    "question_comparisons": [
+      {
+        "question_index": 0,
+        "model_input": "Two quantum states with energies E1 and E2 have a lifetime of 10^-9 sec and 10^-8 sec, respectively....",
+        "confidence_comparison": {
+          "file1_mean": 21.826956367492677,
+          "file1_std": 1.0016680247358043,
+          "file1_min": 20.29935646057129,
+          "file1_max": 23.45107650756836,
+          "file2_mean": 25.08631820678711,
+          "file2_std": 1.1675157693729343,
+          "file2_min": 23.276262283325195,
+          "file2_max": 27.264808654785156,
+          "file3_mean": 25.086318588256837,
+          "file3_std": 1.167515287531652,
+          "file3_min": 23.276264190673828,
+          "file3_max": 27.264808654785156,
+          "file1_vs_file2_mean_diff": -3.2593618392944315,
+          "file1_vs_file3_mean_diff": -3.25936222076416,
+          "file2_vs_file3_mean_diff": -3.814697286941282e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8323501105029959,
+            "pearson_p_value": 0.0028082397539347663,
+            "spearman_correlation": 0.7575757575757575,
+            "spearman_p_value": 0.011143446799694208
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8323501489823045,
+            "pearson_p_value": 0.0028082373138193046,
+            "spearman_correlation": 0.7575757575757575,
+            "spearman_p_value": 0.011143446799694208
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999998718,
+            "pearson_p_value": 1.18699889027316e-51,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 1,
+        "model_input": "trans-cinnamaldehyde was treated with methylmagnesium bromide, forming product 1.\n\n1 was treated wit...",
+        "confidence_comparison": {
+          "file1_mean": 17.570682334899903,
+          "file1_std": 0.9547871440435731,
+          "file1_min": 16.543222427368164,
+          "file1_max": 19.117229461669922,
+          "file2_mean": 19.213482093811034,
+          "file2_std": 1.6048733869271121,
+          "file2_min": 17.60869789123535,
+          "file2_max": 22.233074188232422,
+          "file3_mean": 19.21348171234131,
+          "file3_std": 1.6048737623965539,
+          "file3_min": 17.60869789123535,
+          "file3_max": 22.233074188232422,
+          "file1_vs_file2_mean_diff": -1.6427997589111314,
+          "file1_vs_file3_mean_diff": -1.6427993774414062,
+          "file2_vs_file3_mean_diff": 3.8146972514141453e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9823435003226054,
+            "pearson_p_value": 4.16260168944406e-07,
+            "spearman_correlation": 0.9393939393939393,
+            "spearman_p_value": 5.484052998513666e-05
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9823434806282799,
+            "pearson_p_value": 4.162620162572701e-07,
+            "spearman_correlation": 0.9393939393939393,
+            "spearman_p_value": 5.484052998513666e-05
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999997728,
+            "pearson_p_value": 1.1647735341683988e-50,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 2,
+        "model_input": "A spin-half particle is in a linear superposition 0.5|\\uparrow\\rangle+sqrt(3)/2|\\downarrow\\rangle of...",
+        "confidence_comparison": {
+          "file1_mean": 24.960868263244627,
+          "file1_std": 1.0804396863480346,
+          "file1_min": 22.15980339050293,
+          "file1_max": 26.40035057067871,
+          "file2_mean": 27.574576568603515,
+          "file2_std": 1.0126572235880886,
+          "file2_min": 25.26123046875,
+          "file2_max": 28.88016128540039,
+          "file3_mean": 27.574576950073244,
+          "file3_std": 1.012657299972917,
+          "file3_min": 25.26123046875,
+          "file3_max": 28.88016128540039,
+          "file1_vs_file2_mean_diff": -2.6137083053588874,
+          "file1_vs_file3_mean_diff": -2.613708686828616,
+          "file2_vs_file3_mean_diff": -3.814697286941282e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8462715587263061,
+            "pearson_p_value": 0.002020895377920334,
+            "spearman_correlation": 0.6484848484848483,
+            "spearman_p_value": 0.04254012768448945
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8462720566530308,
+            "pearson_p_value": 0.002020870474386773,
+            "spearman_correlation": 0.6484848484848483,
+            "spearman_p_value": 0.04254012768448945
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999979452,
+            "pearson_p_value": 7.799323599530519e-47,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 3,
+        "model_input": "In a parallel universe where a magnet can have an isolated North or South pole, Maxwell\u2019s equations ...",
+        "confidence_comparison": {
+          "file1_mean": 20.56175136566162,
+          "file1_std": 2.8681203872188092,
+          "file1_min": 16.662282943725586,
+          "file1_max": 23.63956069946289,
+          "file2_mean": 26.820155525207518,
+          "file2_std": 3.9355897171807777,
+          "file2_min": 21.547582626342773,
+          "file2_max": 31.059715270996094,
+          "file3_mean": 26.820155715942384,
+          "file3_std": 3.9355895560683214,
+          "file3_min": 21.547582626342773,
+          "file3_max": 31.059715270996094,
+          "file1_vs_file2_mean_diff": -6.258404159545897,
+          "file1_vs_file3_mean_diff": -6.258404350280763,
+          "file2_vs_file3_mean_diff": -1.9073486612342094e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9646542280660235,
+            "pearson_p_value": 6.543153220902288e-06,
+            "spearman_correlation": 0.709090909090909,
+            "spearman_p_value": 0.021665923367532435
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9646542574725024,
+            "pearson_p_value": 6.543131680126117e-06,
+            "spearman_correlation": 0.709090909090909,
+            "spearman_p_value": 0.021665923367532435
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999998023,
+            "pearson_p_value": 6.672659839284844e-51,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 4,
+        "model_input": "Calculate the eigenvector of a quantum mechanical operator $\\vec{P}$ for a muon along an arbitrary d...",
+        "confidence_comparison": {
+          "file1_mean": 21.904986763000487,
+          "file1_std": 0.9547511953148782,
+          "file1_min": 19.599153518676758,
+          "file1_max": 23.14070701599121,
+          "file2_mean": 23.46523036956787,
+          "file2_std": 0.8150289099672361,
+          "file2_min": 21.49626350402832,
+          "file2_max": 24.571273803710938,
+          "file3_mean": 23.46523036956787,
+          "file3_std": 0.8150289549390926,
+          "file3_min": 21.49626350402832,
+          "file3_max": 24.571273803710938,
+          "file1_vs_file2_mean_diff": -1.5602436065673828,
+          "file1_vs_file3_mean_diff": -1.5602436065673828,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8774250003136199,
+            "pearson_p_value": 0.0008496321228202454,
+            "spearman_correlation": 0.7212121212121211,
+            "spearman_p_value": 0.018573155089460208
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8774253990521839,
+            "pearson_p_value": 0.0008496214929536542,
+            "spearman_correlation": 0.7212121212121211,
+            "spearman_p_value": 0.018573155089460208
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999989062,
+            "pearson_p_value": 6.262050840580048e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 5,
+        "model_input": "A quantum mechanical particle of mass m moves in two dimensions in the following potential, as a fun...",
+        "confidence_comparison": {
+          "file1_mean": 19.272620010375977,
+          "file1_std": 0.8696889504067054,
+          "file1_min": 18.36923599243164,
+          "file1_max": 21.218935012817383,
+          "file2_mean": 20.896605682373046,
+          "file2_std": 1.0057121664425575,
+          "file2_min": 19.568632125854492,
+          "file2_max": 23.006744384765625,
+          "file3_mean": 20.896605682373046,
+          "file3_std": 1.0057121664425575,
+          "file3_min": 19.568632125854492,
+          "file3_max": 23.006744384765625,
+          "file1_vs_file2_mean_diff": -1.623985671997069,
+          "file1_vs_file3_mean_diff": -1.623985671997069,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8199361019849339,
+            "pearson_p_value": 0.003678082072446688,
+            "spearman_correlation": 0.6969696969696969,
+            "spearman_p_value": 0.02509667588225183
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8199361019849339,
+            "pearson_p_value": 0.003678082072446688,
+            "spearman_correlation": 0.6969696969696969,
+            "spearman_p_value": 0.02509667588225183
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 1.0,
+            "pearson_p_value": 0.0,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 6,
+        "model_input": "The universe is filled with the Cosmic Microwave Background. Consider the annihilation of high energ...",
+        "confidence_comparison": {
+          "file1_mean": 18.57624168395996,
+          "file1_std": 0.6562220898903608,
+          "file1_min": 17.767240524291992,
+          "file1_max": 19.912593841552734,
+          "file2_mean": 19.67580966949463,
+          "file2_std": 0.7522254001846387,
+          "file2_min": 18.765151977539062,
+          "file2_max": 21.10167121887207,
+          "file3_mean": 19.675810432434083,
+          "file3_std": 0.752226225723391,
+          "file3_min": 18.765151977539062,
+          "file3_max": 21.101675033569336,
+          "file1_vs_file2_mean_diff": -1.0995679855346694,
+          "file1_vs_file3_mean_diff": -1.0995687484741232,
+          "file2_vs_file3_mean_diff": -7.629394538355427e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8917652588330655,
+            "pearson_p_value": 0.0005258863989393161,
+            "spearman_correlation": 0.8424242424242423,
+            "spearman_p_value": 0.0022200312259168407
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8917654649473385,
+            "pearson_p_value": 0.0005258825285313527,
+            "spearman_correlation": 0.8424242424242423,
+            "spearman_p_value": 0.0022200312259168407
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999991876,
+            "pearson_p_value": 1.9042052746183815e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 7,
+        "model_input": "You perform a high-throughput experiment on white lupine to find genes contributing to resistance to...",
+        "confidence_comparison": {
+          "file1_mean": 16.068271732330324,
+          "file1_std": 0.4400095491019538,
+          "file1_min": 15.40824031829834,
+          "file1_max": 16.791576385498047,
+          "file2_mean": 18.802413749694825,
+          "file2_std": 0.5410196224251003,
+          "file2_min": 17.877519607543945,
+          "file2_max": 19.688167572021484,
+          "file3_mean": 18.802413368225096,
+          "file3_std": 0.5410192139280962,
+          "file3_min": 17.877519607543945,
+          "file3_max": 19.68816566467285,
+          "file1_vs_file2_mean_diff": -2.7341420173645012,
+          "file1_vs_file3_mean_diff": -2.7341416358947725,
+          "file2_vs_file3_mean_diff": 3.814697286941282e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9431998481316151,
+            "pearson_p_value": 4.250718898255418e-05,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9432001137716223,
+            "pearson_p_value": 4.250640764359095e-05,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999980477,
+            "pearson_p_value": 6.354621340670241e-47,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 8,
+        "model_input": "which of the following molecules has c3h symmetry?\ntriisopropyl borate\nquinuclidine\nbenzo[1,2-c:3,4-...",
+        "confidence_comparison": {
+          "file1_mean": 16.95483055114746,
+          "file1_std": 0.618145475159326,
+          "file1_min": 15.943038940429688,
+          "file1_max": 17.827394485473633,
+          "file2_mean": 20.386856651306154,
+          "file2_std": 0.747282686296567,
+          "file2_min": 19.150835037231445,
+          "file2_max": 21.392385482788086,
+          "file3_mean": 20.386856460571288,
+          "file3_std": 0.7472822874087415,
+          "file3_min": 19.150835037231445,
+          "file3_max": 21.392385482788086,
+          "file1_vs_file2_mean_diff": -3.4320261001586942,
+          "file1_vs_file3_mean_diff": -3.432025909423828,
+          "file2_vs_file3_mean_diff": 1.9073486612342094e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9281337782776273,
+            "pearson_p_value": 0.00010693571265848324,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9281339113550888,
+            "pearson_p_value": 0.00010693493813010258,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999991979,
+            "pearson_p_value": 1.81021402691537e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 9,
+        "model_input": "Among the following exoplanets, which one has the highest density?\n\na) An Earth-mass and Earth-radiu...",
+        "confidence_comparison": {
+          "file1_mean": 17.52431011199951,
+          "file1_std": 0.7935266782043077,
+          "file1_min": 16.3903751373291,
+          "file1_max": 18.873210906982422,
+          "file2_mean": 19.858671569824217,
+          "file2_std": 1.255422803837174,
+          "file2_min": 18.238733291625977,
+          "file2_max": 21.797067642211914,
+          "file3_mean": 19.858671951293946,
+          "file3_std": 1.255423249064235,
+          "file3_min": 18.23873519897461,
+          "file3_max": 21.797069549560547,
+          "file1_vs_file2_mean_diff": -2.3343614578247056,
+          "file1_vs_file3_mean_diff": -2.3343618392944343,
+          "file2_vs_file3_mean_diff": -3.814697286941282e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8933873062897136,
+            "pearson_p_value": 0.0004960674076672801,
+            "spearman_correlation": 0.8666666666666665,
+            "spearman_p_value": 0.0011735381801554687
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8933873998304143,
+            "pearson_p_value": 0.0004960657246317926,
+            "spearman_correlation": 0.8666666666666665,
+            "spearman_p_value": 0.0011735381801554687
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999996474,
+            "pearson_p_value": 6.763024358194449e-50,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 10,
+        "model_input": "All the following statements about the molecular biology of Severe Acute Respiratory Syndrome Corona...",
+        "confidence_comparison": {
+          "file1_mean": 17.231426239013672,
+          "file1_std": 0.3427787336321316,
+          "file1_min": 16.484777450561523,
+          "file1_max": 17.639875411987305,
+          "file2_mean": 25.145272254943848,
+          "file2_std": 0.6358453668571143,
+          "file2_min": 24.164501190185547,
+          "file2_max": 26.286052703857422,
+          "file3_mean": 25.145271492004394,
+          "file3_std": 0.6358460598211971,
+          "file3_min": 24.164501190185547,
+          "file3_max": 26.286054611206055,
+          "file1_vs_file2_mean_diff": -7.913846015930176,
+          "file1_vs_file3_mean_diff": -7.913845252990722,
+          "file2_vs_file3_mean_diff": 7.629394538355427e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.44895619735877434,
+            "pearson_p_value": 0.19306951775216033,
+            "spearman_correlation": 0.4666666666666666,
+            "spearman_p_value": 0.17393859716506632
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.44895605628007296,
+            "pearson_p_value": 0.19306967483681292,
+            "spearman_correlation": 0.4666666666666666,
+            "spearman_p_value": 0.17393859716506632
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999986144,
+            "pearson_p_value": 1.6124168129895193e-47,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 11,
+        "model_input": "Find KE of product particles in,\nPi(+) = mu(+) + nu\nhere Pi(+) is stationary.\nRest mass of Pi(+) &  ...",
+        "confidence_comparison": {
+          "file1_mean": 20.912449264526366,
+          "file1_std": 1.2143752209148928,
+          "file1_min": 19.0574951171875,
+          "file1_max": 23.114089965820312,
+          "file2_mean": 22.450152969360353,
+          "file2_std": 1.3429015296690467,
+          "file2_min": 20.222064971923828,
+          "file2_max": 24.578290939331055,
+          "file3_mean": 22.450152969360353,
+          "file3_std": 1.3429017617479164,
+          "file3_min": 20.222064971923828,
+          "file3_max": 24.578290939331055,
+          "file1_vs_file2_mean_diff": -1.5377037048339872,
+          "file1_vs_file3_mean_diff": -1.5377037048339872,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9742068666125498,
+            "pearson_p_value": 1.877104173256531e-06,
+            "spearman_correlation": 0.9757575757575757,
+            "spearman_p_value": 1.4675461874042197e-06
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9742069215121746,
+            "pearson_p_value": 1.8770883167921412e-06,
+            "spearman_correlation": 0.9757575757575757,
+            "spearman_p_value": 1.4675461874042197e-06
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999998131,
+            "pearson_p_value": 5.345487585277483e-51,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 12,
+        "model_input": "A methanol solution of (R)-(+)-Limonene is stirred with Pd/C under a Hydrogen atmosphere. After 1 eq...",
+        "confidence_comparison": {
+          "file1_mean": 16.989238929748534,
+          "file1_std": 0.3967556508481127,
+          "file1_min": 16.188997268676758,
+          "file1_max": 17.652944564819336,
+          "file2_mean": 18.7030818939209,
+          "file2_std": 0.7815679116713028,
+          "file2_min": 17.24019432067871,
+          "file2_max": 19.92519760131836,
+          "file3_mean": 18.703081703186037,
+          "file3_std": 0.7815670528276749,
+          "file3_min": 17.24019432067871,
+          "file3_max": 19.925195693969727,
+          "file1_vs_file2_mean_diff": -1.7138429641723647,
+          "file1_vs_file3_mean_diff": -1.7138427734375021,
+          "file2_vs_file3_mean_diff": 1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8385801148236601,
+            "pearson_p_value": 0.002432779611244854,
+            "spearman_correlation": 0.9393939393939393,
+            "spearman_p_value": 5.484052998513666e-05
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8385796341153253,
+            "pearson_p_value": 0.0024328070996954923,
+            "spearman_correlation": 0.9393939393939393,
+            "spearman_p_value": 5.484052998513666e-05
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999991445,
+            "pearson_p_value": 2.3438779601073996e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 13,
+        "model_input": "ChIP-seq on a PFA-fixed sample with an antibody to the IKAROS transcription factor in human B cells ...",
+        "confidence_comparison": {
+          "file1_mean": 15.998143005371094,
+          "file1_std": 0.596748458328939,
+          "file1_min": 14.988754272460938,
+          "file1_max": 17.22483253479004,
+          "file2_mean": 19.424446296691894,
+          "file2_std": 0.8443741050337482,
+          "file2_min": 18.36516761779785,
+          "file2_max": 20.736156463623047,
+          "file3_mean": 19.424446487426756,
+          "file3_std": 0.8443738166479751,
+          "file3_min": 18.36516761779785,
+          "file3_max": 20.736156463623047,
+          "file1_vs_file2_mean_diff": -3.4263032913207994,
+          "file1_vs_file3_mean_diff": -3.426303482055662,
+          "file2_vs_file3_mean_diff": -1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.41586948476295305,
+            "pearson_p_value": 0.231964383688278,
+            "spearman_correlation": 0.41818181818181815,
+            "spearman_p_value": 0.22911284098281892
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.41586923494170214,
+            "pearson_p_value": 0.23196469284376106,
+            "spearman_correlation": 0.41818181818181815,
+            "spearman_p_value": 0.22911284098281892
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999993183,
+            "pearson_p_value": 9.446968367589189e-49,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 14,
+        "model_input": "Researchers are attempting to detect transits of two Earth-like planets: Planet_1 and Planet_2. They...",
+        "confidence_comparison": {
+          "file1_mean": 17.03916177749634,
+          "file1_std": 1.1971601790654305,
+          "file1_min": 14.979336738586426,
+          "file1_max": 19.20355796813965,
+          "file2_mean": 18.762176322937012,
+          "file2_std": 1.0836487044063292,
+          "file2_min": 16.71712303161621,
+          "file2_max": 20.843233108520508,
+          "file3_mean": 18.762176704406738,
+          "file3_std": 1.0836491799673178,
+          "file3_min": 16.71712303161621,
+          "file3_max": 20.843233108520508,
+          "file1_vs_file2_mean_diff": -1.7230145454406731,
+          "file1_vs_file3_mean_diff": -1.7230149269103983,
+          "file2_vs_file3_mean_diff": -3.8146972514141453e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8461436956958384,
+            "pearson_p_value": 0.0020272977237142894,
+            "spearman_correlation": 0.6969696969696969,
+            "spearman_p_value": 0.02509667588225183
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8461435757640786,
+            "pearson_p_value": 0.002027303735799488,
+            "spearman_correlation": 0.6969696969696969,
+            "spearman_p_value": 0.02509667588225183
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999995387,
+            "pearson_p_value": 1.982992776236988e-49,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 15,
+        "model_input": "How many of the following compounds will exhibit optical activity?\n\n(Z)-1-chloro-2-methylbut-1-ene\n(...",
+        "confidence_comparison": {
+          "file1_mean": 19.309888648986817,
+          "file1_std": 0.9083772148205793,
+          "file1_min": 18.146142959594727,
+          "file1_max": 20.94460678100586,
+          "file2_mean": 21.433447265625,
+          "file2_std": 1.2047122634734049,
+          "file2_min": 19.68958282470703,
+          "file2_max": 23.352718353271484,
+          "file3_mean": 21.433448028564452,
+          "file3_std": 1.204712401316995,
+          "file3_min": 19.689586639404297,
+          "file3_max": 23.352720260620117,
+          "file1_vs_file2_mean_diff": -2.1235586166381815,
+          "file1_vs_file3_mean_diff": -2.1235593795776353,
+          "file2_vs_file3_mean_diff": -7.629394538355427e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9524786534808103,
+            "pearson_p_value": 2.1064400388915697e-05,
+            "spearman_correlation": 0.9636363636363635,
+            "spearman_p_value": 7.320974809529922e-06
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9524787203623338,
+            "pearson_p_value": 2.1064283525541248e-05,
+            "spearman_correlation": 0.9636363636363635,
+            "spearman_p_value": 7.320974809529922e-06
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.999999999998703,
+            "pearson_p_value": 1.2379063314601858e-47,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 16,
+        "model_input": "What is the concentration of calcium ions in a solution containing 0.02 M stochiometric Ca-EDTA comp...",
+        "confidence_comparison": {
+          "file1_mean": 20.607920265197755,
+          "file1_std": 1.0476672506849967,
+          "file1_min": 18.504108428955078,
+          "file1_max": 21.79378890991211,
+          "file2_mean": 23.063372802734374,
+          "file2_std": 1.3047504437950648,
+          "file2_min": 20.665172576904297,
+          "file2_max": 24.376596450805664,
+          "file3_mean": 23.063373374938966,
+          "file3_std": 1.3047503270591976,
+          "file3_min": 20.665172576904297,
+          "file3_max": 24.376598358154297,
+          "file1_vs_file2_mean_diff": -2.455452537536619,
+          "file1_vs_file3_mean_diff": -2.4554531097412102,
+          "file2_vs_file3_mean_diff": -5.722045912648355e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9418323132368783,
+            "pearson_p_value": 4.6672769207558065e-05,
+            "spearman_correlation": 0.8181818181818182,
+            "spearman_p_value": 0.0038149200825507135
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9418323812084113,
+            "pearson_p_value": 4.667255494073164e-05,
+            "spearman_correlation": 0.8181818181818182,
+            "spearman_p_value": 0.0038149200825507135
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999995658,
+            "pearson_p_value": 1.5567338218045622e-49,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 17,
+        "model_input": "Two stars (Star_1 and Star_2) each have masses 1.5 and 1.2 times that of our Sun, respectively. Assu...",
+        "confidence_comparison": {
+          "file1_mean": 20.317339134216308,
+          "file1_std": 1.278481804035654,
+          "file1_min": 18.592729568481445,
+          "file1_max": 22.556047439575195,
+          "file2_mean": 22.04151611328125,
+          "file2_std": 1.3537984955272147,
+          "file2_min": 19.884328842163086,
+          "file2_max": 24.304880142211914,
+          "file3_mean": 22.041515922546388,
+          "file3_std": 1.3537978662664405,
+          "file3_min": 19.884326934814453,
+          "file3_max": 24.30487632751465,
+          "file1_vs_file2_mean_diff": -1.7241769790649428,
+          "file1_vs_file3_mean_diff": -1.7241767883300803,
+          "file2_vs_file3_mean_diff": 1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8958149894490851,
+            "pearson_p_value": 0.00045377628025491544,
+            "spearman_correlation": 0.8909090909090909,
+            "spearman_p_value": 0.0005421442248338665
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8958151772146552,
+            "pearson_p_value": 0.0004537731153075569,
+            "spearman_correlation": 0.8909090909090909,
+            "spearman_p_value": 0.0005421442248338665
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999990262,
+            "pearson_p_value": 3.935622806694279e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 18,
+        "model_input": "The Michael reaction is a chemical process in organic chemistry where a nucleophile adds to a molecu...",
+        "confidence_comparison": {
+          "file1_mean": 18.785186576843262,
+          "file1_std": 0.5701855230821185,
+          "file1_min": 17.792238235473633,
+          "file1_max": 20.116504669189453,
+          "file2_mean": 21.908930015563964,
+          "file2_std": 0.7753172122008954,
+          "file2_min": 20.036779403686523,
+          "file2_max": 22.8389949798584,
+          "file3_mean": 21.908930397033693,
+          "file3_std": 0.7753172997978905,
+          "file3_min": 20.036779403686523,
+          "file3_max": 22.8389949798584,
+          "file1_vs_file2_mean_diff": -3.1237434387207017,
+          "file1_vs_file3_mean_diff": -3.1237438201904304,
+          "file2_vs_file3_mean_diff": -3.814697286941282e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.6878524648278638,
+            "pearson_p_value": 0.02791043710759602,
+            "spearman_correlation": 0.5151515151515151,
+            "spearman_p_value": 0.12755286970323426
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.687852056818119,
+            "pearson_p_value": 0.02791056763523065,
+            "spearman_correlation": 0.5151515151515151,
+            "spearman_p_value": 0.12755286970323426
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999995222,
+            "pearson_p_value": 2.2809093591334286e-49,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 19,
+        "model_input": "A common approximation made in many-body nuclear calculations of some interaction (for example an el...",
+        "confidence_comparison": {
+          "file1_mean": 16.33029975891113,
+          "file1_std": 0.4482873869405988,
+          "file1_min": 15.377878189086914,
+          "file1_max": 17.05459213256836,
+          "file2_mean": 20.44265842437744,
+          "file2_std": 0.3288107099940316,
+          "file2_min": 19.82389259338379,
+          "file2_max": 20.899770736694336,
+          "file3_mean": 20.442658805847167,
+          "file3_std": 0.32881071250424365,
+          "file3_min": 19.82389259338379,
+          "file3_max": 20.899770736694336,
+          "file1_vs_file2_mean_diff": -4.11235866546631,
+          "file1_vs_file3_mean_diff": -4.112359046936035,
+          "file2_vs_file3_mean_diff": -3.8146972514141453e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.5802759092713567,
+            "pearson_p_value": 0.07863437873757514,
+            "spearman_correlation": 0.6121212121212121,
+            "spearman_p_value": 0.05997214247725524
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.5802766235328831,
+            "pearson_p_value": 0.07863392281095044,
+            "spearman_correlation": 0.6121212121212121,
+            "spearman_p_value": 0.05997214247725524
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.999999999997308,
+            "pearson_p_value": 2.2978552635299934e-46,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 20,
+        "model_input": "Compounds that have the same molecular formula but are different in their structural arrangement are...",
+        "confidence_comparison": {
+          "file1_mean": 21.174214553833007,
+          "file1_std": 0.9327615486412034,
+          "file1_min": 19.074909210205078,
+          "file1_max": 22.60212516784668,
+          "file2_mean": 23.331475830078126,
+          "file2_std": 1.118781364943313,
+          "file2_min": 20.95651626586914,
+          "file2_max": 24.738216400146484,
+          "file3_mean": 23.331475448608398,
+          "file3_std": 1.1187809445166634,
+          "file3_min": 20.95651626586914,
+          "file3_max": 24.73821449279785,
+          "file1_vs_file2_mean_diff": -2.1572612762451193,
+          "file1_vs_file3_mean_diff": -2.1572608947753906,
+          "file2_vs_file3_mean_diff": 3.814697286941282e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8846290462242411,
+            "pearson_p_value": 0.0006728743034843412,
+            "spearman_correlation": 0.8060606060606059,
+            "spearman_p_value": 0.004862061101964606
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8846293748525137,
+            "pearson_p_value": 0.0006728669139285336,
+            "spearman_correlation": 0.8060606060606059,
+            "spearman_p_value": 0.004862061101964606
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999995475,
+            "pearson_p_value": 1.8346603613251843e-49,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 21,
+        "model_input": "A student regrets that he fell asleep during a lecture in electrochemistry, facing the following inc...",
+        "confidence_comparison": {
+          "file1_mean": 17.235822677612305,
+          "file1_std": 0.6888251656074643,
+          "file1_min": 16.02033805847168,
+          "file1_max": 18.48683738708496,
+          "file2_mean": 20.886528778076173,
+          "file2_std": 1.0472872599623413,
+          "file2_min": 18.801742553710938,
+          "file2_max": 22.484949111938477,
+          "file3_mean": 20.88652858734131,
+          "file3_std": 1.047287351867439,
+          "file3_min": 18.801742553710938,
+          "file3_max": 22.484949111938477,
+          "file1_vs_file2_mean_diff": -3.650706100463868,
+          "file1_vs_file3_mean_diff": -3.6507059097290053,
+          "file2_vs_file3_mean_diff": 1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.6317445794644695,
+            "pearson_p_value": 0.050072243916319994,
+            "spearman_correlation": 0.4666666666666666,
+            "spearman_p_value": 0.17393859716506632
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.6317447702135888,
+            "pearson_p_value": 0.05007215338177526,
+            "spearman_correlation": 0.4666666666666666,
+            "spearman_p_value": 0.17393859716506632
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999991912,
+            "pearson_p_value": 1.8711074376117215e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 22,
+        "model_input": "In an experiment, a researcher reacted ((2,2-dimethylbut-3-en-1-yl)oxy)benzene with hydrogen bromide...",
+        "confidence_comparison": {
+          "file1_mean": 17.136463928222657,
+          "file1_std": 0.6394331372981447,
+          "file1_min": 16.37210464477539,
+          "file1_max": 18.582748413085938,
+          "file2_mean": 19.219207954406738,
+          "file2_std": 0.6990980388091745,
+          "file2_min": 18.178403854370117,
+          "file2_max": 20.185415267944336,
+          "file3_mean": 19.219208335876466,
+          "file3_std": 0.6990981493536588,
+          "file3_min": 18.178403854370117,
+          "file3_max": 20.185415267944336,
+          "file1_vs_file2_mean_diff": -2.0827440261840806,
+          "file1_vs_file3_mean_diff": -2.0827444076538093,
+          "file2_vs_file3_mean_diff": -3.814697286941282e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8535425767019713,
+            "pearson_p_value": 0.001680276944001542,
+            "spearman_correlation": 0.8787878787878788,
+            "spearman_p_value": 0.0008138621117322101
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8535422802431408,
+            "pearson_p_value": 0.00168028991745308,
+            "spearman_correlation": 0.8787878787878788,
+            "spearman_p_value": 0.0008138621117322101
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999994169,
+            "pearson_p_value": 5.057289862406953e-49,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 23,
+        "model_input": "If an equimolar mixture X of two liquids, which decolorizes bromine water, is treated with platinum ...",
+        "confidence_comparison": {
+          "file1_mean": 16.68302516937256,
+          "file1_std": 0.8582913969419359,
+          "file1_min": 15.409663200378418,
+          "file1_max": 18.22985076904297,
+          "file2_mean": 17.946389579772948,
+          "file2_std": 0.9018883090241547,
+          "file2_min": 16.592771530151367,
+          "file2_max": 19.68756675720215,
+          "file3_mean": 17.946389198303223,
+          "file3_std": 0.9018878500899062,
+          "file3_min": 16.592771530151367,
+          "file3_max": 19.687564849853516,
+          "file1_vs_file2_mean_diff": -1.2633644104003885,
+          "file1_vs_file3_mean_diff": -1.2633640289306634,
+          "file2_vs_file3_mean_diff": 3.8146972514141453e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.985100140718985,
+            "pearson_p_value": 2.1179725776422712e-07,
+            "spearman_correlation": 0.9757575757575757,
+            "spearman_p_value": 1.4675461874042197e-06
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9851000535889559,
+            "pearson_p_value": 2.1180218965513862e-07,
+            "spearman_correlation": 0.9757575757575757,
+            "spearman_p_value": 1.4675461874042197e-06
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999993242,
+            "pearson_p_value": 9.130983366442107e-49,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 24,
+        "model_input": "Name reactions in chemistry refer to a specific set of well-known chemical reactions that are typica...",
+        "confidence_comparison": {
+          "file1_mean": 18.453467178344727,
+          "file1_std": 0.7092729017628219,
+          "file1_min": 17.142757415771484,
+          "file1_max": 19.46851921081543,
+          "file2_mean": 22.337583923339842,
+          "file2_std": 1.4749227578505377,
+          "file2_min": 19.650026321411133,
+          "file2_max": 25.515714645385742,
+          "file3_mean": 22.33758373260498,
+          "file3_std": 1.4749224537880135,
+          "file3_min": 19.650026321411133,
+          "file3_max": 25.51571273803711,
+          "file1_vs_file2_mean_diff": -3.884116744995115,
+          "file1_vs_file3_mean_diff": -3.8841165542602525,
+          "file2_vs_file3_mean_diff": 1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9389006699453835,
+            "pearson_p_value": 5.6613537631514545e-05,
+            "spearman_correlation": 0.9878787878787878,
+            "spearman_p_value": 9.307459988955517e-08
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9389007422992445,
+            "pearson_p_value": 5.661327449261535e-05,
+            "spearman_correlation": 0.9878787878787878,
+            "spearman_p_value": 9.307459988955517e-08
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999997785,
+            "pearson_p_value": 1.0550210488956181e-50,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 25,
+        "model_input": "Dienes are organic compounds with two adjacent double bonds in their structure, and they exhibit uni...",
+        "confidence_comparison": {
+          "file1_mean": 17.67694969177246,
+          "file1_std": 0.7818096105204735,
+          "file1_min": 16.5153865814209,
+          "file1_max": 19.0958251953125,
+          "file2_mean": 19.651250076293945,
+          "file2_std": 0.7826430829905985,
+          "file2_min": 18.37489128112793,
+          "file2_max": 20.989534378051758,
+          "file3_mean": 19.651250076293945,
+          "file3_std": 0.7826428405655776,
+          "file3_min": 18.37489128112793,
+          "file3_max": 20.989532470703125,
+          "file1_vs_file2_mean_diff": -1.9743003845214844,
+          "file1_vs_file3_mean_diff": -1.9743003845214844,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9157886506465969,
+            "pearson_p_value": 0.00019855620849562445,
+            "spearman_correlation": 0.8545454545454544,
+            "spearman_p_value": 0.0016368033159867143
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9157886084617043,
+            "pearson_p_value": 0.00019855659598516992,
+            "spearman_correlation": 0.8545454545454544,
+            "spearman_p_value": 0.0016368033159867143
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999994541,
+            "pearson_p_value": 3.8820978113497025e-49,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 26,
+        "model_input": "\"Oh, I know you,\" the ribonucleoprotein particle says to the nascent chain as they meet. \"Pause ther...",
+        "confidence_comparison": {
+          "file1_mean": 15.299107551574707,
+          "file1_std": 1.526222686285476,
+          "file1_min": 13.518969535827637,
+          "file1_max": 19.362958908081055,
+          "file2_mean": 17.841120433807372,
+          "file2_std": 1.7168557783300422,
+          "file2_min": 15.381192207336426,
+          "file2_max": 20.973939895629883,
+          "file3_mean": 17.841120433807372,
+          "file3_std": 1.7168559626225932,
+          "file3_min": 15.381192207336426,
+          "file3_max": 20.973941802978516,
+          "file1_vs_file2_mean_diff": -2.5420128822326653,
+          "file1_vs_file3_mean_diff": -2.5420128822326653,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8577895907373527,
+            "pearson_p_value": 0.0015017478225135626,
+            "spearman_correlation": 0.9757575757575757,
+            "spearman_p_value": 1.4675461874042197e-06
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.857789739314618,
+            "pearson_p_value": 0.0015017418289719126,
+            "spearman_correlation": 0.9757575757575757,
+            "spearman_p_value": 1.4675461874042197e-06
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.999999999999759,
+            "pearson_p_value": 1.4793068226988407e-50,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 27,
+        "model_input": "S)-4-hydroxycyclohex-2-en-1-one is treated with tert-Butyldimethylsilyl chloride and triethylamine, ...",
+        "confidence_comparison": {
+          "file1_mean": 17.416573333740235,
+          "file1_std": 0.4587402916236875,
+          "file1_min": 16.785865783691406,
+          "file1_max": 18.221073150634766,
+          "file2_mean": 19.25553321838379,
+          "file2_std": 0.7965658006676266,
+          "file2_min": 17.718812942504883,
+          "file2_max": 20.568286895751953,
+          "file3_mean": 19.255533027648926,
+          "file3_std": 0.7965667278030206,
+          "file3_min": 17.71881103515625,
+          "file3_max": 20.568288803100586,
+          "file1_vs_file2_mean_diff": -1.838959884643554,
+          "file1_vs_file3_mean_diff": -1.8389596939086914,
+          "file2_vs_file3_mean_diff": 1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9028426815413896,
+            "pearson_p_value": 0.0003461984555665332,
+            "spearman_correlation": 0.8545454545454544,
+            "spearman_p_value": 0.0016368033159867143
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9028425873251166,
+            "pearson_p_value": 0.0003461997578627946,
+            "spearman_correlation": 0.8545454545454544,
+            "spearman_p_value": 0.0016368033159867143
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999992726,
+            "pearson_p_value": 1.2249391961221183e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 28,
+        "model_input": "You have an interesting drought-resistant cultivar of barley, which, unfortunately, contains an anti...",
+        "confidence_comparison": {
+          "file1_mean": 16.219149589538574,
+          "file1_std": 1.1438968790968616,
+          "file1_min": 14.542838096618652,
+          "file1_max": 18.723299026489258,
+          "file2_mean": 19.26745147705078,
+          "file2_std": 0.9512219359650145,
+          "file2_min": 17.414621353149414,
+          "file2_max": 20.907367706298828,
+          "file3_mean": 19.26745147705078,
+          "file3_std": 0.9512218256062226,
+          "file3_min": 17.414621353149414,
+          "file3_max": 20.907365798950195,
+          "file1_vs_file2_mean_diff": -3.0483018875122063,
+          "file1_vs_file3_mean_diff": -3.0483018875122063,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9225078540257855,
+            "pearson_p_value": 0.00014356217748943867,
+            "spearman_correlation": 0.8060606060606059,
+            "spearman_p_value": 0.004862061101964606
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9225078307360943,
+            "pearson_p_value": 0.0001435623459465748,
+            "spearman_correlation": 0.8060606060606059,
+            "spearman_p_value": 0.004862061101964606
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999992027,
+            "pearson_p_value": 1.7665126573118357e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 29,
+        "model_input": "A textile dye containing an extensively conjugated pi-electrons emits light with energy of 2.3393 eV...",
+        "confidence_comparison": {
+          "file1_mean": 20.608510208129882,
+          "file1_std": 1.2077075639931256,
+          "file1_min": 18.47774887084961,
+          "file1_max": 22.692108154296875,
+          "file2_mean": 22.459824562072754,
+          "file2_std": 1.1424090185901112,
+          "file2_min": 20.841054916381836,
+          "file2_max": 24.710840225219727,
+          "file3_mean": 22.459825134277345,
+          "file3_std": 1.1424088940331611,
+          "file3_min": 20.84105110168457,
+          "file3_max": 24.710840225219727,
+          "file1_vs_file2_mean_diff": -1.8513143539428718,
+          "file1_vs_file3_mean_diff": -1.851314926147463,
+          "file2_vs_file3_mean_diff": -5.722045912648355e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9827044559354249,
+            "pearson_p_value": 3.8341813543146295e-07,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9827046504667396,
+            "pearson_p_value": 3.83400975839661e-07,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999985981,
+            "pearson_p_value": 1.6902746162069863e-47,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 30,
+        "model_input": "toluene is treated with nitric acid and sulfuric acid, forming product 1.\n\n1 is treated with MnO2 an...",
+        "confidence_comparison": {
+          "file1_mean": 16.90562210083008,
+          "file1_std": 0.5396261789873206,
+          "file1_min": 16.288700103759766,
+          "file1_max": 17.918060302734375,
+          "file2_mean": 18.113432693481446,
+          "file2_std": 0.8823001543622957,
+          "file2_min": 17.183988571166992,
+          "file2_max": 19.947263717651367,
+          "file3_mean": 18.113433265686034,
+          "file3_std": 0.8823001567772444,
+          "file3_min": 17.183990478515625,
+          "file3_max": 19.947265625,
+          "file1_vs_file2_mean_diff": -1.2078105926513665,
+          "file1_vs_file3_mean_diff": -1.2078111648559542,
+          "file2_vs_file3_mean_diff": -5.722045877121218e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9713504062024273,
+            "pearson_p_value": 2.8473587547305965e-06,
+            "spearman_correlation": 0.9757575757575757,
+            "spearman_p_value": 1.4675461874042197e-06
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9713502596318768,
+            "pearson_p_value": 2.8474165170936303e-06,
+            "spearman_correlation": 0.9757575757575757,
+            "spearman_p_value": 1.4675461874042197e-06
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999995094,
+            "pearson_p_value": 2.5369274871796453e-49,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 31,
+        "model_input": "What is the energy of the Relativistic Heavy Ion Collider (RHIC) so that the speed of the nucleus X ...",
+        "confidence_comparison": {
+          "file1_mean": 20.67746639251709,
+          "file1_std": 1.0434101084686322,
+          "file1_min": 18.672473907470703,
+          "file1_max": 22.759803771972656,
+          "file2_mean": 22.62180061340332,
+          "file2_std": 0.8053164284839038,
+          "file2_min": 21.320789337158203,
+          "file2_max": 24.01326560974121,
+          "file3_mean": 22.621800231933594,
+          "file3_std": 0.8053163037154668,
+          "file3_min": 21.32078742980957,
+          "file3_max": 24.013263702392578,
+          "file1_vs_file2_mean_diff": -1.9443342208862298,
+          "file1_vs_file3_mean_diff": -1.9443338394165046,
+          "file2_vs_file3_mean_diff": 3.8146972514141453e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8534877130374826,
+            "pearson_p_value": 0.0016826790904441254,
+            "spearman_correlation": 0.8545454545454544,
+            "spearman_p_value": 0.0016368033159867143
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8534876006982374,
+            "pearson_p_value": 0.001682684011647361,
+            "spearman_correlation": 0.8545454545454544,
+            "spearman_p_value": 0.0016368033159867143
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999990024,
+            "pearson_p_value": 4.333957354605118e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 32,
+        "model_input": "Identify the EXO product of the following [4+2] cycloaddition reaction.\n2,5-dimethylthiophene + Fura...",
+        "confidence_comparison": {
+          "file1_mean": 18.5261173248291,
+          "file1_std": 0.5435841309531918,
+          "file1_min": 17.416296005249023,
+          "file1_max": 19.322290420532227,
+          "file2_mean": 21.877185440063478,
+          "file2_std": 1.1284092821671163,
+          "file2_min": 20.13127899169922,
+          "file2_max": 24.069915771484375,
+          "file3_mean": 21.877185249328612,
+          "file3_std": 1.1284092745163492,
+          "file3_min": 20.13128089904785,
+          "file3_max": 24.069917678833008,
+          "file1_vs_file2_mean_diff": -3.3510681152343764,
+          "file1_vs_file3_mean_diff": -3.3510679244995103,
+          "file2_vs_file3_mean_diff": 1.9073486612342094e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8279025678140665,
+            "pearson_p_value": 0.003100617205592613,
+            "spearman_correlation": 0.8545454545454544,
+            "spearman_p_value": 0.0016368033159867143
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8279026817870271,
+            "pearson_p_value": 0.003100609444340312,
+            "spearman_correlation": 0.8545454545454544,
+            "spearman_p_value": 0.0016368033159867143
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999993,
+            "pearson_p_value": 1.0497449511169265e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 33,
+        "model_input": "\"1,2-Rearrangement reaction in which vicinal diols are allowed to react with acid is called Pinacol ...",
+        "confidence_comparison": {
+          "file1_mean": 18.16251106262207,
+          "file1_std": 0.49950773157605455,
+          "file1_min": 17.179733276367188,
+          "file1_max": 18.941221237182617,
+          "file2_mean": 21.18476390838623,
+          "file2_std": 0.8678815780152717,
+          "file2_min": 19.291805267333984,
+          "file2_max": 22.8194637298584,
+          "file3_mean": 21.18476390838623,
+          "file3_std": 0.867882051783598,
+          "file3_min": 19.29180145263672,
+          "file3_max": 22.819461822509766,
+          "file1_vs_file2_mean_diff": -3.022252845764161,
+          "file1_vs_file3_mean_diff": -3.022252845764161,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.5518174889535761,
+            "pearson_p_value": 0.09817851826239488,
+            "spearman_correlation": 0.6848484848484848,
+            "spearman_p_value": 0.02888279750673276
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.5518173934503022,
+            "pearson_p_value": 0.09817858854584331,
+            "spearman_correlation": 0.6848484848484848,
+            "spearman_p_value": 0.02888279750673276
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.999999999996768,
+            "pearson_p_value": 4.774271877850194e-46,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 34,
+        "model_input": "Consider the Y-component of the intrinsic angular momentum operator, A of a muon be represented by a...",
+        "confidence_comparison": {
+          "file1_mean": 18.5972412109375,
+          "file1_std": 1.1880411470360404,
+          "file1_min": 17.16494369506836,
+          "file1_max": 20.649703979492188,
+          "file2_mean": 22.23438549041748,
+          "file2_std": 1.216950431466614,
+          "file2_min": 20.087739944458008,
+          "file2_max": 24.229496002197266,
+          "file3_mean": 22.23438549041748,
+          "file3_std": 1.2169506026968273,
+          "file3_min": 20.087738037109375,
+          "file3_max": 24.229496002197266,
+          "file1_vs_file2_mean_diff": -3.6371442794799798,
+          "file1_vs_file3_mean_diff": -3.6371442794799798,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8233643579016142,
+            "pearson_p_value": 0.0034208869944030965,
+            "spearman_correlation": 0.709090909090909,
+            "spearman_p_value": 0.021665923367532435
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8233641706550456,
+            "pearson_p_value": 0.003420900678557351,
+            "spearman_correlation": 0.709090909090909,
+            "spearman_p_value": 0.021665923367532435
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999995187,
+            "pearson_p_value": 2.3495033614932073e-49,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 35,
+        "model_input": "Observations of structures located at a distance of about 2.1 gigaparsecs (2.1 Gpc) are being carrie...",
+        "confidence_comparison": {
+          "file1_mean": 17.76478385925293,
+          "file1_std": 1.6663273982154718,
+          "file1_min": 15.585431098937988,
+          "file1_max": 19.990028381347656,
+          "file2_mean": 20.026093101501466,
+          "file2_std": 1.6923255194424862,
+          "file2_min": 17.964099884033203,
+          "file2_max": 22.181978225708008,
+          "file3_mean": 20.0260929107666,
+          "file3_std": 1.6923253899034858,
+          "file3_min": 17.964099884033203,
+          "file3_max": 22.181978225708008,
+          "file1_vs_file2_mean_diff": -2.2613092422485366,
+          "file1_vs_file3_mean_diff": -2.2613090515136705,
+          "file2_vs_file3_mean_diff": 1.9073486612342094e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9918722632998294,
+            "pearson_p_value": 1.8906643771870526e-08,
+            "spearman_correlation": 0.9636363636363635,
+            "spearman_p_value": 7.320974809529922e-06
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9918722596469782,
+            "pearson_p_value": 1.8906677677644094e-08,
+            "spearman_correlation": 0.9636363636363635,
+            "spearman_p_value": 7.320974809529922e-06
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999998187,
+            "pearson_p_value": 4.71519430824874e-51,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 36,
+        "model_input": "Identify the number of 13C-NMR signals produced by the final product, denoted as E, resulting from t...",
+        "confidence_comparison": {
+          "file1_mean": 15.667061805725098,
+          "file1_std": 0.5207079249520352,
+          "file1_min": 14.817575454711914,
+          "file1_max": 16.55642318725586,
+          "file2_mean": 17.04934482574463,
+          "file2_std": 0.5767402156003323,
+          "file2_min": 16.150222778320312,
+          "file2_max": 17.847705841064453,
+          "file3_mean": 17.04934482574463,
+          "file3_std": 0.5767396938252909,
+          "file3_min": 16.150222778320312,
+          "file3_max": 17.847705841064453,
+          "file1_vs_file2_mean_diff": -1.382283020019532,
+          "file1_vs_file3_mean_diff": -1.382283020019532,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9333276019460873,
+            "pearson_p_value": 7.972323552248461e-05,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9333277703203686,
+            "pearson_p_value": 7.972244670448854e-05,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999993158,
+            "pearson_p_value": 9.59554169246563e-49,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 37,
+        "model_input": "Enamine reactions include nucleophilic substitutions, electrophilic additions, and the condensation ...",
+        "confidence_comparison": {
+          "file1_mean": 16.594418048858643,
+          "file1_std": 0.45488739386821964,
+          "file1_min": 15.918004035949707,
+          "file1_max": 17.2600040435791,
+          "file2_mean": 18.60456829071045,
+          "file2_std": 0.6695278377341995,
+          "file2_min": 17.67467498779297,
+          "file2_max": 19.99005889892578,
+          "file3_mean": 18.60456829071045,
+          "file3_std": 0.6695277632231194,
+          "file3_min": 17.67467498779297,
+          "file3_max": 19.99005889892578,
+          "file1_vs_file2_mean_diff": -2.0101502418518074,
+          "file1_vs_file3_mean_diff": -2.0101502418518074,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.7659366870736074,
+            "pearson_p_value": 0.009790792956429109,
+            "spearman_correlation": 0.6121212121212121,
+            "spearman_p_value": 0.05997214247725524
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.7659374683784013,
+            "pearson_p_value": 0.009790672260646572,
+            "spearman_correlation": 0.6121212121212121,
+            "spearman_p_value": 0.05997214247725524
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999983832,
+            "pearson_p_value": 2.9904852015419835e-47,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 38,
+        "model_input": "We have a large ensemble of 10.000 (ten thousand) identical systems. Each system has a particle that...",
+        "confidence_comparison": {
+          "file1_mean": 21.975489807128906,
+          "file1_std": 0.6941136473187757,
+          "file1_min": 20.610065460205078,
+          "file1_max": 22.80282211303711,
+          "file2_mean": 24.215077018737794,
+          "file2_std": 1.0467351414434984,
+          "file2_min": 21.846330642700195,
+          "file2_max": 26.10063362121582,
+          "file3_mean": 24.215076446533203,
+          "file3_std": 1.0467357023735813,
+          "file3_min": 21.846328735351562,
+          "file3_max": 26.10063362121582,
+          "file1_vs_file2_mean_diff": -2.239587211608889,
+          "file1_vs_file3_mean_diff": -2.2395866394042976,
+          "file2_vs_file3_mean_diff": 5.722045912648355e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.7579449658728302,
+            "pearson_p_value": 0.011081097110244825,
+            "spearman_correlation": 0.8060606060606059,
+            "spearman_p_value": 0.004862061101964606
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.7579445556159526,
+            "pearson_p_value": 0.011081166255608805,
+            "spearman_correlation": 0.8060606060606059,
+            "spearman_p_value": 0.004862061101964606
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999987987,
+            "pearson_p_value": 9.11020227288689e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 39,
+        "model_input": "Your overhear two chemists talking to each other as they leave a synthetic organic chemistry lab. On...",
+        "confidence_comparison": {
+          "file1_mean": 16.2785701751709,
+          "file1_std": 0.45013995324552897,
+          "file1_min": 15.611064910888672,
+          "file1_max": 17.186498641967773,
+          "file2_mean": 21.567379188537597,
+          "file2_std": 1.289409941695916,
+          "file2_min": 19.384504318237305,
+          "file2_max": 23.59678077697754,
+          "file3_mean": 21.56737861633301,
+          "file3_std": 1.2894098990357228,
+          "file3_min": 19.384504318237305,
+          "file3_max": 23.596778869628906,
+          "file1_vs_file2_mean_diff": -5.2888090133666985,
+          "file1_vs_file3_mean_diff": -5.288808441162111,
+          "file2_vs_file3_mean_diff": 5.722045877121218e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.39554757787373035,
+            "pearson_p_value": 0.25788142831922534,
+            "spearman_correlation": 0.34545454545454546,
+            "spearman_p_value": 0.32822651147136733
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.39554720806423493,
+            "pearson_p_value": 0.25788191388341974,
+            "spearman_correlation": 0.34545454545454546,
+            "spearman_p_value": 0.32822651147136733
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999995518,
+            "pearson_p_value": 1.763695500116886e-49,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 40,
+        "model_input": "A light beam is propagating through a glass with index of refraction n. The glass is moving at const...",
+        "confidence_comparison": {
+          "file1_mean": 18.750427436828613,
+          "file1_std": 1.0169422584124979,
+          "file1_min": 16.195491790771484,
+          "file1_max": 19.9434814453125,
+          "file2_mean": 21.773134613037108,
+          "file2_std": 1.2229664517483236,
+          "file2_min": 19.063308715820312,
+          "file2_max": 23.385530471801758,
+          "file3_mean": 21.773134613037108,
+          "file3_std": 1.2229667531025632,
+          "file3_min": 19.06330680847168,
+          "file3_max": 23.385528564453125,
+          "file1_vs_file2_mean_diff": -3.0227071762084954,
+          "file1_vs_file3_mean_diff": -3.0227071762084954,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8312561639992815,
+            "pearson_p_value": 0.002878230009775744,
+            "spearman_correlation": 0.5878787878787878,
+            "spearman_p_value": 0.07387770688865801
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8312560680517083,
+            "pearson_p_value": 0.002878236202952056,
+            "spearman_correlation": 0.5878787878787878,
+            "spearman_p_value": 0.07387770688865801
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999990574,
+            "pearson_p_value": 3.4534226855959116e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 41,
+        "model_input": "Astronomers are studying a system of three exoplanets (Planet1, Planet2, and Planet3) with circular ...",
+        "confidence_comparison": {
+          "file1_mean": 19.608798027038574,
+          "file1_std": 0.8029868293227412,
+          "file1_min": 18.130735397338867,
+          "file1_max": 20.781204223632812,
+          "file2_mean": 21.369352340698242,
+          "file2_std": 0.7940633203616414,
+          "file2_min": 19.612510681152344,
+          "file2_max": 22.781692504882812,
+          "file3_mean": 21.369352912902833,
+          "file3_std": 0.7940640677372854,
+          "file3_min": 19.612510681152344,
+          "file3_max": 22.781694412231445,
+          "file1_vs_file2_mean_diff": -1.760554313659668,
+          "file1_vs_file3_mean_diff": -1.7605548858642592,
+          "file2_vs_file3_mean_diff": -5.722045912648355e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8453457427131953,
+            "pearson_p_value": 0.0020675845064958365,
+            "spearman_correlation": 0.9151515151515152,
+            "spearman_p_value": 0.0002044724061488323
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8453461746823333,
+            "pearson_p_value": 0.0020675625421640756,
+            "spearman_correlation": 0.9151515151515152,
+            "spearman_p_value": 0.0002044724061488323
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999986832,
+            "pearson_p_value": 1.3150968354271557e-47,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 42,
+        "model_input": "A benzene ring has a carboxylic acid a carbaldehyde and a cyano group all meta to one another. Ortho...",
+        "confidence_comparison": {
+          "file1_mean": 18.418724632263185,
+          "file1_std": 0.8974345693778077,
+          "file1_min": 17.20895004272461,
+          "file1_max": 20.032888412475586,
+          "file2_mean": 20.662520027160646,
+          "file2_std": 1.0479739308606932,
+          "file2_min": 19.266817092895508,
+          "file2_max": 22.799959182739258,
+          "file3_mean": 20.66252040863037,
+          "file3_std": 1.0479741170104768,
+          "file3_min": 19.266817092895508,
+          "file3_max": 22.79996109008789,
+          "file1_vs_file2_mean_diff": -2.243795394897461,
+          "file1_vs_file3_mean_diff": -2.243795776367186,
+          "file2_vs_file3_mean_diff": -3.8146972514141453e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9233840978666901,
+            "pearson_p_value": 0.0001373266580568327,
+            "spearman_correlation": 0.8666666666666665,
+            "spearman_p_value": 0.0011735381801554687
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9233836470484305,
+            "pearson_p_value": 0.00013732981384659135,
+            "spearman_correlation": 0.8666666666666665,
+            "spearman_p_value": 0.0011735381801554687
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999980945,
+            "pearson_p_value": 5.76889985674017e-47,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 43,
+        "model_input": "A eukaryotic cell evolved a mechanism to turn macromolecular building blocks into energy. The proces...",
+        "confidence_comparison": {
+          "file1_mean": 17.017191886901855,
+          "file1_std": 0.5618817774104927,
+          "file1_min": 16.071949005126953,
+          "file1_max": 17.923568725585938,
+          "file2_mean": 21.509413146972655,
+          "file2_std": 0.5053755469940884,
+          "file2_min": 20.699565887451172,
+          "file2_max": 22.548072814941406,
+          "file3_mean": 21.509412956237792,
+          "file3_std": 0.505375826431261,
+          "file3_min": 20.699565887451172,
+          "file3_max": 22.548072814941406,
+          "file1_vs_file2_mean_diff": -4.492221260070799,
+          "file1_vs_file3_mean_diff": -4.492221069335937,
+          "file2_vs_file3_mean_diff": 1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8253992824711226,
+            "pearson_p_value": 0.0032744797717024696,
+            "spearman_correlation": 0.7818181818181817,
+            "spearman_p_value": 0.007547007781067878
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8254002864030606,
+            "pearson_p_value": 0.0032744086731688413,
+            "spearman_correlation": 0.7818181818181817,
+            "spearman_p_value": 0.007547007781067878
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999980876,
+            "pearson_p_value": 5.849988924510008e-47,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 44,
+        "model_input": "Four identical spin-1/2 particles are placed in a one-dimensional infinite potential well of length ...",
+        "confidence_comparison": {
+          "file1_mean": 19.545553779602052,
+          "file1_std": 0.6273113268883422,
+          "file1_min": 18.566478729248047,
+          "file1_max": 20.471220016479492,
+          "file2_mean": 20.798910903930665,
+          "file2_std": 0.7773959219877982,
+          "file2_min": 19.735477447509766,
+          "file2_max": 22.104860305786133,
+          "file3_mean": 20.79891128540039,
+          "file3_std": 0.7773961416673384,
+          "file3_min": 19.735477447509766,
+          "file3_max": 22.104860305786133,
+          "file1_vs_file2_mean_diff": -1.2533571243286126,
+          "file1_vs_file3_mean_diff": -1.2533575057983377,
+          "file2_vs_file3_mean_diff": -3.8146972514141453e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9217393090445959,
+            "pearson_p_value": 0.00014920100084344056,
+            "spearman_correlation": 0.9393939393939393,
+            "spearman_p_value": 5.484052998513666e-05
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9217394696616683,
+            "pearson_p_value": 0.00014919980560943694,
+            "spearman_correlation": 0.9393939393939393,
+            "spearman_p_value": 5.484052998513666e-05
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999989564,
+            "pearson_p_value": 5.189558249471556e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 45,
+        "model_input": "Racemic 3-methylpent-1-ene is treated with Grubbs catalyst. How many possible products are there (ex...",
+        "confidence_comparison": {
+          "file1_mean": 17.215798377990723,
+          "file1_std": 0.4831735299135726,
+          "file1_min": 16.62530517578125,
+          "file1_max": 18.133745193481445,
+          "file2_mean": 17.99904842376709,
+          "file2_std": 0.5190856432144693,
+          "file2_min": 17.253862380981445,
+          "file2_max": 18.906768798828125,
+          "file3_mean": 17.999048233032227,
+          "file3_std": 0.5190857208494034,
+          "file3_min": 17.253864288330078,
+          "file3_max": 18.906768798828125,
+          "file1_vs_file2_mean_diff": -0.7832500457763665,
+          "file1_vs_file3_mean_diff": -0.7832498550415039,
+          "file2_vs_file3_mean_diff": 1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9441535910474894,
+            "pearson_p_value": 3.976975433040087e-05,
+            "spearman_correlation": 0.8909090909090909,
+            "spearman_p_value": 0.0005421442248338665
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9441536008238121,
+            "pearson_p_value": 3.9769726958752694e-05,
+            "spearman_correlation": 0.8909090909090909,
+            "spearman_p_value": 0.0005421442248338665
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999953532,
+            "pearson_p_value": 2.040092530866034e-45,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 46,
+        "model_input": "Identify the compound C9H11NO2 using the given data.\nIR: medium to strong intensity bands at 3420 cm...",
+        "confidence_comparison": {
+          "file1_mean": 17.52749538421631,
+          "file1_std": 0.4216307686869288,
+          "file1_min": 16.602941513061523,
+          "file1_max": 18.025774002075195,
+          "file2_mean": 20.328737640380858,
+          "file2_std": 0.6533506805749922,
+          "file2_min": 18.906431198120117,
+          "file2_max": 21.122520446777344,
+          "file3_mean": 20.328738021850587,
+          "file3_std": 0.6533508798583723,
+          "file3_min": 18.906431198120117,
+          "file3_max": 21.122522354125977,
+          "file1_vs_file2_mean_diff": -2.8012422561645494,
+          "file1_vs_file3_mean_diff": -2.801242637634278,
+          "file2_vs_file3_mean_diff": -3.814697286941282e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9078610551381108,
+            "pearson_p_value": 0.0002817766088019434,
+            "spearman_correlation": 0.8060606060606059,
+            "spearman_p_value": 0.004862061101964606
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9078610985687692,
+            "pearson_p_value": 0.0002817760927254057,
+            "spearman_correlation": 0.8060606060606059,
+            "spearman_p_value": 0.004862061101964606
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999993645,
+            "pearson_p_value": 7.135386082335788e-49,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 47,
+        "model_input": "cyclohexanone was treated with bromine, forming product 1.\n1 was heated with sodium hydroxide, formi...",
+        "confidence_comparison": {
+          "file1_mean": 16.87585563659668,
+          "file1_std": 0.7278055464664901,
+          "file1_min": 15.946277618408203,
+          "file1_max": 18.17167854309082,
+          "file2_mean": 17.745116424560546,
+          "file2_std": 0.7720099743901766,
+          "file2_min": 16.785131454467773,
+          "file2_max": 19.14607048034668,
+          "file3_mean": 17.74511661529541,
+          "file3_std": 0.7720099658329551,
+          "file3_min": 16.785131454467773,
+          "file3_max": 19.14607048034668,
+          "file1_vs_file2_mean_diff": -0.8692607879638672,
+          "file1_vs_file3_mean_diff": -0.8692609786987298,
+          "file2_vs_file3_mean_diff": -1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.968183837831414,
+            "pearson_p_value": 4.314105277035981e-06,
+            "spearman_correlation": 0.9030303030303028,
+            "spearman_p_value": 0.00034361219776328223
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9681839704612177,
+            "pearson_p_value": 4.3140340365496565e-06,
+            "spearman_correlation": 0.9030303030303028,
+            "spearman_p_value": 0.00034361219776328223
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999991149,
+            "pearson_p_value": 2.684652857807468e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 48,
+        "model_input": "Sigmatropic rearrangement is a class of pericyclic reactions. In these reactions, the terminal pi bo...",
+        "confidence_comparison": {
+          "file1_mean": 17.32700471878052,
+          "file1_std": 0.8066259765150087,
+          "file1_min": 15.863526344299316,
+          "file1_max": 18.630352020263672,
+          "file2_mean": 21.07909698486328,
+          "file2_std": 0.9560961615401211,
+          "file2_min": 19.77452278137207,
+          "file2_max": 22.323570251464844,
+          "file3_mean": 21.079097175598143,
+          "file3_std": 0.9560968356210804,
+          "file3_min": 19.77452278137207,
+          "file3_max": 22.323570251464844,
+          "file1_vs_file2_mean_diff": -3.7520922660827623,
+          "file1_vs_file3_mean_diff": -3.752092456817625,
+          "file2_vs_file3_mean_diff": -1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8429430781738995,
+            "pearson_p_value": 0.0021923839278066783,
+            "spearman_correlation": 0.8181818181818182,
+            "spearman_p_value": 0.0038149200825507135
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8429432040135942,
+            "pearson_p_value": 0.0021923772524842134,
+            "spearman_correlation": 0.8181818181818182,
+            "spearman_p_value": 0.0038149200825507135
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999988753,
+            "pearson_p_value": 6.99933464473059e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 49,
+        "model_input": "Your colleague has devised a new quantum field theory on four-dimensional spacetime, and is explorin...",
+        "confidence_comparison": {
+          "file1_mean": 17.558628463745116,
+          "file1_std": 0.9611086436822611,
+          "file1_min": 16.042421340942383,
+          "file1_max": 19.71173095703125,
+          "file2_mean": 19.699003219604492,
+          "file2_std": 1.262882041136354,
+          "file2_min": 17.327749252319336,
+          "file2_max": 22.382831573486328,
+          "file3_mean": 19.699003219604492,
+          "file3_std": 1.2628825015506546,
+          "file3_min": 17.327749252319336,
+          "file3_max": 22.38283348083496,
+          "file1_vs_file2_mean_diff": -2.1403747558593764,
+          "file1_vs_file3_mean_diff": -2.1403747558593764,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9653941453456991,
+            "pearson_p_value": 6.017639079327529e-06,
+            "spearman_correlation": 0.9636363636363635,
+            "spearman_p_value": 7.320974809529922e-06
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9653941999141245,
+            "pearson_p_value": 6.017601522734644e-06,
+            "spearman_correlation": 0.9636363636363635,
+            "spearman_p_value": 7.320974809529922e-06
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.999999999999382,
+            "pearson_p_value": 6.379575545034017e-49,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 50,
+        "model_input": "If a charge q is placed d distance away from the center of a grounded conducting sphere of radius R....",
+        "confidence_comparison": {
+          "file1_mean": 20.579264068603514,
+          "file1_std": 0.5207727411760079,
+          "file1_min": 19.730592727661133,
+          "file1_max": 21.40614891052246,
+          "file2_mean": 22.427546119689943,
+          "file2_std": 0.7391880992724249,
+          "file2_min": 21.395572662353516,
+          "file2_max": 23.78999137878418,
+          "file3_mean": 22.427545738220214,
+          "file3_std": 0.7391879360816257,
+          "file3_min": 21.395570755004883,
+          "file3_max": 23.78999137878418,
+          "file1_vs_file2_mean_diff": -1.8482820510864286,
+          "file1_vs_file3_mean_diff": -1.8482816696167,
+          "file2_vs_file3_mean_diff": 3.814697286941282e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9205888296371053,
+            "pearson_p_value": 0.0001579450620529053,
+            "spearman_correlation": 0.8545454545454544,
+            "spearman_p_value": 0.0016368033159867143
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9205886570373324,
+            "pearson_p_value": 0.0001579464015371956,
+            "spearman_correlation": 0.8545454545454544,
+            "spearman_p_value": 0.0016368033159867143
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.999999999998826,
+            "pearson_p_value": 8.309525039968934e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 51,
+        "model_input": "Astronomers are studying a star with a 1.5 solar radius and 1.1 solar masses. When the star's surfac...",
+        "confidence_comparison": {
+          "file1_mean": 21.104677391052245,
+          "file1_std": 0.8152530153865677,
+          "file1_min": 19.666725158691406,
+          "file1_max": 22.769075393676758,
+          "file2_mean": 22.406313705444337,
+          "file2_std": 1.017617336592699,
+          "file2_min": 20.316125869750977,
+          "file2_max": 24.295495986938477,
+          "file3_mean": 22.406312942504883,
+          "file3_std": 1.017617737572064,
+          "file3_min": 20.316125869750977,
+          "file3_max": 24.295499801635742,
+          "file1_vs_file2_mean_diff": -1.3016363143920913,
+          "file1_vs_file3_mean_diff": -1.3016355514526374,
+          "file2_vs_file3_mean_diff": 7.629394538355427e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9664413044396918,
+            "pearson_p_value": 5.328447979874738e-06,
+            "spearman_correlation": 0.9757575757575757,
+            "spearman_p_value": 1.4675461874042197e-06
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.966441424245787,
+            "pearson_p_value": 5.32837266463429e-06,
+            "spearman_correlation": 0.9757575757575757,
+            "spearman_p_value": 1.4675461874042197e-06
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999986023,
+            "pearson_p_value": 1.6689599442756103e-47,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 52,
+        "model_input": "You have prepared a di-substituted 6-membered aromatic ring compound. The FTIR spectrum of this comp...",
+        "confidence_comparison": {
+          "file1_mean": 16.596764755249023,
+          "file1_std": 1.0408946588295636,
+          "file1_min": 15.416621208190918,
+          "file1_max": 19.015993118286133,
+          "file2_mean": 18.497758674621583,
+          "file2_std": 1.0072951847554197,
+          "file2_min": 17.368927001953125,
+          "file2_max": 20.6486873626709,
+          "file3_mean": 18.49775848388672,
+          "file3_std": 1.007295672651421,
+          "file3_min": 17.368927001953125,
+          "file3_max": 20.6486873626709,
+          "file1_vs_file2_mean_diff": -1.90099391937256,
+          "file1_vs_file3_mean_diff": -1.9009937286376974,
+          "file2_vs_file3_mean_diff": 1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9591758445202961,
+            "pearson_p_value": 1.1566730043285209e-05,
+            "spearman_correlation": 0.8787878787878788,
+            "spearman_p_value": 0.0008138621117322101
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9591759092170652,
+            "pearson_p_value": 1.156665763278866e-05,
+            "spearman_correlation": 0.8787878787878788,
+            "spearman_p_value": 0.0008138621117322101
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999995974,
+            "pearson_p_value": 1.1490268457811311e-49,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 53,
+        "model_input": "Determine the starting material needed to synthesize 5-isopropyl-3,4-dimethylcyclohex-1-ene via ring...",
+        "confidence_comparison": {
+          "file1_mean": 18.4039587020874,
+          "file1_std": 0.41637227528731874,
+          "file1_min": 17.75896453857422,
+          "file1_max": 19.08218002319336,
+          "file2_mean": 21.314200782775877,
+          "file2_std": 0.639617283293132,
+          "file2_min": 19.972990036010742,
+          "file2_max": 22.039377212524414,
+          "file3_mean": 21.314200592041015,
+          "file3_std": 0.6396170836863914,
+          "file3_min": 19.972990036010742,
+          "file3_max": 22.039377212524414,
+          "file1_vs_file2_mean_diff": -2.9102420806884766,
+          "file1_vs_file3_mean_diff": -2.910241889953614,
+          "file2_vs_file3_mean_diff": 1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8675026205580135,
+            "pearson_p_value": 0.001145590144673119,
+            "spearman_correlation": 0.8424242424242423,
+            "spearman_p_value": 0.0022200312259168407
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8675027457858877,
+            "pearson_p_value": 0.0011455859946164746,
+            "spearman_correlation": 0.8424242424242423,
+            "spearman_p_value": 0.0022200312259168407
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.99999999999787,
+            "pearson_p_value": 9.002759314869015e-47,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 54,
+        "model_input": "You have prepared an unknown organic compound. The following 1H NMR data was obtained:\n1H NMR: chemi...",
+        "confidence_comparison": {
+          "file1_mean": 16.64664936065674,
+          "file1_std": 0.4703830380064067,
+          "file1_min": 16.001855850219727,
+          "file1_max": 17.326242446899414,
+          "file2_mean": 18.94789047241211,
+          "file2_std": 0.5251058085715448,
+          "file2_min": 18.010101318359375,
+          "file2_max": 19.717607498168945,
+          "file3_mean": 18.94789047241211,
+          "file3_std": 0.5251054210384546,
+          "file3_min": 18.010101318359375,
+          "file3_max": 19.717607498168945,
+          "file1_vs_file2_mean_diff": -2.3012411117553704,
+          "file1_vs_file3_mean_diff": -2.3012411117553704,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.7591113100193807,
+            "pearson_p_value": 0.010885742406869726,
+            "spearman_correlation": 0.8181818181818182,
+            "spearman_p_value": 0.0038149200825507135
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.7591110231199583,
+            "pearson_p_value": 0.010885790160632467,
+            "spearman_correlation": 0.8181818181818182,
+            "spearman_p_value": 0.0038149200825507135
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999976336,
+            "pearson_p_value": 1.3722771214763826e-46,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 55,
+        "model_input": "The |3,0,0\\rangle state in the standard notation |n,l,m\\rangle of the H -atom in the non-relativisti...",
+        "confidence_comparison": {
+          "file1_mean": 19.05469036102295,
+          "file1_std": 0.663819098461908,
+          "file1_min": 17.835933685302734,
+          "file1_max": 19.82724952697754,
+          "file2_mean": 20.922311210632323,
+          "file2_std": 0.8228455078543242,
+          "file2_min": 19.596439361572266,
+          "file2_max": 22.26053810119629,
+          "file3_mean": 20.92231101989746,
+          "file3_std": 0.8228452898295457,
+          "file3_min": 19.596439361572266,
+          "file3_max": 22.260536193847656,
+          "file1_vs_file2_mean_diff": -1.8676208496093736,
+          "file1_vs_file3_mean_diff": -1.867620658874511,
+          "file2_vs_file3_mean_diff": 1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8322453155958304,
+            "pearson_p_value": 0.0028148908518899458,
+            "spearman_correlation": 0.6969696969696969,
+            "spearman_p_value": 0.02509667588225183
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.832245190845565,
+            "pearson_p_value": 0.0028148987762611007,
+            "spearman_correlation": 0.6969696969696969,
+            "spearman_p_value": 0.02509667588225183
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999992559,
+            "pearson_p_value": 1.3410243711584582e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 56,
+        "model_input": "Given the measured phase shifts $\\delta_o=90^o, \\delta_1=67^o, \\delta_2=55, \\delta_3=30^o$ and $\\del...",
+        "confidence_comparison": {
+          "file1_mean": 19.82374153137207,
+          "file1_std": 1.2043670502389887,
+          "file1_min": 18.063722610473633,
+          "file1_max": 21.72898292541504,
+          "file2_mean": 21.10029754638672,
+          "file2_std": 1.2009167159956384,
+          "file2_min": 19.34503173828125,
+          "file2_max": 22.795366287231445,
+          "file3_mean": 21.10029754638672,
+          "file3_std": 1.200916065480347,
+          "file3_min": 19.345035552978516,
+          "file3_max": 22.795366287231445,
+          "file1_vs_file2_mean_diff": -1.2765560150146484,
+          "file1_vs_file3_mean_diff": -1.2765560150146484,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9343008270201557,
+            "pearson_p_value": 7.525926959626035e-05,
+            "spearman_correlation": 0.8787878787878788,
+            "spearman_p_value": 0.0008138621117322101
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9343007358780837,
+            "pearson_p_value": 7.525967878115529e-05,
+            "spearman_correlation": 0.8787878787878788,
+            "spearman_p_value": 0.0008138621117322101
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999988856,
+            "pearson_p_value": 6.748507610330554e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 57,
+        "model_input": "Which of the following physical theories never requires regularization at high energies?\nchoice 1: C...",
+        "confidence_comparison": {
+          "file1_mean": 19.509565544128417,
+          "file1_std": 0.4487256333007473,
+          "file1_min": 18.84437370300293,
+          "file1_max": 20.171672821044922,
+          "file2_mean": 22.754594993591308,
+          "file2_std": 0.49655444310345753,
+          "file2_min": 21.770143508911133,
+          "file2_max": 23.374208450317383,
+          "file3_mean": 22.75459442138672,
+          "file3_std": 0.4965546311676598,
+          "file3_min": 21.770143508911133,
+          "file3_max": 23.374208450317383,
+          "file1_vs_file2_mean_diff": -3.2450294494628906,
+          "file1_vs_file3_mean_diff": -3.245028877258303,
+          "file2_vs_file3_mean_diff": 5.722045877121218e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8864147089765796,
+            "pearson_p_value": 0.0006335888813519599,
+            "spearman_correlation": 0.8303030303030302,
+            "spearman_p_value": 0.0029402270232795065
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8864147352079471,
+            "pearson_p_value": 0.0006335883168744234,
+            "spearman_correlation": 0.8303030303030302,
+            "spearman_p_value": 0.0029402270232795065
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999955715,
+            "pearson_p_value": 1.6826276499667692e-45,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 58,
+        "model_input": "Determine the pH of the solution of 500 mL of 0.1 M CH3COOH, 400 mL of 0.2 M HCl, and 300 mL of 0.3 ...",
+        "confidence_comparison": {
+          "file1_mean": 21.48350410461426,
+          "file1_std": 0.6305483426375117,
+          "file1_min": 20.20549964904785,
+          "file1_max": 22.7193603515625,
+          "file2_mean": 23.162703132629396,
+          "file2_std": 0.6241453990506548,
+          "file2_min": 22.287261962890625,
+          "file2_max": 24.446413040161133,
+          "file3_mean": 23.162703895568846,
+          "file3_std": 0.6241465140180921,
+          "file3_min": 22.287260055541992,
+          "file3_max": 24.4464168548584,
+          "file1_vs_file2_mean_diff": -1.6791990280151374,
+          "file1_vs_file3_mean_diff": -1.6791997909545877,
+          "file2_vs_file3_mean_diff": -7.629394502828291e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8923372442670311,
+            "pearson_p_value": 0.0005152256653384492,
+            "spearman_correlation": 0.9030303030303028,
+            "spearman_p_value": 0.00034361219776328223
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8923375960843847,
+            "pearson_p_value": 0.0005152191572207535,
+            "spearman_correlation": 0.9030303030303028,
+            "spearman_p_value": 0.00034361219776328223
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999967395,
+            "pearson_p_value": 4.944432615834811e-46,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 59,
+        "model_input": "An intelligent civilization in the Large Magellanic Cloud has engineered an extraordinary spacecraft...",
+        "confidence_comparison": {
+          "file1_mean": 17.84701633453369,
+          "file1_std": 0.9662492380762744,
+          "file1_min": 16.683002471923828,
+          "file1_max": 19.329103469848633,
+          "file2_mean": 19.458931541442873,
+          "file2_std": 0.9334949643350833,
+          "file2_min": 18.279035568237305,
+          "file2_max": 20.960683822631836,
+          "file3_mean": 19.458931159973144,
+          "file3_std": 0.9334946708568658,
+          "file3_min": 18.279037475585938,
+          "file3_max": 20.960683822631836,
+          "file1_vs_file2_mean_diff": -1.611915206909181,
+          "file1_vs_file3_mean_diff": -1.6119148254394524,
+          "file2_vs_file3_mean_diff": 3.814697286941282e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9376752784738219,
+            "pearson_p_value": 6.120156489100112e-05,
+            "spearman_correlation": 0.8181818181818182,
+            "spearman_p_value": 0.0038149200825507135
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9376753477818109,
+            "pearson_p_value": 6.12012978642975e-05,
+            "spearman_correlation": 0.8181818181818182,
+            "spearman_p_value": 0.0038149200825507135
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999992979,
+            "pearson_p_value": 1.0631301178577789e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 60,
+        "model_input": "benzene is treated with HNO3 and H2SO4, forming product 1.\nproduct 1 is treated with Br2 and iron po...",
+        "confidence_comparison": {
+          "file1_mean": 17.12687740325928,
+          "file1_std": 0.6444742535445352,
+          "file1_min": 16.4864501953125,
+          "file1_max": 18.294109344482422,
+          "file2_mean": 18.802699279785156,
+          "file2_std": 0.8030815673184625,
+          "file2_min": 17.74479103088379,
+          "file2_max": 20.06148338317871,
+          "file3_mean": 18.802699470520018,
+          "file3_std": 0.8030816709005587,
+          "file3_min": 17.744789123535156,
+          "file3_max": 20.06148338317871,
+          "file1_vs_file2_mean_diff": -1.6758218765258768,
+          "file1_vs_file3_mean_diff": -1.6758220672607393,
+          "file2_vs_file3_mean_diff": -1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8366152542291448,
+            "pearson_p_value": 0.002547019971371658,
+            "spearman_correlation": 0.8545454545454544,
+            "spearman_p_value": 0.0016368033159867143
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8366157496584232,
+            "pearson_p_value": 0.002546990688274275,
+            "spearman_correlation": 0.8545454545454544,
+            "spearman_p_value": 0.0016368033159867143
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999986264,
+            "pearson_p_value": 1.557322728212403e-47,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 61,
+        "model_input": "Identify the correct sequence of reagents to synthesize 1-(cyclohexyl(hydroxy)methyl)cyclohexanecarb...",
+        "confidence_comparison": {
+          "file1_mean": 17.53744602203369,
+          "file1_std": 0.4229861580599896,
+          "file1_min": 16.92484474182129,
+          "file1_max": 18.270183563232422,
+          "file2_mean": 19.97135696411133,
+          "file2_std": 0.7484937571277102,
+          "file2_min": 19.193113327026367,
+          "file2_max": 21.290077209472656,
+          "file3_mean": 19.971357154846192,
+          "file3_std": 0.7484944516802741,
+          "file3_min": 19.193113327026367,
+          "file3_max": 21.29007911682129,
+          "file1_vs_file2_mean_diff": -2.433910942077638,
+          "file1_vs_file3_mean_diff": -2.4339111328125007,
+          "file2_vs_file3_mean_diff": -1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9138194344198299,
+            "pearson_p_value": 0.00021725966240920664,
+            "spearman_correlation": 0.8303030303030302,
+            "spearman_p_value": 0.0029402270232795065
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9138193733707487,
+            "pearson_p_value": 0.0002172602615909009,
+            "spearman_correlation": 0.8303030303030302,
+            "spearman_p_value": 0.0029402270232795065
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999988395,
+            "pearson_p_value": 7.932618725828844e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 62,
+        "model_input": "Let there be a diatomic molecule, with elements X and Y, that can be modeled using the quantum rotat...",
+        "confidence_comparison": {
+          "file1_mean": 21.44118423461914,
+          "file1_std": 0.7238429287875735,
+          "file1_min": 19.893795013427734,
+          "file1_max": 22.66545295715332,
+          "file2_mean": 22.886624145507813,
+          "file2_std": 0.9208907644730683,
+          "file2_min": 21.241405487060547,
+          "file2_max": 24.779863357543945,
+          "file3_mean": 22.886623573303222,
+          "file3_std": 0.9208904148574213,
+          "file3_min": 21.241405487060547,
+          "file3_max": 24.779863357543945,
+          "file1_vs_file2_mean_diff": -1.4454399108886733,
+          "file1_vs_file3_mean_diff": -1.445439338684082,
+          "file2_vs_file3_mean_diff": 5.722045912648355e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8316565856478094,
+            "pearson_p_value": 0.0028524672260841467,
+            "spearman_correlation": 0.8787878787878788,
+            "spearman_p_value": 0.0008138621117322101
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8316567801991233,
+            "pearson_p_value": 0.002852454749316277,
+            "spearman_correlation": 0.8787878787878788,
+            "spearman_p_value": 0.0008138621117322101
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999987635,
+            "pearson_p_value": 1.0221999742043714e-47,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 63,
+        "model_input": "An equimolar mixture of salts A and B weighing 7.20 g was heated to 200\u00b0C without air. In this case,...",
+        "confidence_comparison": {
+          "file1_mean": 16.381262874603273,
+          "file1_std": 0.456676435969751,
+          "file1_min": 15.681891441345215,
+          "file1_max": 17.02953338623047,
+          "file2_mean": 17.176966285705568,
+          "file2_std": 0.5118469109924894,
+          "file2_min": 16.476285934448242,
+          "file2_max": 17.934429168701172,
+          "file3_mean": 17.17696533203125,
+          "file3_std": 0.5118465687919733,
+          "file3_min": 16.476285934448242,
+          "file3_max": 17.934429168701172,
+          "file1_vs_file2_mean_diff": -0.7957034111022949,
+          "file1_vs_file3_mean_diff": -0.7957024574279785,
+          "file2_vs_file3_mean_diff": 9.5367431640625e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9609785519804759,
+            "pearson_p_value": 9.676286227944048e-06,
+            "spearman_correlation": 0.9757575757575757,
+            "spearman_p_value": 1.4675461874042197e-06
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9609787939326863,
+            "pearson_p_value": 9.676049089278632e-06,
+            "spearman_correlation": 0.9757575757575757,
+            "spearman_p_value": 1.4675461874042197e-06
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999970991,
+            "pearson_p_value": 3.097730602415864e-46,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 64,
+        "model_input": "By considering different factors like heat, acidic and basic medium, etc., select a suitable mechani...",
+        "confidence_comparison": {
+          "file1_mean": 17.242046928405763,
+          "file1_std": 0.5376061367378232,
+          "file1_min": 16.24421501159668,
+          "file1_max": 17.84437370300293,
+          "file2_mean": 20.133993911743165,
+          "file2_std": 0.625112246279578,
+          "file2_min": 18.66719627380371,
+          "file2_max": 20.788410186767578,
+          "file3_mean": 20.133993530273436,
+          "file3_std": 0.6251112418185709,
+          "file3_min": 18.667198181152344,
+          "file3_max": 20.788406372070312,
+          "file1_vs_file2_mean_diff": -2.8919469833374016,
+          "file1_vs_file3_mean_diff": -2.891946601867673,
+          "file2_vs_file3_mean_diff": 3.814697286941282e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8676579215842072,
+            "pearson_p_value": 0.00114045185692606,
+            "spearman_correlation": 0.7939393939393938,
+            "spearman_p_value": 0.0060999233136969115
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8676579594467301,
+            "pearson_p_value": 0.0011404506062544463,
+            "spearman_correlation": 0.7939393939393938,
+            "spearman_p_value": 0.0060999233136969115
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999977532,
+            "pearson_p_value": 1.114596460391116e-46,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 65,
+        "model_input": "Which of the following symmetries must be respected by all operators in the SMEFT?\n\n1. Lorentz Symme...",
+        "confidence_comparison": {
+          "file1_mean": 17.99622573852539,
+          "file1_std": 0.6306182371311301,
+          "file1_min": 16.718822479248047,
+          "file1_max": 19.130754470825195,
+          "file2_mean": 20.886805725097656,
+          "file2_std": 0.83020053954884,
+          "file2_min": 19.15190315246582,
+          "file2_max": 22.033658981323242,
+          "file3_mean": 20.88680534362793,
+          "file3_std": 0.8302004215840931,
+          "file3_min": 19.15190315246582,
+          "file3_max": 22.033658981323242,
+          "file1_vs_file2_mean_diff": -2.8905799865722663,
+          "file1_vs_file3_mean_diff": -2.890579605102541,
+          "file2_vs_file3_mean_diff": 3.8146972514141453e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8383113680142243,
+            "pearson_p_value": 0.0024481823973558497,
+            "spearman_correlation": 0.7575757575757575,
+            "spearman_p_value": 0.011143446799694208
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8383113313719975,
+            "pearson_p_value": 0.0024481845022280664,
+            "spearman_correlation": 0.7575757575757575,
+            "spearman_p_value": 0.011143446799694208
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999990599,
+            "pearson_p_value": 3.417766384744036e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 66,
+        "model_input": "Consider two electrons are in p orbital angular momentum state. Ignoring there spin angular momentum...",
+        "confidence_comparison": {
+          "file1_mean": 20.285293769836425,
+          "file1_std": 0.40965329465346756,
+          "file1_min": 19.49973487854004,
+          "file1_max": 20.760190963745117,
+          "file2_mean": 22.213342094421385,
+          "file2_std": 0.5315282778227715,
+          "file2_min": 21.250484466552734,
+          "file2_max": 22.877540588378906,
+          "file3_mean": 22.21334228515625,
+          "file3_std": 0.5315282493445245,
+          "file3_min": 21.250484466552734,
+          "file3_max": 22.87754249572754,
+          "file1_vs_file2_mean_diff": -1.9280483245849602,
+          "file1_vs_file3_mean_diff": -1.9280485153198264,
+          "file2_vs_file3_mean_diff": -1.9073486612342094e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.7611563767299131,
+            "pearson_p_value": 0.010549072450079692,
+            "spearman_correlation": 0.7333333333333332,
+            "spearman_p_value": 0.01580059625057158
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.7611559515976838,
+            "pearson_p_value": 0.01054914166628811,
+            "spearman_correlation": 0.7333333333333332,
+            "spearman_p_value": 0.01580059625057158
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999942712,
+            "pearson_p_value": 4.7121356385481765e-45,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 67,
+        "model_input": "There is a spin 1/2 particle with magnetic moment mu (= gamma*Sz), aligned with a magnetic field poi...",
+        "confidence_comparison": {
+          "file1_mean": 19.61465835571289,
+          "file1_std": 1.0385496258335467,
+          "file1_min": 17.875762939453125,
+          "file1_max": 21.02541160583496,
+          "file2_mean": 20.993617057800293,
+          "file2_std": 0.932372864261915,
+          "file2_min": 19.269241333007812,
+          "file2_max": 22.225971221923828,
+          "file3_mean": 20.993617820739747,
+          "file3_std": 0.9323721744447502,
+          "file3_min": 19.269243240356445,
+          "file3_max": 22.225971221923828,
+          "file1_vs_file2_mean_diff": -1.3789587020874023,
+          "file1_vs_file3_mean_diff": -1.3789594650268562,
+          "file2_vs_file3_mean_diff": -7.629394538355427e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9468210888929279,
+            "pearson_p_value": 3.2805610193696754e-05,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9468214635559815,
+            "pearson_p_value": 3.2804700739328427e-05,
+            "spearman_correlation": 0.9515151515151514,
+            "spearman_p_value": 2.279854920641689e-05
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999989346,
+            "pearson_p_value": 5.636116140084363e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 68,
+        "model_input": "In the CERN Bubble Chamber a decay occurs, $X^{0}\\rightarrow Y^{+}Z^{-}$ in \\tau_{0}=8\\times10^{-16}...",
+        "confidence_comparison": {
+          "file1_mean": 19.690429496765137,
+          "file1_std": 0.7659707634224914,
+          "file1_min": 18.299606323242188,
+          "file1_max": 20.51567840576172,
+          "file2_mean": 21.27242774963379,
+          "file2_std": 1.073862878178323,
+          "file2_min": 19.338815689086914,
+          "file2_max": 23.051368713378906,
+          "file3_mean": 21.272427368164063,
+          "file3_std": 1.073862280616348,
+          "file3_min": 19.338817596435547,
+          "file3_max": 23.051368713378906,
+          "file1_vs_file2_mean_diff": -1.581998252868651,
+          "file1_vs_file3_mean_diff": -1.5819978713989258,
+          "file2_vs_file3_mean_diff": 3.8146972514141453e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9442383756635361,
+            "pearson_p_value": 3.953289971487794e-05,
+            "spearman_correlation": 0.9151515151515152,
+            "spearman_p_value": 0.0002044724061488323
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9442383693934425,
+            "pearson_p_value": 3.953291719228298e-05,
+            "spearman_correlation": 0.9151515151515152,
+            "spearman_p_value": 0.0002044724061488323
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999989561,
+            "pearson_p_value": 5.198397179979251e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 69,
+        "model_input": "reaction of solid A with 8 equivalents of gas B forms bright red product C.\nWhen C reacts with 2 equ...",
+        "confidence_comparison": {
+          "file1_mean": 14.94015474319458,
+          "file1_std": 0.34607370312440927,
+          "file1_min": 14.573895454406738,
+          "file1_max": 15.611358642578125,
+          "file2_mean": 16.374523830413818,
+          "file2_std": 0.4858457126593267,
+          "file2_min": 15.670246124267578,
+          "file2_max": 17.296884536743164,
+          "file3_mean": 16.374523448944093,
+          "file3_std": 0.4858457679180024,
+          "file3_min": 15.670246124267578,
+          "file3_max": 17.296884536743164,
+          "file1_vs_file2_mean_diff": -1.4343690872192383,
+          "file1_vs_file3_mean_diff": -1.4343687057495131,
+          "file2_vs_file3_mean_diff": 3.8146972514141453e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.7873807606419158,
+            "pearson_p_value": 0.006855759514117775,
+            "spearman_correlation": 0.8666666666666665,
+            "spearman_p_value": 0.0011735381801554687
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.7873806711939856,
+            "pearson_p_value": 0.006855770253455912,
+            "spearman_correlation": 0.8666666666666665,
+            "spearman_p_value": 0.0011735381801554687
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999972324,
+            "pearson_p_value": 2.5666622348439224e-46,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 70,
+        "model_input": "Astronomers are studying a system of five exoplanets with circular orbits, discovered through the TT...",
+        "confidence_comparison": {
+          "file1_mean": 19.488463973999025,
+          "file1_std": 1.3592539051986061,
+          "file1_min": 16.619827270507812,
+          "file1_max": 21.821870803833008,
+          "file2_mean": 22.58487014770508,
+          "file2_std": 1.0395921908831525,
+          "file2_min": 20.638065338134766,
+          "file2_max": 23.809432983398438,
+          "file3_mean": 22.584869384765625,
+          "file3_std": 1.0395922436747635,
+          "file3_min": 20.638065338134766,
+          "file3_max": 23.809432983398438,
+          "file1_vs_file2_mean_diff": -3.096406173706054,
+          "file1_vs_file3_mean_diff": -3.0964054107666,
+          "file2_vs_file3_mean_diff": 7.629394538355427e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.6860266326245212,
+            "pearson_p_value": 0.0284987303630023,
+            "spearman_correlation": 0.709090909090909,
+            "spearman_p_value": 0.021665923367532435
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.6860269573726414,
+            "pearson_p_value": 0.028498624981136592,
+            "spearman_correlation": 0.709090909090909,
+            "spearman_p_value": 0.021665923367532435
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999992606,
+            "pearson_p_value": 1.3077233949909031e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 71,
+        "model_input": "7-(tert-butoxy)bicyclo[2.2.1]hepta-2,5-diene is combined with 2 equivalents of 5,6-bis(dibromomethyl...",
+        "confidence_comparison": {
+          "file1_mean": 16.16835699081421,
+          "file1_std": 0.3175690964127555,
+          "file1_min": 15.651130676269531,
+          "file1_max": 16.662633895874023,
+          "file2_mean": 17.763748168945312,
+          "file2_std": 0.41455577516331465,
+          "file2_min": 17.183452606201172,
+          "file2_max": 18.475557327270508,
+          "file3_mean": 17.76374931335449,
+          "file3_std": 0.41455590683268556,
+          "file3_min": 17.183454513549805,
+          "file3_max": 18.47555923461914,
+          "file1_vs_file2_mean_diff": -1.595391178131102,
+          "file1_vs_file3_mean_diff": -1.595392322540281,
+          "file2_vs_file3_mean_diff": -1.1444091789769573e-06
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.6733560009053307,
+            "pearson_p_value": 0.03281610529919805,
+            "spearman_correlation": 0.7696969696969697,
+            "spearman_p_value": 0.009221952722215994
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.6733572822562972,
+            "pearson_p_value": 0.032815647575714604,
+            "spearman_correlation": 0.7696969696969697,
+            "spearman_p_value": 0.009221952722215994
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999953932,
+            "pearson_p_value": 1.9704262613033498e-45,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 72,
+        "model_input": "Two astronauts of masses 2m and 3m travel at relativistic speeds of 0.6 c and 0.5 c, respectively, i...",
+        "confidence_comparison": {
+          "file1_mean": 23.102581596374513,
+          "file1_std": 0.5110669375964049,
+          "file1_min": 22.16845703125,
+          "file1_max": 23.9571590423584,
+          "file2_mean": 25.72829399108887,
+          "file2_std": 0.39344797149543864,
+          "file2_min": 25.085206985473633,
+          "file2_max": 26.34945297241211,
+          "file3_mean": 25.728294944763185,
+          "file3_std": 0.39344811162581866,
+          "file3_min": 25.085206985473633,
+          "file3_max": 26.349454879760742,
+          "file1_vs_file2_mean_diff": -2.6257123947143555,
+          "file1_vs_file3_mean_diff": -2.625713348388672,
+          "file2_vs_file3_mean_diff": -9.5367431640625e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.6627698554899508,
+            "pearson_p_value": 0.036747434007209034,
+            "spearman_correlation": 0.7575757575757575,
+            "spearman_p_value": 0.011143446799694208
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.6627688276237177,
+            "pearson_p_value": 0.036747830432941365,
+            "spearman_correlation": 0.7575757575757575,
+            "spearman_p_value": 0.011143446799694208
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999971259,
+            "pearson_p_value": 2.9854718207502007e-46,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 73,
+        "model_input": "We want to observe a decay of a single atom (atomic nucleus). It is possible to obtain this atom (e....",
+        "confidence_comparison": {
+          "file1_mean": 21.054031944274904,
+          "file1_std": 0.7124656059131853,
+          "file1_min": 20.112348556518555,
+          "file1_max": 22.35702133178711,
+          "file2_mean": 22.332202529907228,
+          "file2_std": 0.6001806491603979,
+          "file2_min": 21.41411018371582,
+          "file2_max": 23.35464859008789,
+          "file3_mean": 22.33220272064209,
+          "file3_std": 0.600181240515383,
+          "file3_min": 21.414112091064453,
+          "file3_max": 23.35464859008789,
+          "file1_vs_file2_mean_diff": -1.2781705856323242,
+          "file1_vs_file3_mean_diff": -1.2781707763671868,
+          "file2_vs_file3_mean_diff": -1.9073486257070726e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.822229270430453,
+            "pearson_p_value": 0.0035045647356856426,
+            "spearman_correlation": 0.7696969696969697,
+            "spearman_p_value": 0.009221952722215994
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8222292474501808,
+            "pearson_p_value": 0.003504566444493076,
+            "spearman_correlation": 0.7696969696969697,
+            "spearman_p_value": 0.009221952722215994
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999949811,
+            "pearson_p_value": 2.7758966921850773e-45,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 74,
+        "model_input": "You want to study the role of the GADD45G protein in a mouse model. You are highly interested in whe...",
+        "confidence_comparison": {
+          "file1_mean": 16.01604461669922,
+          "file1_std": 2.1253591860619947,
+          "file1_min": 14.515835762023926,
+          "file1_max": 21.801036834716797,
+          "file2_mean": 20.637154579162598,
+          "file2_std": 1.6759989510246462,
+          "file2_min": 18.33150291442871,
+          "file2_max": 24.350114822387695,
+          "file3_mean": 20.637154197692873,
+          "file3_std": 1.675999104566499,
+          "file3_min": 18.33150291442871,
+          "file3_max": 24.350114822387695,
+          "file1_vs_file2_mean_diff": -4.621109962463379,
+          "file1_vs_file3_mean_diff": -4.621109580993654,
+          "file2_vs_file3_mean_diff": 3.8146972514141453e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.7395218321271464,
+            "pearson_p_value": 0.014502708138829569,
+            "spearman_correlation": 0.38181818181818183,
+            "spearman_p_value": 0.27625533338543595
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.7395218418069395,
+            "pearson_p_value": 0.014502706169049423,
+            "spearman_correlation": 0.38181818181818183,
+            "spearman_p_value": 0.27625533338543595
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999997711,
+            "pearson_p_value": 1.2016379075729498e-50,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 75,
+        "model_input": "You want to create a mouse embryonic chimera with induced pluripotent stem cells from somatic cells ...",
+        "confidence_comparison": {
+          "file1_mean": 15.091999816894532,
+          "file1_std": 0.577743544363136,
+          "file1_min": 14.28027629852295,
+          "file1_max": 16.139917373657227,
+          "file2_mean": 19.45212001800537,
+          "file2_std": 0.765361384945817,
+          "file2_min": 17.587596893310547,
+          "file2_max": 20.39480209350586,
+          "file3_mean": 19.452119636535645,
+          "file3_std": 0.7653613986024725,
+          "file3_min": 17.587596893310547,
+          "file3_max": 20.39480209350586,
+          "file1_vs_file2_mean_diff": -4.360120201110838,
+          "file1_vs_file3_mean_diff": -4.360119819641113,
+          "file2_vs_file3_mean_diff": 3.8146972514141453e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": -0.009965351330846974,
+            "pearson_p_value": 0.9782029586752878,
+            "spearman_correlation": -0.16363636363636364,
+            "spearman_p_value": 0.6514773427962428
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": -0.00996583615754527,
+            "pearson_p_value": 0.9782018984328362,
+            "spearman_correlation": -0.16363636363636364,
+            "spearman_p_value": 0.6514773427962428
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999988822,
+            "pearson_p_value": 6.829545521323716e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 76,
+        "model_input": "The Cope rearrangement is a chemical reaction where a 1,5-diene molecule undergoes rearrangement, re...",
+        "confidence_comparison": {
+          "file1_mean": 16.732720279693602,
+          "file1_std": 0.511623465251873,
+          "file1_min": 15.861405372619629,
+          "file1_max": 17.653085708618164,
+          "file2_mean": 20.161725425720213,
+          "file2_std": 1.1495947273314469,
+          "file2_min": 18.617311477661133,
+          "file2_max": 22.679174423217773,
+          "file3_mean": 20.16172561645508,
+          "file3_std": 1.1495956010091344,
+          "file3_min": 18.6173095703125,
+          "file3_max": 22.679176330566406,
+          "file1_vs_file2_mean_diff": -3.4290051460266113,
+          "file1_vs_file3_mean_diff": -3.4290053367614775,
+          "file2_vs_file3_mean_diff": -1.9073486612342094e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8943180293194473,
+            "pearson_p_value": 0.00047952718649729237,
+            "spearman_correlation": 0.8424242424242423,
+            "spearman_p_value": 0.0022200312259168407
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8943182925634635,
+            "pearson_p_value": 0.00047952256623719436,
+            "spearman_correlation": 0.8424242424242423,
+            "spearman_p_value": 0.0022200312259168407
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999996143,
+            "pearson_p_value": 9.68140154008984e-50,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 77,
+        "model_input": "Imagine a point charge q is moving with a trajectory $\\vec{s}(t)$, where t is time, with respect to ...",
+        "confidence_comparison": {
+          "file1_mean": 19.397209930419923,
+          "file1_std": 0.40024197554332125,
+          "file1_min": 18.813982009887695,
+          "file1_max": 20.11978530883789,
+          "file2_mean": 21.848740768432616,
+          "file2_std": 0.40714501382747675,
+          "file2_min": 21.266027450561523,
+          "file2_max": 22.450075149536133,
+          "file3_mean": 21.848741149902345,
+          "file3_std": 0.40714433801289956,
+          "file3_min": 21.26603126525879,
+          "file3_max": 22.450075149536133,
+          "file1_vs_file2_mean_diff": -2.451530838012694,
+          "file1_vs_file3_mean_diff": -2.4515312194824226,
+          "file2_vs_file3_mean_diff": -3.814697286941282e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.2937654719602558,
+            "pearson_p_value": 0.4100317944186181,
+            "spearman_correlation": 0.12727272727272726,
+            "spearman_p_value": 0.7260570147627894
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.2937671624345,
+            "pearson_p_value": 0.41002897363728474,
+            "spearman_correlation": 0.12727272727272726,
+            "spearman_p_value": 0.7260570147627894
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999952327,
+            "pearson_p_value": 2.259785080319924e-45,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 78,
+        "model_input": "In an experiment, compound X (C11H12O) was subjected to a reaction with 1,4-diazabicyclo[2.2.2]octan...",
+        "confidence_comparison": {
+          "file1_mean": 17.150089836120607,
+          "file1_std": 0.6413432237400356,
+          "file1_min": 16.393657684326172,
+          "file1_max": 18.004793167114258,
+          "file2_mean": 19.897505378723146,
+          "file2_std": 0.7159199683788932,
+          "file2_min": 18.603958129882812,
+          "file2_max": 20.80852699279785,
+          "file3_mean": 19.89750442504883,
+          "file3_std": 0.7159205017038857,
+          "file3_min": 18.60395622253418,
+          "file3_max": 20.80852508544922,
+          "file1_vs_file2_mean_diff": -2.747415542602539,
+          "file1_vs_file3_mean_diff": -2.7474145889282227,
+          "file2_vs_file3_mean_diff": 9.5367431640625e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.8633179162182046,
+            "pearson_p_value": 0.0012904855091645374,
+            "spearman_correlation": 0.8909090909090909,
+            "spearman_p_value": 0.0005421442248338665
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.8633179456604629,
+            "pearson_p_value": 0.0012904844452305037,
+            "spearman_correlation": 0.8909090909090909,
+            "spearman_p_value": 0.0005421442248338665
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999986805,
+            "pearson_p_value": 1.325774156862798e-47,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 79,
+        "model_input": "You come across an algorithm that gives the following output (written as input -> output):\n\nAGG -> 1...",
+        "confidence_comparison": {
+          "file1_mean": 18.126083374023438,
+          "file1_std": 1.0318086105817021,
+          "file1_min": 16.86058807373047,
+          "file1_max": 19.99724006652832,
+          "file2_mean": 19.504318618774413,
+          "file2_std": 1.1383265988956028,
+          "file2_min": 18.404569625854492,
+          "file2_max": 21.785940170288086,
+          "file3_mean": 19.504318237304688,
+          "file3_std": 1.138326826227094,
+          "file3_min": 18.40456771850586,
+          "file3_max": 21.785940170288086,
+          "file1_vs_file2_mean_diff": -1.3782352447509751,
+          "file1_vs_file3_mean_diff": -1.37823486328125,
+          "file2_vs_file3_mean_diff": 3.8146972514141453e-07
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9629752655716829,
+            "pearson_p_value": 7.861732663242214e-06,
+            "spearman_correlation": 0.8666666666666665,
+            "spearman_p_value": 0.0011735381801554687
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9629752244516383,
+            "pearson_p_value": 7.861767195318198e-06,
+            "spearman_correlation": 0.8666666666666665,
+            "spearman_p_value": 0.0011735381801554687
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999997954,
+            "pearson_p_value": 7.68533217803074e-51,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 80,
+        "model_input": "Identify the correct sequence of reagents for the synthesis of [1,1'-bi(cyclopentylidene)]-2-one sta...",
+        "confidence_comparison": {
+          "file1_mean": 16.62225122451782,
+          "file1_std": 0.38723602718841554,
+          "file1_min": 15.941742897033691,
+          "file1_max": 17.294450759887695,
+          "file2_mean": 19.483937454223632,
+          "file2_std": 0.48656610722336274,
+          "file2_min": 18.29068946838379,
+          "file2_max": 20.179718017578125,
+          "file3_mean": 19.483937454223632,
+          "file3_std": 0.48656532326369045,
+          "file3_min": 18.290691375732422,
+          "file3_max": 20.179716110229492,
+          "file1_vs_file2_mean_diff": -2.8616862297058105,
+          "file1_vs_file3_mean_diff": -2.8616862297058105,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.9014205277150676,
+            "pearson_p_value": 0.0003662691857018021,
+            "spearman_correlation": 0.8787878787878788,
+            "spearman_p_value": 0.0008138621117322101
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.9014204610811601,
+            "pearson_p_value": 0.0003662701456278155,
+            "spearman_correlation": 0.8787878787878788,
+            "spearman_p_value": 0.0008138621117322101
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999982246,
+            "pearson_p_value": 4.347405005092789e-47,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      },
+      {
+        "question_index": 81,
+        "model_input": "cyclooctatetraene was heated with maleic anhydride in a 1:1 ratio, forming product 1.\n1 was heated w...",
+        "confidence_comparison": {
+          "file1_mean": 17.446446800231932,
+          "file1_std": 0.4212905087062033,
+          "file1_min": 16.699186325073242,
+          "file1_max": 18.196828842163086,
+          "file2_mean": 20.24640827178955,
+          "file2_std": 0.9189278418774065,
+          "file2_min": 18.913793563842773,
+          "file2_max": 21.466529846191406,
+          "file3_mean": 20.24640827178955,
+          "file3_std": 0.9189276768284541,
+          "file3_min": 18.913795471191406,
+          "file3_max": 21.466527938842773,
+          "file1_vs_file2_mean_diff": -2.7999614715576193,
+          "file1_vs_file3_mean_diff": -2.7999614715576193,
+          "file2_vs_file3_mean_diff": 0.0
+        },
+        "statistical_tests": {
+          "file1_vs_file2": {
+            "pearson_correlation": 0.3634250321846762,
+            "pearson_p_value": 0.3019492426945839,
+            "spearman_correlation": 0.28484848484848485,
+            "spearman_p_value": 0.42503815489214547
+          },
+          "file1_vs_file3": {
+            "pearson_correlation": 0.3634252990448917,
+            "pearson_p_value": 0.3019488610367259,
+            "spearman_correlation": 0.28484848484848485,
+            "spearman_p_value": 0.42503815489214547
+          },
+          "file2_vs_file3": {
+            "pearson_correlation": 0.9999999999991546,
+            "pearson_p_value": 2.2362827721671505e-48,
+            "spearman_correlation": 0.9999999999999999,
+            "spearman_p_value": 6.646897422032013e-64
+          }
+        }
+      }
+    ],
+    "confidence_statistics": {
+      "file1_total_confidences": 1980,
+      "file2_total_confidences": 820,
+      "file3_total_confidences": 1980,
+      "file1_overall_mean": 18.423762006952305,
+      "file2_overall_mean": 20.843363843313078,
+      "file3_overall_mean": 20.753940658376674,
+      "file1_overall_std": 2.2101253748567458,
+      "file2_overall_std": 2.384244534947239,
+      "file3_overall_std": 2.6614243491792258
+    },
+    "distribution_analysis": {
+      "file1_percentiles": {
+        "25th": 16.83211326599121,
+        "50th": 17.9312162399292,
+        "75th": 19.76050901412964,
+        "90th": 21.61376247406006,
+        "95th": 22.58548755645752
+      },
+      "file2_percentiles": {
+        "25th": 19.19485855102539,
+        "50th": 20.72735023498535,
+        "75th": 22.319735050201416,
+        "90th": 23.717879867553712,
+        "95th": 24.781319713592527
+      },
+      "file3_percentiles": {
+        "25th": 19.168338775634766,
+        "50th": 20.511003494262695,
+        "75th": 22.20598077774048,
+        "90th": 24.085546875000006,
+        "95th": 25.22573928833008
+      }
+    },
+    "outlier_analysis": {
+      "file1_outliers": {
+        "count": 28,
+        "percentage": 1.4141414141414141,
+        "lower_bound": 12.43951964378357,
+        "upper_bound": 24.15310263633728,
+        "outlier_values": [
+          24.413942337036133,
+          24.708921432495117,
+          26.40035057067871,
+          25.588191986083984,
+          24.773948669433594,
+          25.300901412963867,
+          25.079519271850586,
+          25.451690673828125,
+          25.731412887573242,
+          27.158191680908203
+        ]
+      },
+      "file2_outliers": {
+        "count": 13,
+        "percentage": 1.5853658536585367,
+        "lower_bound": 14.507543802261353,
+        "upper_bound": 27.007049798965454,
+        "outlier_values": [
+          27.264808654785156,
+          27.220672607421875,
+          28.71862030029297,
+          28.88016128540039,
+          28.22647476196289,
+          27.918161392211914,
+          27.789234161376953,
+          27.994558334350586,
+          31.059715270996094,
+          30.982526779174805
+        ]
+      },
+      "file3_outliers": {
+        "count": 35,
+        "percentage": 1.7676767676767675,
+        "lower_bound": 14.611875772476196,
+        "upper_bound": 26.762443780899048,
+        "outlier_values": [
+          27.264808654785156,
+          27.220670700073242,
+          28.718618392944336,
+          28.88016128540039,
+          28.226478576660156,
+          26.895503997802734,
+          27.918161392211914,
+          26.841150283813477,
+          27.78923225402832,
+          27.99456214904785
+        ]
+      }
+    }
+  },
+  "visualization_path": "./three_way_confidence_comparison_gpqa_8b_8b_unconditional_standalone_conditional.png"
+}

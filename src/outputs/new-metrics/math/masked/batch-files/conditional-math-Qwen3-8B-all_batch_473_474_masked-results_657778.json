@@ -1,0 +1,379 @@
+[
+  {
+    "question": 1,
+    "input": {
+      "sequence": "Below is a magic square, meaning that the sum of the numbers in each row, in each column, and in each of the $2$ main diagonals are equal. What is the value of $n$?\n\n[asy]size(125);\nfor(int i = 0; i<4; ++i)\n{\n\ndraw((0,i)--(3,i),linewidth(1));\n}\n\nfor(int j = 0; j<4; ++j)\n{\n\ndraw((j,0)--(j,3),linewidth(1));\n}\n\nlabel(\"$n-3$\",(.5,.5));\nlabel(\"3\",(.5,1.5));\nlabel(\"$n+1$\",(.5,2.5));\n\nlabel(\"$n+2$\",(1.5,.5));\nlabel(\"$2n-9$\",(1.5,1.5));\nlabel(\"$1$\",(1.5,2.5));\n\nlabel(\"$2$\",(2.5,.5));\nlabel(\"$n$\",(2.5,1.5));\nlabel(\"$n-1$\",(2.5,2.5));\n[/asy]\nPlease reason step by step, and put your final answer within \\boxed{}.",
+      "metrics": {
+        "seq_length": 247,
+        "log_likelihood": -4289.6005859375,
+        "avg_log_likelihood": -17.366804122924805,
+        "normalized_log_likelihood": -17.366803991649796,
+        "logprob_sum": -1669332992.0,
+        "sequence_entropy": 17.366804122924805,
+        "per_token_entropy": 0.32866138219833374,
+        "normalized_entropy": 0.001330612925812602,
+        "perplexity": 34858380.0,
+        "full_string_confidence": 32.5,
+        "average_probability": 8.741363126318902e-05
+      }
+    },
+    "outputs": [
+      {
+        "seq_length": 618,
+        "log_likelihood": -9702.328125,
+        "avg_log_likelihood": -15.699560165405273,
+        "normalized_log_likelihood": -15.699560072815533,
+        "logprob_sum": -2684354560.0,
+        "sequence_entropy": 15.699560165405273,
+        "per_token_entropy": 0.7734933495521545,
+        "normalized_entropy": 0.0012516073184087873,
+        "perplexity": 6580097.5,
+        "full_string_confidence": 16.625,
+        "average_probability": 7.091300358297303e-05
+      },
+      {
+        "seq_length": 2035,
+        "log_likelihood": -32433.76171875,
+        "avg_log_likelihood": -15.937966346740723,
+        "normalized_log_likelihood": -15.937966446560196,
+        "logprob_sum": -8489271296.0,
+        "sequence_entropy": 15.937966346740723,
+        "per_token_entropy": 0.7120787501335144,
+        "normalized_entropy": 0.0003499158192425966,
+        "perplexity": 8351622.0,
+        "full_string_confidence": 15.5625,
+        "average_probability": 0.0006277157226577401
+      },
+      {
+        "seq_length": 1209,
+        "log_likelihood": -19664.95703125,
+        "avg_log_likelihood": -16.265474319458008,
+        "normalized_log_likelihood": -16.265473144127377,
+        "logprob_sum": -5335154688.0,
+        "sequence_entropy": 16.265474319458008,
+        "per_token_entropy": 0.6135463118553162,
+        "normalized_entropy": 0.0005074825021438301,
+        "perplexity": 11587927.0,
+        "full_string_confidence": 17.0,
+        "average_probability": 0.0006724332924932241
+      },
+      {
+        "seq_length": 356,
+        "log_likelihood": -5323.6318359375,
+        "avg_log_likelihood": -14.954022407531738,
+        "normalized_log_likelihood": -14.954022011060394,
+        "logprob_sum": -1526726656.0,
+        "sequence_entropy": 14.954022407531738,
+        "per_token_entropy": 0.8669596314430237,
+        "normalized_entropy": 0.0024352800101041794,
+        "perplexity": 3122118.75,
+        "full_string_confidence": 16.125,
+        "average_probability": 0.00023910150048322976
+      },
+      {
+        "seq_length": 936,
+        "log_likelihood": -14922.1123046875,
+        "avg_log_likelihood": -15.942428588867188,
+        "normalized_log_likelihood": -15.942427675948183,
+        "logprob_sum": -4127195136.0,
+        "sequence_entropy": 15.942428588867188,
+        "per_token_entropy": 0.798692524433136,
+        "normalized_entropy": 0.0008533041109330952,
+        "perplexity": 8388972.0,
+        "full_string_confidence": 17.125,
+        "average_probability": 0.00010853879939531907
+      },
+      {
+        "seq_length": 2048,
+        "log_likelihood": -35183.78125,
+        "avg_log_likelihood": -17.179580688476562,
+        "normalized_log_likelihood": -17.179580688476562,
+        "logprob_sum": -10267656192.0,
+        "sequence_entropy": 17.179580688476562,
+        "per_token_entropy": 0.44735369086265564,
+        "normalized_entropy": 0.0002184344339184463,
+        "perplexity": 28906606.0,
+        "full_string_confidence": 21.0,
+        "average_probability": 1.8678192645893432e-05
+      },
+      {
+        "seq_length": 1151,
+        "log_likelihood": -18824.787109375,
+        "avg_log_likelihood": -16.35515785217285,
+        "normalized_log_likelihood": -16.355158218397047,
+        "logprob_sum": -5133828096.0,
+        "sequence_entropy": 16.35515785217285,
+        "per_token_entropy": 0.5904006958007812,
+        "normalized_entropy": 0.0005129458149895072,
+        "perplexity": 12675200.0,
+        "full_string_confidence": 17.375,
+        "average_probability": 0.0012688604183495045
+      },
+      {
+        "seq_length": 1268,
+        "log_likelihood": -20572.568359375,
+        "avg_log_likelihood": -16.224422454833984,
+        "normalized_log_likelihood": -16.224422996352523,
+        "logprob_sum": -5872025600.0,
+        "sequence_entropy": 16.224422454833984,
+        "per_token_entropy": 0.6031383275985718,
+        "normalized_entropy": 0.00047566110151819885,
+        "perplexity": 11121852.0,
+        "full_string_confidence": 18.625,
+        "average_probability": 0.0009803568245843053
+      },
+      {
+        "seq_length": 1583,
+        "log_likelihood": -25407.1171875,
+        "avg_log_likelihood": -16.049978256225586,
+        "normalized_log_likelihood": -16.04997927195199,
+        "logprob_sum": -6912212992.0,
+        "sequence_entropy": 16.049978256225586,
+        "per_token_entropy": 0.6358216404914856,
+        "normalized_entropy": 0.00040165611426346004,
+        "perplexity": 9341508.0,
+        "full_string_confidence": 16.75,
+        "average_probability": 0.004730114713311195
+      },
+      {
+        "seq_length": 1427,
+        "log_likelihood": -23877.943359375,
+        "avg_log_likelihood": -16.73296546936035,
+        "normalized_log_likelihood": -16.732966614838823,
+        "logprob_sum": -6845104128.0,
+        "sequence_entropy": 16.73296546936035,
+        "per_token_entropy": 0.4600083827972412,
+        "normalized_entropy": 0.00032236045808531344,
+        "perplexity": 18494158.0,
+        "full_string_confidence": 19.625,
+        "average_probability": 0.00015607968089170754
+      }
+    ],
+    "fullstring_metrics": [
+      {
+        "seq_length": 865,
+        "log_likelihood": -14741.2880859375,
+        "avg_log_likelihood": -17.041950225830078,
+        "normalized_log_likelihood": -17.041951544436415,
+        "logprob_sum": -4630511616.0,
+        "sequence_entropy": 17.041950225830078,
+        "per_token_entropy": 0.5244443416595459,
+        "normalized_entropy": 0.0006062939646653831,
+        "perplexity": 25189814.0,
+        "full_string_confidence": 23.25,
+        "average_probability": 2.5214822017005645e-05,
+        "conditional_confidence": 19.625
+      },
+      {
+        "seq_length": 2048,
+        "log_likelihood": -33237.37109375,
+        "avg_log_likelihood": -16.229185104370117,
+        "normalized_log_likelihood": -16.229185104370117,
+        "logprob_sum": -9193914368.0,
+        "sequence_entropy": 16.229185104370117,
+        "per_token_entropy": 0.6805516481399536,
+        "normalized_entropy": 0.0003323006094433367,
+        "perplexity": 11174949.0,
+        "full_string_confidence": 17.625,
+        "average_probability": 0.0006043175235390663,
+        "conditional_confidence": 15.5625
+      },
+      {
+        "seq_length": 1456,
+        "log_likelihood": -24540.73046875,
+        "avg_log_likelihood": -16.85489845275879,
+        "normalized_log_likelihood": -16.85489729996566,
+        "logprob_sum": -7281311744.0,
+        "sequence_entropy": 16.85489845275879,
+        "per_token_entropy": 0.4875629246234894,
+        "normalized_entropy": 0.00033486465690657496,
+        "perplexity": 20892450.0,
+        "full_string_confidence": 20.875,
+        "average_probability": 0.0004430605040397495,
+        "conditional_confidence": 18.625
+      },
+      {
+        "seq_length": 603,
+        "log_likelihood": -10203.1845703125,
+        "avg_log_likelihood": -16.920703887939453,
+        "normalized_log_likelihood": -16.92070409670398,
+        "logprob_sum": -3355443200.0,
+        "sequence_entropy": 16.920703887939453,
+        "per_token_entropy": 0.4871692955493927,
+        "normalized_entropy": 0.0008079093531705439,
+        "perplexity": 22313532.0,
+        "full_string_confidence": 24.625,
+        "average_probability": 0.00026087125297635794,
+        "conditional_confidence": 19.25
+      },
+      {
+        "seq_length": 1183,
+        "log_likelihood": -19927.025390625,
+        "avg_log_likelihood": -16.844484329223633,
+        "normalized_log_likelihood": -16.8444846919907,
+        "logprob_sum": -6140461056.0,
+        "sequence_entropy": 16.844484329223633,
+        "per_token_entropy": 0.6180823445320129,
+        "normalized_entropy": 0.000522470218129456,
+        "perplexity": 20676002.0,
+        "full_string_confidence": 22.125,
+        "average_probability": 4.497712507145479e-05,
+        "conditional_confidence": 19.5
+      },
+      {
+        "seq_length": 2048,
+        "log_likelihood": -35883.91015625,
+        "avg_log_likelihood": -17.521440505981445,
+        "normalized_log_likelihood": -17.521440505981445,
+        "logprob_sum": -11341398016.0,
+        "sequence_entropy": 17.521440505981445,
+        "per_token_entropy": 0.4124196171760559,
+        "normalized_entropy": 0.00020137676619924605,
+        "perplexity": 40687868.0,
+        "full_string_confidence": 24.5,
+        "average_probability": 2.3190958017949015e-05,
+        "conditional_confidence": 23.5
+      },
+      {
+        "seq_length": 1398,
+        "log_likelihood": -23781.6875,
+        "avg_log_likelihood": -17.011220932006836,
+        "normalized_log_likelihood": -17.01122138769671,
+        "logprob_sum": -7147094016.0,
+        "sequence_entropy": 17.011220932006836,
+        "per_token_entropy": 0.4795163869857788,
+        "normalized_entropy": 0.00034300173865631223,
+        "perplexity": 24427520.0,
+        "full_string_confidence": 21.625,
+        "average_probability": 0.0009668504353612661,
+        "conditional_confidence": 19.5
+      },
+      {
+        "seq_length": 1515,
+        "log_likelihood": -25548.123046875,
+        "avg_log_likelihood": -16.863447189331055,
+        "normalized_log_likelihood": -16.86344755569307,
+        "logprob_sum": -7818182656.0,
+        "sequence_entropy": 16.863447189331055,
+        "per_token_entropy": 0.5016984343528748,
+        "normalized_entropy": 0.00033115415135398507,
+        "perplexity": 21071822.0,
+        "full_string_confidence": 22.0,
+        "average_probability": 0.0007783934706822038,
+        "conditional_confidence": 20.0
+      },
+      {
+        "seq_length": 1830,
+        "log_likelihood": -30680.197265625,
+        "avg_log_likelihood": -16.765134811401367,
+        "normalized_log_likelihood": -16.765135117827867,
+        "logprob_sum": -9126805504.0,
+        "sequence_entropy": 16.765134811401367,
+        "per_token_entropy": 0.5259267687797546,
+        "normalized_entropy": 0.0002873916819225997,
+        "perplexity": 19098776.0,
+        "full_string_confidence": 20.875,
+        "average_probability": 0.004054395016282797,
+        "conditional_confidence": 19.0
+      },
+      {
+        "seq_length": 1674,
+        "log_likelihood": -28971.69921875,
+        "avg_log_likelihood": -17.306869506835938,
+        "normalized_log_likelihood": -17.30686930630227,
+        "logprob_sum": -9059696640.0,
+        "sequence_entropy": 17.306869506835938,
+        "per_token_entropy": 0.36087238788604736,
+        "normalized_entropy": 0.00021557490981649607,
+        "perplexity": 32830534.0,
+        "full_string_confidence": 23.625,
+        "average_probability": 5.923366188653745e-05,
+        "conditional_confidence": 22.125
+      }
+    ],
+    "conditional_metrics": [
+      {
+        "log_p_input_given_output": -5038.9599609375,
+        "log_p_output_given_input": -10451.6875
+      },
+      {
+        "log_p_input_given_output": -803.609375,
+        "log_p_output_given_input": -28947.7705078125
+      },
+      {
+        "log_p_input_given_output": -4875.7734375,
+        "log_p_output_given_input": -20251.1298828125
+      },
+      {
+        "log_p_input_given_output": -4879.552734375,
+        "log_p_output_given_input": -5913.583984375
+      },
+      {
+        "log_p_input_given_output": -5004.9130859375,
+        "log_p_output_given_input": -15637.4248046875
+      },
+      {
+        "log_p_input_given_output": -700.12890625,
+        "log_p_output_given_input": -31594.3095703125
+      },
+      {
+        "log_p_input_given_output": -4956.900390625,
+        "log_p_output_given_input": -19492.0869140625
+      },
+      {
+        "log_p_input_given_output": -4975.5546875,
+        "log_p_output_given_input": -21258.5224609375
+      },
+      {
+        "log_p_input_given_output": -5273.080078125,
+        "log_p_output_given_input": -26390.5966796875
+      },
+      {
+        "log_p_input_given_output": -5093.755859375,
+        "log_p_output_given_input": -24682.0986328125
+      }
+    ],
+    "masked_logprob_sum": [
+      {
+        "masked_logprob_sum": -185.75041675567627,
+        "conditional_masked_logprob_sum": -10071.27783203125
+      },
+      {
+        "masked_logprob_sum": -393.6169490814209,
+        "conditional_masked_logprob_sum": -30742.21337890625
+      },
+      {
+        "masked_logprob_sum": -236.4421944618225,
+        "conditional_masked_logprob_sum": -18229.91259765625
+      },
+      {
+        "masked_logprob_sum": -108.83683490753174,
+        "conditional_masked_logprob_sum": -5673.46435546875
+      },
+      {
+        "masked_logprob_sum": -233.0050745010376,
+        "conditional_masked_logprob_sum": -14235.4951171875
+      },
+      {
+        "masked_logprob_sum": -877.9966325759888,
+        "conditional_masked_logprob_sum": -60505.10205078125
+      },
+      {
+        "masked_logprob_sum": -137.59874153137207,
+        "conditional_masked_logprob_sum": -18515.9931640625
+      },
+      {
+        "masked_logprob_sum": -188.66656398773193,
+        "conditional_masked_logprob_sum": -20112.8125
+      },
+      {
+        "masked_logprob_sum": -283.1971654891968,
+        "conditional_masked_logprob_sum": -24971.7138671875
+      },
+      {
+        "masked_logprob_sum": -454.2927541732788,
+        "conditional_masked_logprob_sum": -21408.88427734375
+      }
+    ]
+  }
+]

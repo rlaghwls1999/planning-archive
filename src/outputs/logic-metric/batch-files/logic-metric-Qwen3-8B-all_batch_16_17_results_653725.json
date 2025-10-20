@@ -1,0 +1,58 @@
+[
+  {
+    "problem_id": 17,
+    "model_input": "Compute: $1-2+3-4+5- \\dots +99-100$.\nPlease reason step by step, and put your final answer within \\boxed{}.",
+    "outputs": [
+      {
+        "output_id": 1,
+        "output_sequence": "We are asked to compute the alternating sum:\n\n$$\n1 - 2 + 3 - 4 + 5 - 6 + \\dots + 99 - 100\n$$\n\n---\n\n### Step 1: Understand the pattern\nThis is an alternating sum of the first 100 positive integers. The pattern is:\n\n$$\n(1 - 2) + (3 - 4) + (5 - 6) + \\dots + (99 - 100)\n$$\n\nEach pair consists of an odd number and the next even number. So we can group them in pairs:\n\n$$\n(1 - 2) + (3 - 4) + (5 - 6) + \\dots + (99 - 100)\n$$\n\n---\n\n### Step 2: Simplify each pair\nEach pair of the form $(2k - 1) - 2k = -1$\n\nLet\u2019s confirm:\n- $1 - 2 = -1$\n- $3 - 4 = -1$\n- $5 - 6 = -1$\n- $\\dots$\n- $99 - 100 = -1$\n\nSo each pair contributes **-1**.\n\n---\n\n### Step 3: How many such pairs are there?\nSince we are grouping 100 numbers into pairs, we have:\n\n$$\n\\frac{100}{2} = 50 \\text{ pairs}\n$$\n\n---\n\n### Step 4: Compute the total sum\nEach of the 50 pairs contributes $-1$, so:\n\n$$\n\\text{Total} = 50 \\times (-1) = -50\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{-50}\n$$",
+        "logic_metric": 27.232947674453953
+      },
+      {
+        "output_id": 2,
+        "output_sequence": "We are given the alternating sum:\n\n$$\n1 - 2 + 3 - 4 + 5 - 6 + \\dots + 99 - 100\n$$\n\n### Step 1: Understand the pattern\n\nThis is an alternating series where the signs alternate between positive and negative:\n\n- Positive odd terms: $1, 3, 5, \\dots, 99$\n- Negative even terms: $-2, -4, -6, \\dots, -100$\n\nSo the series can be rewritten as:\n\n$$\n(1 + 3 + 5 + \\dots + 99) - (2 + 4 + 6 + \\dots + 100)\n$$\n\n### Step 2: Count the number of terms\n\n- The odd numbers from 1 to 99 form an arithmetic sequence with:\n  - First term = 1\n  - Last term = 99\n  - Common difference = 2\n\nThe number of terms in this sequence is:\n\n$$\n\\frac{99 - 1}{2} + 1 = \\frac{98}{2} + 1 = 49 + 1 = 50\n$$\n\nSo, there are **50 odd numbers**.\n\nSimilarly, the even numbers from 2 to 100:\n\n- First term = 2\n- Last term = 100\n- Common difference = 2\n\nNumber of terms:\n\n$$\n\\frac{100 - 2}{2} + 1 = \\frac{98}{2} + 1 = 49 + 1 = 50\n$$\n\nSo, there are also **50 even numbers**.\n\n### Step 3: Sum the odd and even numbers\n\nWe'll compute the sum of the first $n$ odd numbers and the sum of the first $n$ even numbers.\n\n#### Sum of the first $n$ odd numbers:\n\nThe sum of the first $n$ odd numbers is:\n\n$$\n1 + 3 + 5 + \\dots + (2n-1) = n^2\n$$\n\nSo, the sum of the first 50 odd numbers is:\n\n$$\n50^2 = 2500\n$$\n\n#### Sum of the first $n$ even numbers:\n\nThe sum of the first $n$ even numbers is:\n\n$$\n2 + 4 + 6 + \\dots + 2n = 2(1 + 2 + 3 + \\dots + n) = 2 \\cdot \\frac{n(n+1)}{2} = n(n+1)\n$$\n\nSo, the sum of the first 50 even numbers is:\n\n$$\n50 \\cdot 51 = 2550\n$$\n\n### Step 4: Final computation\n\nNow, we compute the alternating sum:\n\n$$\n(1 + 3 + 5 + \\dots + 99) - (2 + 4 + 6 + \\dots + 100) = 2500 - 2550 = -50\n$$\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{-50}\n$$",
+        "logic_metric": -17.271230697631836
+      },
+      {
+        "output_id": 3,
+        "output_sequence": "We are given the alternating sum:\n\n$$\n1 - 2 + 3 - 4 + 5 - 6 + \\dots + 99 - 100\n$$\n\n---\n\n### Step 1: Understand the Pattern\n\nThis is an alternating sum of the first 100 positive integers. The pattern is:\n\n$$\n(1 - 2) + (3 - 4) + (5 - 6) + \\dots + (99 - 100)\n$$\n\nEach pair adds up to:\n\n$$\n1 - 2 = -1 \\\\\n3 - 4 = -1 \\\\\n5 - 6 = -1 \\\\\n\\vdots \\\\\n99 - 100 = -1\n$$\n\n---\n\n### Step 2: Count the Number of Pairs\n\nThere are 100 terms in total. Since we are grouping them into pairs:\n\n$$\n\\frac{100}{2} = 50 \\text{ pairs}\n$$\n\nEach pair is $ -1 $, so the total sum is:\n\n$$\n50 \\times (-1) = -50\n$$\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{-50}\n$$",
+        "logic_metric": 24.977695295334343
+      },
+      {
+        "output_id": 4,
+        "output_sequence": "We are asked to compute the sum:\n\n$$\n1 - 2 + 3 - 4 + 5 - 6 + \\dots + 99 - 100\n$$\n\n---\n\n### Step 1: Understand the Pattern\n\nThis is an alternating sum of the first 100 natural numbers:\n\n$$\n(1 - 2) + (3 - 4) + (5 - 6) + \\dots + (99 - 100)\n$$\n\nWe can group the terms in pairs:\n\n$$\n(1 - 2) + (3 - 4) + (5 - 6) + \\dots + (99 - 100)\n$$\n\nEach pair is of the form:\n\n$$\n(2k - 1) - 2k = -1\n$$\n\nSo, every pair contributes **-1** to the total.\n\n---\n\n### Step 2: Count the Number of Pairs\n\nSince we are summing the first 100 numbers and pairing them as (1-2), (3-4), ..., (99-100), there are:\n\n$$\n\\frac{100}{2} = 50 \\text{ pairs}\n$$\n\n---\n\n### Step 3: Compute the Total\n\nEach pair contributes **-1**, so the total sum is:\n\n$$\n50 \\times (-1) = -50\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{-50}\n$$",
+        "logic_metric": -16.880443572998047
+      },
+      {
+        "output_id": 5,
+        "output_sequence": "We are given the alternating sum:\n\n$$\n1 - 2 + 3 - 4 + 5 - 6 + \\dots + 99 - 100\n$$\n\n---\n\n### Step 1: Understand the pattern\n\nThis is a sequence of numbers from 1 to 100, where:\n\n- Odd-numbered terms (1st, 3rd, 5th, etc.) are **positive**\n- Even-numbered terms (2nd, 4th, 6th, etc.) are **negative**\n\nSo we can rewrite the sum as:\n\n$$\n(1 - 2) + (3 - 4) + (5 - 6) + \\dots + (99 - 100)\n$$\n\n---\n\n### Step 2: Group the terms in pairs\n\nEach pair is of the form:\n\n$$\n(2k - 1) - 2k = -1\n$$\n\nSo each pair contributes **-1** to the total sum.\n\nHow many such pairs are there?\n\nWe have numbers from 1 to 100, so there are:\n\n$$\n\\frac{100}{2} = 50 \\text{ pairs}\n$$\n\n---\n\n### Step 3: Compute the total sum\n\nSince each of the 50 pairs contributes **-1**, the total sum is:\n\n$$\n50 \\times (-1) = -50\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{-50}\n$$",
+        "logic_metric": -17.119977951049805
+      },
+      {
+        "output_id": 6,
+        "output_sequence": "We are asked to compute the sum:\n\n$$\n1 - 2 + 3 - 4 + 5 - 6 + \\dots + 99 - 100\n$$\n\n---\n\n### Step 1: Understand the pattern\n\nThe pattern is alternating addition and subtraction:\n\n$$\n(+1) - 2 + 3 - 4 + 5 - 6 + \\dots + 99 - 100\n$$\n\nThis is a sequence where the odd-numbered terms are **positive** and the even-numbered terms are **negative**.\n\n---\n\n### Step 2: Group the terms in pairs\n\nLet's group the terms two at a time:\n\n$$\n(1 - 2) + (3 - 4) + (5 - 6) + \\dots + (99 - 100)\n$$\n\nEach pair is of the form:\n\n$$\n(2k - 1) - 2k = -1\n$$\n\nSo, each pair evaluates to **-1**.\n\n---\n\n### Step 3: Count the number of pairs\n\nWe are summing up from 1 to 100, so there are **100 terms** in total. Since we are grouping them into pairs, the number of pairs is:\n\n$$\n\\frac{100}{2} = 50 \\text{ pairs}\n$$\n\n---\n\n### Step 4: Compute the total\n\nEach pair contributes **-1**, and there are **50** such pairs:\n\n$$\n50 \\times (-1) = -50\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{-50}\n$$",
+        "logic_metric": 1.3709506873274222
+      },
+      {
+        "output_id": 7,
+        "output_sequence": "We are asked to compute the alternating sum:\n\n$$\n1 - 2 + 3 - 4 + 5 - 6 + \\dots + 99 - 100\n$$\n\n---\n\n### Step 1: Group the terms in pairs\n\nNotice that the expression alternates between positive and negative terms. We can group terms in pairs:\n\n$$\n(1 - 2) + (3 - 4) + (5 - 6) + \\dots + (99 - 100)\n$$\n\nEach pair has the form:\n\n$$\n(2k - 1) - 2k = -1\n$$\n\nSo each group of two consecutive terms equals **-1**.\n\n---\n\n### Step 2: Count the number of such pairs\n\nThe sequence goes from 1 to 100, so there are:\n\n$$\n\\frac{100}{2} = 50 \\text{ pairs}\n$$\n\n---\n\n### Step 3: Multiply the value of each pair by the number of pairs\n\nEach pair contributes **-1**, so:\n\n$$\n50 \\times (-1) = -50\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{-50}\n$$",
+        "logic_metric": 22.020874107290638
+      },
+      {
+        "output_id": 8,
+        "output_sequence": "We are asked to compute the sum:\n\n$$\n1 - 2 + 3 - 4 + 5 - 6 + \\dots + 99 - 100\n$$\n\n---\n\n### Step 1: Understand the pattern\n\nThis is an alternating sum of integers from 1 to 100. The pattern is:\n\n- Odd-numbered terms (1st, 3rd, 5th, ..., 99th) are **positive**.\n- Even-numbered terms (2nd, 4th, 6th, ..., 100th) are **negative**.\n\nSo the sum can be rewritten as:\n\n$$\n(1 - 2) + (3 - 4) + (5 - 6) + \\dots + (99 - 100)\n$$\n\n---\n\n### Step 2: Simplify each pair\n\nEach pair of the form:\n\n$$\n(2k - 1) - 2k = -1\n$$\n\nSo every pair of consecutive numbers adds up to **-1**.\n\n---\n\n### Step 3: Count the number of pairs\n\nSince we are summing from 1 to 100, that's **100 terms**. Grouped in pairs, we have:\n\n$$\n\\frac{100}{2} = 50 \\text{ pairs}\n$$\n\nEach pair equals **-1**, so:\n\n$$\n50 \\times (-1) = -50\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{-50}\n$$",
+        "logic_metric": 33.85444395284867
+      },
+      {
+        "output_id": 9,
+        "output_sequence": "We are asked to compute the sum:\n\n$$\n1 - 2 + 3 - 4 + 5 - 6 + \\dots + 99 - 100\n$$\n\n---\n\n### Step 1: Understand the Pattern\n\nThis is an alternating sum of integers from 1 to 100:\n\n- The odd-numbered terms are **positive**: $ +1, +3, +5, \\dots $\n- The even-numbered terms are **negative**: $ -2, -4, -6, \\dots $\n\nWe can group the terms in pairs:\n\n$$\n(1 - 2) + (3 - 4) + (5 - 6) + \\dots + (99 - 100)\n$$\n\nEach pair is of the form $ (n - (n+1)) = -1 $\n\n---\n\n### Step 2: Count the Number of Pairs\n\nFrom 1 to 100, there are 100 terms. Since we are pairing them as $ (1 - 2), (3 - 4), \\dots, (99 - 100) $, there are:\n\n$$\n\\frac{100}{2} = 50 \\text{ pairs}\n$$\n\nEach pair equals $-1$, so the total sum is:\n\n$$\n50 \\times (-1) = -50\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{-50}\n$$",
+        "logic_metric": -2.1603246775466687
+      },
+      {
+        "output_id": 10,
+        "output_sequence": "We are asked to compute the alternating sum:\n\n$$\n1 - 2 + 3 - 4 + 5 - 6 + \\dots + 99 - 100\n$$\n\n---\n\n### Step 1: Understand the Pattern\n\nThis is an alternating sum of the first 100 natural numbers:\n\n$$\n1 - 2 + 3 - 4 + 5 - 6 + \\dots + 99 - 100\n$$\n\nWe can group the terms in pairs:\n\n$$\n(1 - 2) + (3 - 4) + (5 - 6) + \\dots + (99 - 100)\n$$\n\nEach pair has the form:\n\n$$\n(2k - 1) - 2k = -1\n$$\n\n---\n\n### Step 2: Count the Number of Pairs\n\nThere are 100 numbers total. Since we're pairing them two at a time, the number of pairs is:\n\n$$\n\\frac{100}{2} = 50\n$$\n\n---\n\n### Step 3: Compute the Total Sum\n\nEach pair sums to $-1$, and there are 50 such pairs:\n\n$$\n50 \\times (-1) = -50\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{-50}\n$$",
+        "logic_metric": 6.830478247005885
+      }
+    ]
+  }
+]

@@ -1,0 +1,107 @@
+from transformers import AutoModelForCausalLM, AutoTokenizer
+import torch
+from datasets import load_dataset
+import json
+
+MODEL_NAME = "Qwen/Qwen2.5-Math-7B"
+DATASET_NAME = "HuggingFaceH4/MATH-500"
+
+import os
+JOB_NUMBER = os.environ.get("SLURM_JOB_ID", "unknown")
+SAFE_MODEL_NAME = MODEL_NAME.split("/",1)[1]
+SAFE_DATASET_NAME = DATASET_NAME.split("/",1)[1]
+JOB_TYPE = "Inference"
+
+ds = load_dataset(DATASET_NAME)
+math500_ds = ds['test']
+problems = math500_ds['problem']
+
+
+# load the tokenizer and the model
+tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
+model = AutoModelForCausalLM.from_pretrained(
+    MODEL_NAME,
+    torch_dtype=torch.float16,
+    device_map="auto",
+)
+
+results = []
+# prepare the model input
+# solutions prompt
+
+#boxprompt = "Please reason step by step, and put your final answer within \\boxed{}."
+combined_prompts = [problem for problem in problems]
+
+
+# run inference
+for problem in problems:
+    
+    messages = [
+        {"role": "system", "content": "Please reason step by step, and put your final answer within \\boxed{}."},
+        {"role": "user", "content": problem}
+    ]
+
+    text = tokenizer.apply_chat_template(
+        messages,
+        tokenize=False,
+        add_generation_prompt=True,
+    )
+
+    model_inputs = tokenizer([text], return_tensors="pt").to(model.device)
+
+    # conduct text completion
+    
+    # sampling n=10
+    with torch.no_grad():
+        #'''
+        generated_ids = model.generate(
+            **model_inputs,
+            max_new_tokens=8192,
+            temperature=1,
+            num_return_sequences=1,
+            do_sample=True,
+        )
+    
+        '''
+    # sampling n=1
+        generated_ids = model.generate(
+            **model_inputs,
+            max_new_tokens=4096,
+            temperature=0.7,
+            top_p=0.8,
+            top_k=20,
+            min_p=0,
+            num_return_sequences=1,
+            do_sample=True,
+        )
+        '''
+
+        generated_ids = [
+        output_ids[len(input_ids):] for input_ids, output_ids in zip(model_inputs.input_ids, generated_ids)
+        ]
+
+        response = tokenizer.batch_decode(generated_ids, skip_special_tokens=True)[0]
+        
+        # Only save the prompt and final content, not the full outputs or thinking content
+        ###testing with saving content
+        #boxed_result = extract_boxed(content)
+
+        results.append({
+            "prompt": problem,
+            "content": response,
+        })
+        print("prompt:", problem)
+        print("content:", response)
+
+    # Clean up memory after each prompt
+    del model_inputs, generated_ids
+    import gc
+    gc.collect()
+    import torch
+    torch.cuda.empty_cache()
+
+
+
+filename = f"{JOB_TYPE}_{JOB_NUMBER}_{SAFE_DATASET_NAME}_{SAFE_MODEL_NAME}.json"
+with open(filename, "w", encoding="utf-8") as f:
+    json.dump(results, f, ensure_ascii=False, indent=2)
